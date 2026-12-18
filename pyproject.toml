@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "model-studio"
+version = "0.1.0"
+description = "Reusable training, evaluation, experiment tracking, and edge export tools for Model Studio."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "torch>=2.6,<3",
+  "lightning>=2.5,<3",
+  "hydra-core>=1.3.2,<2",
+  "mlflow>=3.0,<4",
+  "psycopg[binary]>=3.2,<4",
+  "ray[tune]>=2.40,<3",
+  "dvc>=3.60,<4",
+  "numpy>=2,<3",
+  "pillow>=10,<13",
+  "matplotlib>=3.9,<4",
+  "scikit-learn>=1.5,<2",
+  "onnx>=1.17,<2",
+  "onnxruntime>=1.20,<2",
+  "safetensors>=0.5,<1",
+]
+
+[project.optional-dependencies]
+llm = [
+  "transformers>=4.48,<6",
+  "datasets>=3.2,<5",
+  "tokenizers>=0.21,<1",
+  "peft>=0.14,<1",
+  "accelerate>=1.2,<2",
+]
+dev = ["pytest>=8.3,<9", "pytest-cov>=6,<8", "ruff>=0.9,<1"]
+sima = ["sima-model-compiler"]
+
+[project.scripts]
+model-studio-train = "model_studio.train:main"
+model-studio-tune = "model_studio.tune:main"
+model-studio-export = "model_studio.export:main"
+model-studio-sima-compile = "model_studio.sima_compile:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/model_studio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+

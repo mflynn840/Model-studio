@@ -12,7 +12,7 @@ Requirement IDs are stable references for implementation task records. Status is
 | REQ-MS-EVAL | Evaluation | Split-safe metrics, calibration, robustness/fairness where required, prediction inspection and report lineage | Planned |
 | REQ-MS-OPT | Optimization | Graph surgery, pruning, quantization, distillation, HPO/NAS with parent/child artifact lineage and measured deltas | Planned |
 | REQ-MS-EXPORT | Portable export | Versioned export profiles, explicit shape/opset policy, graph validation, independent runtime numerical check | Planned |
-| REQ-MS-DEPLOY | Deployment Studio | DVC-addressed model package, compiler/SDK capability discovery, target quantization/compile, host/device test coordination, qualification | Planned |
+| REQ-MS-DEPLOY | Deployment Studio | DVC-addressed model package, portable export, versioned target request, host/device test coordination, evidence-backed qualification | Planned |
 | REQ-MS-MLOPS | MLOps | DVC data/artifacts, Hydra resolved configs, MLflow run metrics, registry promotion, model cards, rollback and reproducible release | Planned |
 | REQ-MS-UI | UI/API | Accessible workflows for data, model, training, results, deployment and evidence states with loading/error/empty/permission handling | Planned |
 | REQ-MS-SEC | Security/release | Least privilege, secret references, artifact integrity, dependency/SBOM/license review, audit logs and air-gapped operation | Planned |

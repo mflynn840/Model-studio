@@ -61,12 +61,12 @@ Lifecycle records are append-only events. A transition records actor, timestamp,
 | Experiment intent and composed configuration | Hydra + Model Studio config service | Resolved config artifact and hash |
 | Training lifecycle, checkpoint selection, metrics | Model Studio training service using Lightning by default | MLflow experiment/run IDs |
 | Candidate identity and release bundle | Model Studio registry + DVC | Candidate ID, DVC revision, bundle manifest |
-| Portable graph export and numerical comparison | Model Studio export/validation workers | Export record and report hashes |
-| Accelerator compilation and compile metadata | Model Studio deployment worker invoking a discovered SDK/toolchain | Compile record, toolchain fingerprint |
+| Portable graph export, input/output manifest, and portable numerical comparison | Model Studio export/validation workers | Export record and report hashes |
+| Target compatibility discovery, target-specific quantization/compilation, and compiler metadata | SiMa Runtime C++/SDK adapter invoked by a versioned Model Studio request | Compile record, toolchain fingerprint, compiled artifact digest |
 | Physical inference, device telemetry and target benchmark | SiMa Runtime | Runtime job ID and evidence report |
 | Qualification and promotion decision | Model Studio release service | Qualification record and policy version |
 
-The runtime adapter boundary must be versioned. Model Studio sends a deployment package and an execution request containing the input contract, preprocessing/postprocessing versions, target identity constraints, validation dataset identity, and requested measurements. Runtime returns raw output or task-level results, per-sample status, timing/telemetry where available, runtime/firmware/device fingerprints, and errors. A runtime result is evidence; it does not itself qualify or promote a model.
+The runtime adapter boundary must be versioned. Model Studio sends an immutable candidate and a target request containing the portable export, model I/O contract, preprocessing/postprocessing versions, calibration and golden-data references, target identity constraints, acceptance tolerances, and requested measurements. SiMa Runtime owns target SDK/compiler discovery, target-specific compatibility, supported quantization/compilation, C++ execution, and device profiling. It returns compiled artifact hashes, raw output or task-level results, per-sample status, timing/telemetry where available, runtime/firmware/device fingerprints, and errors. Model Studio consumes that evidence and alone decides qualification and promotion.
 
 ## 5. Lifecycle state machine
 
@@ -193,9 +193,9 @@ Every transformation is a new graph node with parent artifact hash, operator lis
 
 The model is exported from an immutable checkpoint using a recorded input signature, dynamic/static shape policy, opset, exporter version, and decomposition configuration. Export validation checks graph loadability, supported operators, input/output names/shapes/dtypes/layouts, and a numerical comparison against the PyTorch reference on a versioned golden input set.
 
-Target compatibility is a separate analysis step. It consumes target capabilities discovered from the installed SDK, compiler, device and firmware versions; it produces per-operator support, shape/dtype constraints, estimated resource use where available, and explicit unsupported/unknown findings. Unknown capability is not treated as supported.
+Target compatibility is a separate SiMa Runtime analysis step. It consumes capabilities discovered from the installed SDK, compiler, device and firmware versions; it produces per-operator support, shape/dtype constraints, estimated resource use where available, and explicit unsupported/unknown findings. Model Studio supplies the target requirements and consumes the report. Unknown capability is not treated as supported.
 
-Quantization requires a calibration contract appropriate to the target, immutable representative calibration data, documented calibration preprocessing, saturation/range reports, and accuracy comparison. Compilation requires the exact discovered toolchain. Successful compilation is not numerical validation. Host execution and physical device execution are separate evidence gates. Physical execution evidence includes device identity/firmware, runtime version, package hash, test-vector hashes, output comparison policy, errors, and measured timing conditions.
+Quantization requires Model Studio to supply an immutable calibration-set reference and documented calibration preprocessing. SiMa Runtime performs only target/compiler-supported quantization and returns saturation/range reports and compiled artifact hashes. Compilation uses the exact discovered toolchain and is owned by the SiMa Runtime adapter. Successful compilation is not numerical validation. Host execution and physical device execution are separate evidence gates. Physical execution evidence includes device identity/firmware, runtime version, package hash, test-vector hashes, output comparison policy, errors, and measured timing conditions.
 
 Only Model Studio's qualification policy can promote a candidate. The target qualification record names a target class and exact device/software fingerprints; results must not be generalized to all devices in a product family without evidence.
 

@@ -15,8 +15,8 @@ The current visible Model Studio checklists contain 31,987 checkboxes: 1,667 in 
 
 ## SiMa Runtime task source
 
-- [SiMa Runtime task checklist](../../Sima-runtime/docs/plan/MASTER_TASK_CHECKLIST.md): 681 individually identified tasks across 23 phases. The current status is 0 complete; hardware, SDK, compiler, and model-zoo discovery remain unverified.
-- [Runtime task index](../../Sima-runtime/docs/plan/TASK_INDEX.md): phase counts and orchestration guidance.
+- [SiMa Runtime task checklist](https://github.com/mflynn840/Sima-runtime/blob/main/docs/plan/MASTER_TASK_CHECKLIST.md): 681 individually identified tasks across 23 phases. The separate 10,000-item runtime ledger is maintained in SiMa Runtime; hardware, SDK, compiler, and model-zoo qualification remain runtime-owned.
+- [Runtime task index](https://github.com/mflynn840/Sima-runtime/blob/main/docs/plan/TASK_INDEX.md): phase counts and orchestration guidance.
 
 Across both repositories there are 32,668 visible checklist items, 17,332 below the 50,000 planning target in the supplied campaign. The target is approximate and explicitly forbids filler. Continue decomposition from concrete requirements and verified SDK/model evidence.
 

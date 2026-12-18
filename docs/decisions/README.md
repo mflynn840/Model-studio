@@ -20,4 +20,4 @@ See [ML_LIFECYCLE_AND_MLOPS.md](../lifecycle/ML_LIFECYCLE_AND_MLOPS.md): ADR-LIF
 
 ## SiMa Runtime boundary
 
-See the companion [Model Studio deployment contract](../../../Sima-runtime/docs/model-deployment/model-studio-contract.md) and [runtime architecture](../../../Sima-runtime/docs/model-deployment/runtime-architecture.md). Their bundle, capability discovery, append-only evidence, session ownership, and qualification decisions are proposed contracts pending SDK/device discovery.
+See the companion SiMa Runtime [Model Studio deployment contract](https://github.com/mflynn840/Sima-runtime/blob/main/docs/model-deployment/model-studio-contract.md) and [runtime architecture](https://github.com/mflynn840/Sima-runtime/blob/main/docs/model-deployment/runtime-architecture.md). Their bundle, capability discovery, append-only evidence, session ownership, and qualification decisions are runtime-owned; SDK/device-dependent behavior stays pending until verified.

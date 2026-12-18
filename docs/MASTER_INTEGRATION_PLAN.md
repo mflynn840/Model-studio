@@ -19,4 +19,4 @@
 - Human readable model name is never used as artifact identity.
 - Secrets and data payloads are not embedded in manifests.
 
-The target-specific fields and result states are defined in the [SiMa Runtime contract](../../Sima-runtime/docs/model-deployment/model-studio-contract.md). SDK symbols, compiler flags, and device capabilities must be discovered in the licensed toolchain.
+The target-specific fields and result states are defined in the [SiMa Runtime contract](https://github.com/mflynn840/Sima-runtime/blob/main/docs/model-deployment/model-studio-contract.md). SDK symbols, compiler flags, and device capabilities must be discovered in the licensed toolchain.
