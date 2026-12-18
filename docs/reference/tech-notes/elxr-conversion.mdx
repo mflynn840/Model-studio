@@ -1,0 +1,108 @@
+---
+title: Convert to eLxr
+description: Convert an existing SiMa.ai Yocto-based DevKit to eLxr, and revert when needed.
+sidebar_position: 3
+---
+
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
+# Convert to eLxr
+
+Use this guide to convert an existing SiMa.ai **Yocto-based DevKit** to the **eLxr** runtime environment, and to revert to Yocto when needed.
+
+:::note
+The eLxr platform is available starting from SDK **2.0.0** and later on the **Modalix DevKit**.
+
+Converting to eLxr requires a tRoot update and eMMC reflash facilitated by [Net Boot Recovery](/hardware/getting-started/firmware-update/net-boot).
+
+This conversion installs release 2.1.3. To move to 3.0.0 afterward, follow [Convert from 2.1.3 to 3.0.0](./convert-2-1-3-to-3-0-0.md).
+
+On a Windows host, install and run `sima-cli` in Ubuntu under **Windows Subsystem for Linux (WSL)**. Native Windows NetBoot is unsupported. Follow the [WSL networking instructions](/hardware/getting-started/firmware-update/net-boot#windows-hosts).
+:::
+
+The **eLxr** platform replaces the legacy Yocto environment as the default runtime for SiMa.ai DevKits. It provides:
+
+- **Simplified updates** — unified root filesystem layout with a larger root filesystem.
+- **Standard package manager** — Debian-based foundation with persistent package management.
+
+Before you migrate, check which firmware the DevKit is running. Connect through serial or SSH and run:
+
+```bash
+cat /etc/buildinfo | grep DISTRO
+```
+
+You should see either:
+
+```text
+DISTRO = poky
+```
+
+or
+
+```text
+DISTRO = eLxr
+```
+
+If you see `poky`, follow the steps below to migrate.
+
+<details open>
+<summary><strong>Step 1. Update to the Latest tRoot</strong></summary>
+
+Before you convert to eLxr, update the DevKit to the latest **tRoot** image.
+
+This update makes the tRoot (trusted root) compatible with eLxr.
+
+With the host on static IP `192.168.1.10` and the DevKit reachable at `192.168.1.20` (see [network setup](/hardware/getting-started/standalone-mode/network)):
+
+<img src={useBaseUrl('/img/media/host-cli.png')} alt="Run on the host machine" width="55" style={{float: 'left', marginRight: '8px'}} />
+
+```bash
+sima-user@sima-user-machine:~$ sima-cli update --ip 192.168.1.20 2.1.3 --troot_only
+```
+
+After the update completes successfully, **power cycle the DevKit** to apply the changes.
+
+</details>
+
+<details open>
+<summary><strong>Step 2. Netboot the eLxr Image and Flash the eMMC</strong></summary>
+
+The remainder of the conversion uses the standard TFTP netboot + flash procedure documented in [Net Boot Recovery](/hardware/getting-started/firmware-update/net-boot). Follow that procedure with the eLxr-specific values below:
+
+- **Step 2 (Start TFTP server):** use `--boardtype modalix --fwtype elxr -v 2.1.3`.
+- **Step 3 (Configure U-Boot):** if remote setup is unavailable, use the serial console to load the boot script as shown in the recovery guide.
+- **Step 4 (Flash):** when flashing manually, type `f` at the `netboot>` prompt and accept the reboot prompt when flashing completes.
+
+![Connection Diagram](/img/tech-notes/conversion-diagram.png)
+
+*Connection Diagram*
+
+After the DevKit reboots, it runs **eLxr** from eMMC.
+
+</details>
+
+<details open>
+<summary><strong>Step 3. Install the Palette SDK and Try Out Apps</strong></summary>
+
+With the DevKit running eLxr, install the Palette SDK and run the example applications. Follow the [Palette SDK documentation](https://developer.sima.ai/software) for installation and trying out apps.
+
+</details>
+
+<details open>
+<summary><strong>Revert to Yocto (Optional)</strong></summary>
+
+To switch back to Yocto, follow [Net Boot Recovery](/hardware/getting-started/firmware-update/net-boot) again with `--fwtype yocto` and the target Yocto firmware version.
+
+:::note
+There is **no minimum tRoot version requirement** when converting back to Yocto, so Step 1 above can be skipped.
+
+If NFS-related error messages appear on the serial console after converting to eLxr, they can be safely ignored.
+:::
+
+</details>
+
+## Summary
+
+1. Update to the latest **tRoot** image (≥ 2.0.0).
+2. Follow [Net Boot Recovery](/hardware/getting-started/firmware-update/net-boot) with `--fwtype elxr` to flash eLxr to eMMC.
+3. Install the Palette SDK and try out apps via the [Palette SDK documentation](https://developer.sima.ai/software).
