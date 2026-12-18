@@ -1,0 +1,670 @@
+. Foundational neural network architectures
+These should have native Model Studio implementations built from configurable PyTorch modules. They form the foundation of your architecture builder and NAS engine.
+Architecture	PyTorch implementation	Priority
+Linear network	PyTorch	P0
+Multilayer perceptron (MLP)	PyTorch	P0
+Residual MLP	timm	P0
+Fully convolutional network	TorchVision	P0
+1D CNN	PyTorch	P0
+2D CNN	PyTorch	P0
+3D CNN	TorchVision	P0
+Recurrent neural network	PyTorch	P0
+LSTM	PyTorch	P0
+Bidirectional LSTM	PyTorch	P0
+GRU	PyTorch	P0
+Temporal convolutional network	TCN	P0
+Complex-valued neural network	complexPyTorch	P0
+Kolmogorov-Arnold network	pykan	P2
+Neural ordinary differential equation	torchdiffeq	P2
+Spiking neural network	snnTorch	P2
+Liquid neural network	ncps	P2
+Mixture of experts	Transformers	P1
+Capsule network	CapsNet-PyTorch	P3
+2. CNN backbones and image classification
+The single most valuable repository for this category is timm. It provides a large collection of PyTorch backbones, pretrained weights, training scripts and export utilities. 
+GitHub
+
+Architecture	PyTorch implementation	Priority
+LeNet-5	PyTorch Examples	P0
+AlexNet	TorchVision	P1
+VGG 11/13/16/19	TorchVision	P1
+ResNet 18/34/50/101/152	TorchVision	P0
+Wide ResNet	timm	P1
+ResNeXt	timm	P1
+Res2Net	timm	P1
+ResNeSt	timm	P1
+SE-ResNet	timm	P0
+DenseNet	TorchVision	P1
+GoogLeNet	TorchVision	P1
+Inception V3/V4	timm	P1
+Inception-ResNet	timm	P1
+Xception	timm	P1
+SqueezeNet	TorchVision	P0
+ShuffleNet V1/V2	TorchVision (V2)	P0
+MobileNet V1/V2/V3/V4	timm	P0
+EfficientNet B0–B7	timm	P0
+EfficientNet V2	timm	P0
+EfficientNet-Lite	timm	P0
+EfficientNet-EdgeTPU	timm	P1
+MixNet	timm	P1
+MnasNet	TorchVision	P1
+RegNetX/RegNetY	timm	P1
+ConvNeXt V1/V2	timm	P0
+CSPNet	timm	P0
+Darknet-19/53	timm	P0
+HRNet	timm	P1
+DPN	timm	P2
+NFNet	timm	P2
+RepVGG	Official RepVGG	P0
+RepViT	Official RepViT	P0
+MobileOne	Apple MobileOne	P0
+FastViT	Apple FastViT	P0
+GhostNet	Huawei Efficient AI	P0
+GhostNet V2	Huawei Efficient AI	P0
+PP-LCNet	timm	P1
+EfficientFormer	Official EfficientFormer	P1
+EdgeNeXt	Official EdgeNeXt	P1
+StarNet	Rewrite the Stars	P1
+MobileNet, EfficientNet, RepVGG, MobileOne, GhostNet and small ResNets should receive particular attention for embedded inference. Their actual suitability for Modalix must still be measured.
+3. Vision transformers and hybrid backbones
+Architecture	PyTorch implementation	Priority
+Vision Transformer (ViT)	timm	P0
+DeiT	Official DeiT	P1
+Swin Transformer V1/V2	Official Swin	P0
+Pyramid Vision Transformer V1/V2	Official PVT	P1
+MobileViT V1/V2	Apple CVNets	P0
+LeViT	Official LeViT	P1
+MaxViT	timm	P1
+CoAtNet	timm	P1
+CrossViT	timm	P2
+Twins Transformer	timm	P2
+CaiT	timm	P2
+BEiT	Microsoft UniLM	P1
+Masked Autoencoder (MAE)	Official MAE	P1
+DINO	Official DINO	P1
+DINOv2	Official DINOv2	P1
+DINOv3	Official DINOv3	P1
+PoolFormer	Official PoolFormer	P2
+MetaFormer	timm	P2
+MLP-Mixer	timm	P1
+gMLP	timm	P2
+Vision Mamba	Official Vim	P2
+VMamba	Official VMamba	P2
+MambaVision	NVIDIA MambaVision	P2
+4. Object detection
+MMDetection is an excellent primary integration because its backbones, necks, detection heads and training components are modular. It uses an Apache 2.0 license. 
+GitHub+1
+
+YOLO architectures
+Architecture	PyTorch implementation	Priority
+YOLOv1	MMYOLO as a framework for native implementation	P2
+YOLOv2	PyTorch-YOLOv2	P2
+YOLOv3	PyTorch-YOLOv3	P1
+YOLOv4	PyTorch-YOLOv4	P1
+YOLOv5	Ultralytics YOLOv5	P0
+YOLOv6	Meituan YOLOv6	P1
+YOLOv7	Official YOLOv7	P1
+YOLOv8	Ultralytics	P0
+YOLOv9	Official YOLOv9	P1
+YOLOv10	Official YOLOv10	P0
+YOLO11	Ultralytics	P0
+YOLOv12	Official YOLOv12	P1
+YOLOX	Megvii YOLOX	P0
+YOLO-NAS	SuperGradients	P1
+YOLO-World	Official YOLO-World	P1
+Custom 1D YOLO	Native implementation using PyTorch and YOLO head references	P0
+Spectrogram YOLO	TorchSig with detection backends	P0
+Licensing warning: Ultralytics uses AGPL licensing or commercial licensing. YOLO-NAS weights also have licensing considerations. Do not assume every publicly available YOLO implementation or checkpoint is suitable for proprietary enterprise software.
+Other detection architectures
+Architecture	PyTorch implementation	Priority
+SSD	TorchVision	P0
+SSDLite	TorchVision	P0
+Faster R-CNN	MMDetection	P1
+Mask R-CNN	Detectron2	P1
+Cascade R-CNN	MMDetection	P1
+RetinaNet	TorchVision	P0
+FCOS	MMDetection	P0
+CenterNet	Official CenterNet	P1
+CornerNet	Official CornerNet	P2
+EfficientDet	EfficientDet PyTorch	P0
+NanoDet	Official NanoDet	P0
+RTMDet	MMDetection	P0
+DETR	Official DETR	P1
+Deformable DETR	Official Deformable DETR	P1
+DAB-DETR	Official DAB-DETR	P2
+DINO Detector	Official DINO	P1
+RT-DETR	Official RT-DETR	P0
+RT-DETRv2	Official RT-DETR	P1
+Grounding DINO	Official Grounding DINO	P1
+OWL-ViT	Transformers	P2
+Rotated object detectors	MMRotate	P1
+5. Image segmentation
+Architecture	PyTorch implementation	Priority
+FCN	TorchVision	P0
+U-Net	Segmentation Models PyTorch	P0
+U-Net++	Segmentation Models PyTorch	P0
+Attention U-Net	MONAI	P1
+3D U-Net	MONAI	P1
+nnU-Net	Official nnU-Net	P1
+DeepLabV3	TorchVision	P0
+DeepLabV3+	MMSegmentation	P0
+PSPNet	MMSegmentation	P1
+FPN segmentation	Segmentation Models PyTorch	P0
+SegFormer	MMSegmentation	P0
+SegNeXt	MMSegmentation	P1
+BiSeNet V1/V2	MMSegmentation	P0
+Fast-SCNN	MMSegmentation	P0
+DDRNet	MMSegmentation	P0
+PIDNet	Official PIDNet	P0
+MaskFormer	Official MaskFormer	P1
+Mask2Former	Official Mask2Former	P1
+Mask DINO	Official Mask DINO	P1
+Segment Anything	Official SAM	P1
+SAM 2	Official SAM 2	P1
+MobileSAM	Official MobileSAM	P0
+EfficientSAM	Official EfficientSAM	P1
+FastSAM	Official FastSAM	P1
+MMSegmentation provides a particularly useful integration point for configurable segmentation backbones and heads. 
+GitHub+1
+
+6. Pose estimation
+Architecture	PyTorch implementation	Priority
+SimpleBaseline	MMPose	P0
+HRNet Pose	MMPose	P0
+HigherHRNet	MMPose	P1
+OpenPose	PyTorch OpenPose	P1
+Lightweight OpenPose	Lightweight Human Pose	P0
+RTMPose	MMPose	P0
+RTMO	MMPose	P0
+ViTPose	Official ViTPose	P1
+YOLO Pose	Ultralytics	P0
+Associative Embedding	MMPose	P1
+Integral Pose Regression	MMPose	P1
+PoseFormer	Official PoseFormer	P2
+MotionBERT	Official MotionBERT	P2
+VideoPose3D	Official VideoPose3D	P1
+FoundationPose	NVIDIA FoundationPose	P1
+DenseFusion	Official DenseFusion	P1
+MegaPose	Official MegaPose	P2
+7. Depth estimation, stereo vision and optical flow
+These will be particularly useful for robotics perception and sensor fusion.
+Architecture	PyTorch implementation	Priority
+Monodepth2	Official Monodepth2	P1
+MiDaS	Official MiDaS	P1
+Dense Prediction Transformer	Official DPT	P1
+Depth Anything	Official Depth Anything	P1
+Depth Anything V2	Official V2	P0
+Metric3D	Official Metric3D	P1
+ZoeDepth	Official ZoeDepth	P1
+PSMNet	Official PSMNet	P1
+StereoNet	TorchVision stereo references for a native adapter	P2
+RAFT-Stereo	Official RAFT-Stereo	P0
+IGEV-Stereo	Official IGEV	P1
+FoundationStereo	NVIDIA FoundationStereo	P1
+FlowNet2	NVIDIA FlowNet2	P2
+PWC-Net	MMFlow	P1
+RAFT	Official RAFT	P0
+GMFlow	Official GMFlow	P1
+FlowFormer	Official FlowFormer	P2
+UniMatch	Official UniMatch	P1
+8. Object tracking and re-identification
+Some tracking systems combine learned PyTorch models with classical association algorithms rather than being individual neural architectures.
+Architecture or system	Implementation	Priority
+SORT	Official SORT	P0
+DeepSORT	DeepSORT PyTorch	P0
+ByteTrack	Official ByteTrack	P0
+BoT-SORT	Official BoT-SORT	P0
+OC-SORT	Official OC-SORT	P1
+StrongSORT	Official StrongSORT	P1
+FairMOT	Official FairMOT	P1
+SiamRPN++	PySOT	P1
+STARK	Official STARK	P2
+OSTrack	Official OSTrack	P1
+TrackFormer	Official TrackFormer	P2
+MOTR	Official MOTR	P2
+OSNet	Torchreid	P1
+FastReID	Official FastReID	P1
+9. RFML and signal processing architectures
+Given your embedded RFML work, I would make this a dedicated architecture domain rather than treating RF IQ as another image input. 
+
+TorchSig should be one of the primary dependencies. It provides RF-specific dataset generation, signal impairments, transformations, and classification and detection workflows. Its companion model repository provides additional neural architecture references. 
+GitHub+1
+
+Architecture	PyTorch implementation or foundation	Priority
+Raw IQ 1D CNN	PyTorch	P0
+Residual 1D CNN	Native using PyTorch	P0
+Complex-valued CNN	complexPyTorch	P0
+Complex-valued ResNet	Native using complexPyTorch	P0
+Complex-valued autoencoder	Native using complexPyTorch	P0
+1D convolutional autoencoder	Native PyTorch	P0
+1D denoising autoencoder	Native PyTorch	P0
+1D U-Net	Native PyTorch	P0
+RF variational autoencoder	Native PyTorch	P1
+IQ LSTM	Native PyTorch	P0
+IQ GRU	Native PyTorch	P0
+CLDNN	Native PyTorch CNN/LSTM/MLP composition	P0
+CNN-GRU	Native PyTorch	P0
+CNN-LSTM	Native PyTorch	P0
+CNN-Transformer	Native PyTorch	P0
+Temporal convolutional network	TCN	P0
+InceptionTime	tsai	P0
+XResNet1D	tsai	P0
+XceptionTime	tsai	P1
+OmniScaleCNN	tsai	P1
+IQ transformer	TorchSig and native attention blocks	P0
+RF foundation encoder	TorchSig Models	P1
+RF state-space model	Mamba adaptation	P1
+Spectrogram ResNet	timm adaptation	P0
+Spectrogram EfficientNet	timm adaptation	P0
+Spectrogram MobileNet	timm adaptation	P0
+Spectrogram YOLO	MMYOLO adaptation	P0
+Spectrogram segmentation	MMSegmentation adaptation	P0
+Siamese emitter fingerprinting	PyTorch Metric Learning	P0
+Contrastive RF encoder	Lightly adaptation	P1
+Multi-antenna fusion network	Native PyTorch	P0
+Neural direction-of-arrival estimator	Native PyTorch	P1
+Neural channel estimator	Native PyTorch	P1
+Neural beamforming network	Native PyTorch	P1
+RF source separation network	Asteroid adaptation	P1
+RF diffusion denoiser	Diffusers adaptation	P2
+Deep unfolding network	DeepInv adaptation	P1
+For entries marked as adaptations, the linked repository is an implementation foundation, not necessarily an existing complete RF-specific model.
+Essential differentiable DSP blocks
+These should also be exposed in the visual architecture builder.
+Component	Implementation foundation
+FFT and inverse FFT	PyTorch
+STFT and inverse STFT	PyTorch
+FIR filtering	TorchAudio
+IIR filtering	TorchAudio
+Resampling	TorchAudio
+Learnable filter banks	nnAudio
+Sinc convolution	SincNet
+Complex convolution	complexPyTorch
+Differentiable spectral transforms	nnAudio
+Differentiable wavelet transforms	PyTorch Wavelets
+RF channel simulation	TorchSig
+Wireless communication simulation	NVIDIA Sionna, separate backend integration
+Sionna should be treated as a communications simulation integration, not assumed to be a drop-in native PyTorch architecture library.
+10. Autoencoders and representation learning
+Architecture	PyTorch implementation	Priority
+Dense autoencoder	PyTorch Examples	P0
+Convolutional autoencoder	Native PyTorch	P0
+Residual autoencoder	Native PyTorch	P0
+Denoising autoencoder	Native PyTorch	P0
+Sparse autoencoder	SAELens	P1
+Variational autoencoder	PyTorch-VAE	P0
+Beta-VAE	PyTorch-VAE	P1
+Conditional VAE	PyTorch-VAE	P1
+VQ-VAE	Vector Quantize PyTorch	P1
+VQ-VAE-2	Vector Quantize PyTorch foundation	P2
+VQGAN	Taming Transformers	P1
+Masked autoencoder	Official MAE	P1
+Siamese network	PyTorch Metric Learning	P0
+Triplet network	PyTorch Metric Learning	P0
+SimCLR	Lightly	P1
+MoCo	Official MoCo	P1
+BYOL	Lightly	P1
+SimSiam	Official SimSiam	P1
+Barlow Twins	Lightly	P1
+VICReg	Lightly	P1
+JEPA	I-JEPA	P2
+Video JEPA	V-JEPA 2	P2
+11. Language models and transformer architectures
+For this category, Hugging Face Transformers should be the primary architecture adapter. Maintain your own configurable transformer implementation for experimentation, NAS and model surgery.
+Encoder and encoder-decoder models
+Architecture	PyTorch implementation	Priority
+Original Transformer	PyTorch	P0
+BERT	Transformers	P0
+RoBERTa	Transformers	P0
+DistilBERT	Transformers	P0
+ALBERT	Transformers	P1
+DeBERTa V1/V2/V3	Transformers	P1
+ELECTRA	Transformers	P1
+ModernBERT	Transformers	P0
+Longformer	Transformers	P1
+BigBird	Transformers	P1
+T5	Transformers	P0
+FLAN-T5	Transformers	P1
+BART	Transformers	P1
+mT5	Transformers	P1
+Pegasus	Transformers	P2
+Decoder-only language models
+Architecture family	PyTorch implementation	Priority
+GPT-2	nanoGPT	P0
+GPT-Neo	Transformers	P1
+GPT-NeoX	EleutherAI GPT-NeoX	P1
+GPT-J	Transformers	P1
+OPT	Transformers	P1
+BLOOM	Transformers	P1
+Pythia	EleutherAI Pythia	P0
+Llama family	Transformers	P0
+Mistral family	Transformers	P0
+Mixtral MoE	Transformers	P0
+Qwen dense	Transformers	P0
+Qwen MoE	Transformers	P0
+Gemma	Transformers	P0
+Phi	Transformers	P0
+Falcon	Transformers	P1
+DeepSeek dense	Transformers	P1
+DeepSeek MoE/MLA	DeepSeek-V3	P0
+OLMo	AllenAI OLMo	P0
+OLMoE	AllenAI OLMoE	P1
+Granite	Transformers	P1
+SmolLM	Hugging Face SmolLM	P0
+GLM family	Transformers	P1
+Kimi MoE	Kimi-K2 reference	P1
+GPT-OSS	OpenAI GPT-OSS	P1
+Support architecture families rather than hardcoding every individual checkpoint release. The agent should discover exact supported versions from the pinned Transformers release and corresponding model implementations.
+Alternative sequence architectures
+Architecture	PyTorch implementation	Priority
+Mamba	Official Mamba	P0
+Mamba-2	Official Mamba	P0
+S4	State Spaces	P1
+S5	S5 PyTorch	P2
+Hyena	Safari	P1
+RWKV	RWKV-LM	P1
+RetNet	TorchScale	P1
+xLSTM	Official xLSTM	P1
+Jamba	Transformers	P1
+Griffin	Google RecurrentGemma	P2
+Reformer	Transformers	P2
+Linear attention	Flash Linear Attention	P1
+Gated DeltaNet	Flash Linear Attention	P1
+Kimi Linear	Flash Linear Attention	P2
+12. Vision-language and multimodal architectures
+Architecture	PyTorch implementation	Priority
+CLIP	OpenCLIP	P0
+SigLIP	Transformers	P1
+BLIP	Salesforce LAVIS	P1
+BLIP-2	Salesforce LAVIS	P1
+InstructBLIP	Salesforce LAVIS	P1
+LLaVA	Official LLaVA	P1
+Qwen-VL family	Transformers	P0
+InternVL	Official InternVL	P1
+Idefics	Transformers	P1
+PaliGemma	Transformers	P1
+Florence-2	Transformers	P1
+SmolVLM	Transformers	P0
+MiniCPM-V	Official MiniCPM-V	P1
+ImageBind	Official ImageBind	P1
+Perceiver	Transformers	P1
+Perceiver IO	Perceiver PyTorch	P1
+Flamingo-style architectures	OpenFlamingo	P2
+BEiT-3	Microsoft UniLM	P2
+13. Audio and speech architectures
+Architecture	PyTorch implementation	Priority
+Audio CNN	PANNs	P0
+CRNN	SpeechBrain	P0
+SincNet	Official SincNet	P0
+WaveNet	WaveNet Vocoder	P1
+WaveRNN	TorchAudio	P1
+Audio Spectrogram Transformer	Official AST	P1
+BEATs	Microsoft UniLM	P1
+wav2vec 2.0	Transformers	P1
+HuBERT	Transformers	P1
+WavLM	Transformers	P1
+Whisper	OpenAI Whisper	P0
+Conformer	NVIDIA NeMo	P0
+RNN Transducer	NVIDIA NeMo	P1
+DeepSpeech2	SpeechBrain foundation	P1
+ECAPA-TDNN	SpeechBrain	P0
+Conv-TasNet	Asteroid	P0
+DPRNN	Asteroid	P1
+SepFormer	SpeechBrain	P1
+Demucs	Official Demucs	P1
+DeepFilterNet	Official DeepFilterNet	P0
+DCCRN	SpeechBrain and native complex blocks	P1
+HiFi-GAN	Official HiFi-GAN	P1
+Tacotron 2	NVIDIA DeepLearningExamples	P1
+FastSpeech 2	FastSpeech2	P1
+VITS	Official VITS	P1
+EnCodec	Meta AudioCraft	P1
+MusicGen	Meta AudioCraft	P2
+14. Time-series architectures
+Architecture	PyTorch implementation	Priority
+FCN1D	tsai	P0
+ResNet1D	tsai	P0
+InceptionTime	tsai	P0
+LSTM-FCN	tsai	P0
+GRU-FCN	tsai	P0
+TCN	TCN	P0
+DeepAR	GluonTS	P1
+N-BEATS	NeuralForecast	P1
+N-HiTS	NeuralForecast	P1
+Temporal Fusion Transformer	PyTorch Forecasting	P0
+Informer	Time Series Library	P1
+Autoformer	Time Series Library	P1
+FEDformer	Time Series Library	P1
+PatchTST	Time Series Library	P0
+TimesNet	Time Series Library	P0
+iTransformer	Time Series Library	P1
+DLinear	Time Series Library	P0
+NLinear	Time Series Library	P0
+TSMixer	NeuralForecast	P1
+TimeMixer	Time Series Library	P1
+Chronos	Amazon Chronos	P1
+TimesFM	Google TimesFM	P1
+MOMENT	Official MOMENT	P1
+Moirai	Salesforce Uni2TS	P1
+15. LiDAR, radar and point-cloud architectures
+Architecture	PyTorch implementation	Priority
+PointNet	PointNet PyTorch	P0
+PointNet++	PointNet++ PyTorch	P0
+DGCNN	PyTorch Geometric	P0
+Point Transformer	Pointcept	P1
+Point Transformer V2/V3	Pointcept	P1
+PointNeXt	Official PointNeXt	P1
+KPConv	KPConv PyTorch	P1
+RandLA-Net	Open3D-ML	P1
+Sparse 3D CNN	MinkowskiEngine	P0
+VoxelNet	MMDetection3D	P1
+SECOND	OpenPCDet	P0
+PointPillars	OpenPCDet	P0
+CenterPoint	OpenPCDet	P0
+PV-RCNN	OpenPCDet	P1
+PV-RCNN++	OpenPCDet	P1
+PointRCNN	OpenPCDet	P1
+Voxel R-CNN	OpenPCDet	P1
+TransFusion	MMDetection3D	P1
+RangeNet++	LiDAR-Bonnetal	P1
+SalsaNext	Official SalsaNext	P1
+Radar object detection	RODNet	P1
+Radar-camera fusion	CenterFusion	P1
+16. Sensor fusion and autonomous vehicle architectures
+Architecture	PyTorch implementation	Priority
+Early fusion network	Native PyTorch	P0
+Late fusion network	Native PyTorch	P0
+Intermediate feature fusion	Native PyTorch	P0
+Gated multimodal fusion	Native PyTorch	P0
+Cross-attention fusion	Native PyTorch	P0
+Temporal sensor fusion	Native PyTorch	P0
+Learned Kalman filter	KalmanNet	P1
+BEVFusion	MIT BEVFusion	P1
+BEVFormer	Official BEVFormer	P1
+Lift-Splat-Shoot	Official LSS	P1
+BEVDet	Official BEVDet	P1
+BEVDepth	Official BEVDepth	P1
+PETR	Official PETR	P2
+DETR3D	Official DETR3D	P2
+SurroundOcc	Official SurroundOcc	P2
+TPVFormer	Official TPVFormer	P2
+UniAD	Official UniAD	P2
+VAD	Official VAD	P2
+TransFuser	Official TransFuser	P1
+Motion forecasting	MTR	P1
+Vectorized trajectory forecasting	LaneGCN	P2
+17. Graph neural networks
+Use PyTorch Geometric as the primary backend. It is MIT-licensed and provides graph neural network layers, datasets, batching and complete model implementations. 
+GitHub
+
+Architecture	PyTorch implementation	Priority
+GCN	PyTorch Geometric	P0
+GAT	PyTorch Geometric	P0
+GATv2	PyTorch Geometric	P1
+GraphSAGE	PyTorch Geometric	P0
+GIN	PyTorch Geometric	P1
+Graph Isomorphism Network with edges	PyTorch Geometric	P1
+ChebNet	PyTorch Geometric	P1
+Graph U-Net	PyTorch Geometric	P1
+Graph autoencoder	PyTorch Geometric	P1
+Variational graph autoencoder	PyTorch Geometric	P1
+Graph Transformer	PyTorch Geometric	P1
+Graph GPS	PyTorch Geometric	P1
+Relational GCN	PyTorch Geometric	P1
+Heterogeneous graph transformer	PyTorch Geometric	P2
+Temporal graph network	PyTorch Geometric	P1
+Message-passing neural network	PyTorch Geometric	P0
+SchNet	PyTorch Geometric	P2
+DimeNet++	PyTorch Geometric	P2
+E(n)-equivariant GNN	EGNN PyTorch	P2
+SE(3) Transformer	SE3 Transformer PyTorch	P2
+18. Generative models
+GAN architectures
+Architecture	PyTorch implementation	Priority
+Vanilla GAN	PyTorch-GAN	P0
+DCGAN	PyTorch Examples	P0
+Conditional GAN	PyTorch-GAN	P1
+WGAN	PyTorch-GAN	P1
+WGAN-GP	PyTorch-GAN	P1
+LSGAN	PyTorch-GAN	P1
+Pix2Pix	CycleGAN and Pix2Pix	P1
+CycleGAN	CycleGAN and Pix2Pix	P1
+StyleGAN2	NVIDIA StyleGAN2-ADA	P2
+StyleGAN3	NVIDIA StyleGAN3	P2
+SRGAN	BasicSR	P1
+ESRGAN	BasicSR	P1
+Diffusion and flow architectures
+Architecture	PyTorch implementation	Priority
+DDPM	Diffusers	P0
+DDIM	Diffusers	P1
+Score-based diffusion	Score SDE PyTorch	P1
+EDM	NVIDIA EDM	P1
+Latent diffusion	CompVis Latent Diffusion	P1
+Stable Diffusion	Diffusers	P1
+SDXL	Diffusers	P1
+Stable Diffusion 3	Diffusers	P2
+Diffusion Transformer (DiT)	Official DiT	P1
+ControlNet	Official ControlNet	P1
+FLUX	Black Forest Labs FLUX	P2
+Flow matching	Meta Flow Matching	P1
+Rectified flow	Rectified Flow	P1
+Video diffusion	Diffusers	P2
+RealNVP	nflows	P1
+Glow-style normalizing flows	nflows foundation	P2
+Neural spline flows	nflows	P1
+19. Image restoration, denoising and super-resolution
+Architecture	PyTorch implementation	Priority
+SRCNN	SRCNN PyTorch	P0
+FSRCNN	FSRCNN PyTorch	P0
+ESPCN	ESPCN PyTorch	P0
+EDSR	BasicSR	P1
+RCAN	BasicSR	P1
+Real-ESRGAN	Official Real-ESRGAN	P1
+DnCNN	KAIR	P0
+FFDNet	KAIR	P0
+DRUNet	KAIR	P1
+NAFNet	Official NAFNet	P0
+Restormer	Official Restormer	P1
+SwinIR	Official SwinIR	P1
+HAT	Official HAT	P2
+MPRNet	Official MPRNet	P1
+MIRNet	Official MIRNet	P1
+Noise2Noise	DeepInv	P1
+Noise2Void	CAREamics	P1
+BasicVSR++	MMagic	P1
+20. Video understanding architectures
+Architecture	PyTorch implementation	Priority
+C3D	MMAction2	P1
+R(2+1)D	TorchVision	P0
+I3D	MMAction2	P1
+SlowFast	PySlowFast	P1
+X3D	PyTorchVideo	P0
+TSM	MMAction2	P0
+TSN	MMAction2	P1
+TimeSformer	Official TimeSformer	P1
+Video Swin Transformer	MMAction2	P1
+MViT	PyTorchVideo	P1
+VideoMAE	Official VideoMAE	P1
+VideoMAE V2	Official VideoMAE V2	P2
+MoViNet	Native PyTorch port, verify upstream references	P1
+21. Reinforcement learning and robotics policies
+These are partly algorithms rather than model architectures. Model Studio should represent the policy architecture separately from the training algorithm.
+Algorithm or architecture	PyTorch implementation	Priority
+DQN	Stable Baselines3	P0
+Double DQN	CleanRL	P0
+Dueling DQN	TorchRL	P1
+Rainbow DQN	Dopamine PyTorch alternatives via TorchRL	P1
+REINFORCE	PyTorch Examples	P0
+A2C	Stable Baselines3	P0
+PPO	Stable Baselines3	P0
+SAC	Stable Baselines3	P0
+TD3	Stable Baselines3	P0
+DDPG	Stable Baselines3	P1
+TRPO	SB3 Contrib	P1
+Recurrent PPO	SB3 Contrib	P1
+Decision Transformer	Transformers	P1
+Dreamer V3	DreamerV3 PyTorch	P2
+MuZero	MuZero General	P2
+Behavioral cloning	Imitation	P0
+GAIL	Imitation	P1
+CQL	d3rlpy	P1
+IQL	d3rlpy	P1
+Diffusion Policy	Official Diffusion Policy	P0
+Action Chunking Transformer	LeRobot	P0
+VQ-BeT	Official VQ-BeT	P1
+OpenVLA	Official OpenVLA	P1
+Pi0/Pi0.5	LeRobot	P1
+SmolVLA	LeRobot	P0
+22. Scientific machine learning and engineering
+This would be a valuable addition if you want Model Studio to grow beyond conventional perception and RF classification.
+Architecture	PyTorch implementation	Priority
+Physics-informed neural networks	DeepXDE	P1
+Fourier Neural Operator	NeuralOperator	P1
+Tensorized FNO	NeuralOperator	P1
+DeepONet	DeepXDE	P1
+Physics-informed neural operator	NeuralOperator	P1
+Graph neural operator	NeuralOperator	P2
+MeshGraphNet	NVIDIA PhysicsNeMo	P1
+Neural ODE	torchdiffeq	P1
+Neural SDE	torchsde	P2
+Neural controlled differential equation	torchcde	P2
+Deep equilibrium model	TorchDEQ	P2
+Learned inverse problems	DeepInv	P1
+Gaussian processes	GPyTorch	P1
+Deep Gaussian processes	GPyTorch	P2
+Bayesian neural networks	Bayesian-Torch	P1
+Probabilistic neural networks	Pyro	P1
+Neural radiance fields	Nerfstudio	P2
+3D Gaussian splatting	gsplat	P2
+23. Anomaly detection architectures
+Architecture	PyTorch implementation	Priority
+Autoencoder anomaly detection	Native PyTorch	P0
+Variational autoencoder anomaly detection	Native PyTorch	P0
+Deep SVDD	Deep SVDD PyTorch	P1
+PaDiM	Anomalib	P0
+PatchCore	Anomalib	P0
+FastFlow	Anomalib	P1
+STFPM	Anomalib	P1
+Reverse Distillation	Anomalib	P1
+EfficientAD	Anomalib	P0
+DRAEM	Anomalib	P1
+CFLOW-AD	Anomalib	P1
+DFKDE	Anomalib	P1
+DFM	Anomalib	P1
+GANomaly	Anomalib	P1
+Anomaly Transformer	Time Series Library	P1
+TranAD	Official TranAD	P1
+24. Tabular neural network architectures
+Architecture	PyTorch implementation	Priority
+Tabular MLP	PyTorch Tabular	P0
+TabNet	PyTorch TabNet	P0
+TabTransformer	PyTorch Tabular	P1
+FT-Transformer	RTDL	P1
+Tabular ResNet	RTDL	P0
+NODE	PyTorch Tabular	P1
+SAINT	Official SAINT	P1
+TabPFN	Prior Labs TabPFN	P1
+DeepFM	DeepCTR-Torch	P2
+Wide & Deep	DeepCTR-Torch	P1
+Deep & Cross Network	DeepCTR-Torch	P1
+DLRM	Official DLRM	P2

@@ -1,0 +1,39 @@
+# Illustrative target qualification request; requires an authorized SDK/device.
+schema_version: 1
+candidate_digest: sha256:replace-with-candidate-bundle-digest
+target:
+  name: Modalix
+  product_revision: required-from-discovery
+  firmware_constraint: required-from-qualification-policy
+  runtime_constraint: required-from-capability-manifest
+  sdk_capability_snapshot: dvc://capabilities/modalix@sha256:replace-with-digest
+
+export:
+  source_format: onnx
+  opset: 17
+  shape_profile: fixed-batch-one-224x224
+  precision: int8
+  calibration_dataset: dvc://datasets/calibration@sha256:replace-with-digest
+  calibration_preprocessing: preprocess.rgb.v1
+
+validation:
+  portable_export_required: true
+  compiler_required: true
+  host_functional_required: true
+  physical_hardware_required: true
+  performance_required: true
+  golden_set: dvc://datasets/golden@sha256:replace-with-digest
+  max_abs_error: required-by-model-specific-policy
+  task_metric_minimum: required-by-model-specific-policy
+
+benchmark:
+  warmup_iterations: 50
+  measured_iterations: 500
+  batch_size: 1
+  report_percentiles: [50, 90, 95, 99]
+  include_preprocess: true
+  include_postprocess: true
+
+release:
+  production_qualification_policy: edge-vision-v1
+  rollback_candidate_digest: sha256:required-qualified-previous-bundle

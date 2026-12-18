@@ -11,6 +11,10 @@ This file contains all atomic tasks for the Model Studio platform. Each task is 
 Format:
 - [ ] TASK-XXXXX: Task Title | Team | Status | Dependencies | Complexity
 
+## Canonical task shards
+
+This pre-existing checklist is preserved. The architecture expansion uses canonical JSONL records and generated family checklists rather than appending thousands of rows to this one file. Start at [`docs/tasks/README.md`](../tasks/README.md), see [`docs/tasks/index.json`](../tasks/index.json), and open the family checklist that matches the task. The generated work currently has 30,104 architecture tasks and 216 reusable-block tasks; no task is verified by being generated.
+
 ---
 
 ## PHASE 0: Environment and Hardware Discovery

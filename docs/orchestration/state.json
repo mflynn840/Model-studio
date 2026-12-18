@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "campaign": "documentation-expansion",
+  "status": "documentation-delivered-product-work-not-started",
+  "active_wave": null,
+  "active_tasks": [],
+  "completed_tasks_in_this_campaign": [],
+  "canonical_task_index": "docs/tasks/index.json",
+  "model_studio_visible_checkboxes": 31987,
+  "model_studio_target": 32000,
+  "sima_runtime_visible_checkboxes": 681,
+  "sima_runtime_target": 18000,
+  "evidence_policy": "Generated or documented tasks remain planned until acceptance evidence is linked."
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "task_count": 30320,
+  "architecture_task_count": 30104,
+  "architecture_count": 568,
+  "reusable_block_task_count": 216,
+  "reusable_component_count": 36,
+  "domains": [
+    {
+      "id": "architecture_registry",
+      "repository": "model-studio",
+      "canonical_records": "docs/tasks/domains/architecture_registry.jsonl",
+      "generated_checklists": [
+        "docs/tasks/generated/architecture-01-foundational-neural-network-architectures.md",
+        "docs/tasks/generated/architecture-02-cnn-backbones-and-image-classification.md",
+        "docs/tasks/generated/architecture-03-vision-transformers-and-hybrid-backbones.md",
+        "docs/tasks/generated/architecture-04-object-detection.md",
+        "docs/tasks/generated/architecture-05-image-segmentation.md",
+        "docs/tasks/generated/architecture-06-pose-estimation.md",
+        "docs/tasks/generated/architecture-07-depth-estimation-stereo-vision-and-optical-flow.md",
+        "docs/tasks/generated/architecture-08-object-tracking-and-re-identification.md",
+        "docs/tasks/generated/architecture-09-rfml-and-signal-processing-architectures.md",
+        "docs/tasks/generated/architecture-10-autoencoders-and-representation-learning.md",
+        "docs/tasks/generated/architecture-11-language-models-and-transformer-architectures.md",
+        "docs/tasks/generated/architecture-12-vision-language-and-multimodal-architectures.md",
+        "docs/tasks/generated/architecture-13-audio-and-speech-architectures.md",
+        "docs/tasks/generated/architecture-14-time-series-architectures.md",
+        "docs/tasks/generated/architecture-15-lidar-radar-and-point-cloud-architectures.md",
+        "docs/tasks/generated/architecture-16-sensor-fusion-and-autonomous-vehicle-architectures.md",
+        "docs/tasks/generated/architecture-17-graph-neural-networks.md",
+        "docs/tasks/generated/architecture-18-generative-models.md",
+        "docs/tasks/generated/architecture-19-image-restoration-denoising-and-super-resolution.md",
+        "docs/tasks/generated/architecture-20-video-understanding-architectures.md",
+        "docs/tasks/generated/architecture-21-reinforcement-learning-and-robotics-policies.md",
+        "docs/tasks/generated/architecture-22-scientific-machine-learning-and-engineering.md",
+        "docs/tasks/generated/architecture-23-anomaly-detection-architectures.md",
+        "docs/tasks/generated/architecture-24-tabular-neural-network-architectures.md"
+      ],
+      "families": [
+        {
+          "family_id": "ms.arch.family.01",
+          "family": "Foundational neural network architectures",
+          "entries": 19,
+          "checklist": "docs/tasks/generated/architecture-01-foundational-neural-network-architectures.md",
+          "specification": "docs/architectures/specifications/families/01-foundational-neural-network-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.02",
+          "family": "CNN backbones and image classification",
+          "entries": 40,
+          "checklist": "docs/tasks/generated/architecture-02-cnn-backbones-and-image-classification.md",
+          "specification": "docs/architectures/specifications/families/02-cnn-backbones-and-image-classification.md"
+        },
+        {
+          "family_id": "ms.arch.family.03",
+          "family": "Vision transformers and hybrid backbones",
+          "entries": 23,
+          "checklist": "docs/tasks/generated/architecture-03-vision-transformers-and-hybrid-backbones.md",
+          "specification": "docs/architectures/specifications/families/03-vision-transformers-and-hybrid-backbones.md"
+        },
+        {
+          "family_id": "ms.arch.family.04",
+          "family": "Object detection",
+          "entries": 38,
+          "checklist": "docs/tasks/generated/architecture-04-object-detection.md",
+          "specification": "docs/architectures/specifications/families/04-object-detection.md"
+        },
+        {
+          "family_id": "ms.arch.family.05",
+          "family": "Image segmentation",
+          "entries": 24,
+          "checklist": "docs/tasks/generated/architecture-05-image-segmentation.md",
+          "specification": "docs/architectures/specifications/families/05-image-segmentation.md"
+        },
+        {
+          "family_id": "ms.arch.family.06",
+          "family": "Pose estimation",
+          "entries": 17,
+          "checklist": "docs/tasks/generated/architecture-06-pose-estimation.md",
+          "specification": "docs/architectures/specifications/families/06-pose-estimation.md"
+        },
+        {
+          "family_id": "ms.arch.family.07",
+          "family": "Depth estimation, stereo vision and optical flow",
+          "entries": 18,
+          "checklist": "docs/tasks/generated/architecture-07-depth-estimation-stereo-vision-and-optical-flow.md",
+          "specification": "docs/architectures/specifications/families/07-depth-estimation-stereo-vision-and-optical-flow.md"
+        },
+        {
+          "family_id": "ms.arch.family.08",
+          "family": "Object tracking and re-identification",
+          "entries": 14,
+          "checklist": "docs/tasks/generated/architecture-08-object-tracking-and-re-identification.md",
+          "specification": "docs/architectures/specifications/families/08-object-tracking-and-re-identification.md"
+        },
+        {
+          "family_id": "ms.arch.family.09",
+          "family": "RFML and signal processing architectures",
+          "entries": 37,
+          "checklist": "docs/tasks/generated/architecture-09-rfml-and-signal-processing-architectures.md",
+          "specification": "docs/architectures/specifications/families/09-rfml-and-signal-processing-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.10",
+          "family": "Autoencoders and representation learning",
+          "entries": 22,
+          "checklist": "docs/tasks/generated/architecture-10-autoencoders-and-representation-learning.md",
+          "specification": "docs/architectures/specifications/families/10-autoencoders-and-representation-learning.md"
+        },
+        {
+          "family_id": "ms.arch.family.11",
+          "family": "Language models and transformer architectures",
+          "entries": 53,
+          "checklist": "docs/tasks/generated/architecture-11-language-models-and-transformer-architectures.md",
+          "specification": "docs/architectures/specifications/families/11-language-models-and-transformer-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.12",
+          "family": "Vision-language and multimodal architectures",
+          "entries": 18,
+          "checklist": "docs/tasks/generated/architecture-12-vision-language-and-multimodal-architectures.md",
+          "specification": "docs/architectures/specifications/families/12-vision-language-and-multimodal-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.13",
+          "family": "Audio and speech architectures",
+          "entries": 27,
+          "checklist": "docs/tasks/generated/architecture-13-audio-and-speech-architectures.md",
+          "specification": "docs/architectures/specifications/families/13-audio-and-speech-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.14",
+          "family": "Time-series architectures",
+          "entries": 24,
+          "checklist": "docs/tasks/generated/architecture-14-time-series-architectures.md",
+          "specification": "docs/architectures/specifications/families/14-time-series-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.15",
+          "family": "LiDAR, radar and point-cloud architectures",
+          "entries": 22,
+          "checklist": "docs/tasks/generated/architecture-15-lidar-radar-and-point-cloud-architectures.md",
+          "specification": "docs/architectures/specifications/families/15-lidar-radar-and-point-cloud-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.16",
+          "family": "Sensor fusion and autonomous vehicle architectures",
+          "entries": 21,
+          "checklist": "docs/tasks/generated/architecture-16-sensor-fusion-and-autonomous-vehicle-architectures.md",
+          "specification": "docs/architectures/specifications/families/16-sensor-fusion-and-autonomous-vehicle-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.17",
+          "family": "Graph neural networks",
+          "entries": 20,
+          "checklist": "docs/tasks/generated/architecture-17-graph-neural-networks.md",
+          "specification": "docs/architectures/specifications/families/17-graph-neural-networks.md"
+        },
+        {
+          "family_id": "ms.arch.family.18",
+          "family": "Generative models",
+          "entries": 29,
+          "checklist": "docs/tasks/generated/architecture-18-generative-models.md",
+          "specification": "docs/architectures/specifications/families/18-generative-models.md"
+        },
+        {
+          "family_id": "ms.arch.family.19",
+          "family": "Image restoration, denoising and super-resolution",
+          "entries": 18,
+          "checklist": "docs/tasks/generated/architecture-19-image-restoration-denoising-and-super-resolution.md",
+          "specification": "docs/architectures/specifications/families/19-image-restoration-denoising-and-super-resolution.md"
+        },
+        {
+          "family_id": "ms.arch.family.20",
+          "family": "Video understanding architectures",
+          "entries": 13,
+          "checklist": "docs/tasks/generated/architecture-20-video-understanding-architectures.md",
+          "specification": "docs/architectures/specifications/families/20-video-understanding-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.21",
+          "family": "Reinforcement learning and robotics policies",
+          "entries": 25,
+          "checklist": "docs/tasks/generated/architecture-21-reinforcement-learning-and-robotics-policies.md",
+          "specification": "docs/architectures/specifications/families/21-reinforcement-learning-and-robotics-policies.md"
+        },
+        {
+          "family_id": "ms.arch.family.22",
+          "family": "Scientific machine learning and engineering",
+          "entries": 18,
+          "checklist": "docs/tasks/generated/architecture-22-scientific-machine-learning-and-engineering.md",
+          "specification": "docs/architectures/specifications/families/22-scientific-machine-learning-and-engineering.md"
+        },
+        {
+          "family_id": "ms.arch.family.23",
+          "family": "Anomaly detection architectures",
+          "entries": 16,
+          "checklist": "docs/tasks/generated/architecture-23-anomaly-detection-architectures.md",
+          "specification": "docs/architectures/specifications/families/23-anomaly-detection-architectures.md"
+        },
+        {
+          "family_id": "ms.arch.family.24",
+          "family": "Tabular neural network architectures",
+          "entries": 12,
+          "checklist": "docs/tasks/generated/architecture-24-tabular-neural-network-architectures.md",
+          "specification": "docs/architectures/specifications/families/24-tabular-neural-network-architectures.md"
+        }
+      ]
+    },
+    {
+      "id": "reusable_blocks",
+      "repository": "model-studio",
+      "canonical_records": "docs/tasks/domains/reusable_blocks.jsonl",
+      "generated_checklists": [
+        "docs/tasks/generated/reusable-blocks.md"
+      ],
+      "component_count": 36
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://model-studio.local/schemas/task.schema.json",
+  "title": "Model Studio canonical implementation task",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "repository", "domain", "subsystem", "feature", "status", "priority", "complexity", "dependencies", "requirement_refs", "specification_refs", "objective", "implementation", "interfaces", "failure_modes", "acceptance_criteria", "verification", "estimated_scope", "evidence_required"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]+$"},
+    "title": {"type": "string", "minLength": 8},
+    "repository": {"const": "model-studio"},
+    "domain": {"type": "string", "minLength": 1},
+    "subsystem": {"type": "string", "minLength": 1},
+    "feature": {"type": "string", "minLength": 1},
+    "target": {"type": "string", "minLength": 1},
+    "status": {"enum": ["planned", "ready", "in_progress", "implemented", "under_review", "tests_passed", "hardware_validation_pending", "verified", "blocked"]},
+    "priority": {"enum": ["P0", "P1", "P2", "P3"]},
+    "complexity": {"enum": ["small", "medium", "large"]},
+    "dependencies": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "requirement_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "specification_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "objective": {"type": "string", "minLength": 20},
+    "implementation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["expected_behavior", "constraints", "expected_files"],
+      "properties": {
+        "expected_behavior": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "constraints": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "expected_files": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "interfaces": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inputs", "outputs"],
+      "properties": {
+        "inputs": {"type": "array", "items": {"type": "string"}},
+        "outputs": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "failure_modes": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "acceptance_criteria": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit_tests", "integration_tests", "hardware_required", "sdk_required"],
+      "properties": {
+        "unit_tests": {"type": "array", "items": {"type": "string"}},
+        "integration_tests": {"type": "array", "items": {"type": "string"}},
+        "hardware_required": {"type": "boolean"},
+        "sdk_required": {"type": "boolean"}
+      }
+    },
+    "estimated_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["implementation_files", "test_files", "documentation_files"],
+      "properties": {
+        "implementation_files": {"type": "integer", "minimum": 0},
+        "test_files": {"type": "integer", "minimum": 0},
+        "documentation_files": {"type": "integer", "minimum": 0}
+      }
+    },
+    "evidence_required": {"type": "boolean"}
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://model-studio.local/schemas/architecture-registry.schema.json",
+  "title": "Model Studio architecture registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "inventory_entries", "architectures"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "inventory_entries": {"type": "integer", "minimum": 0},
+    "architectures": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/architecture"}
+    }
+  },
+  "$defs": {
+    "architecture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "name", "family_id", "family", "inventory_source_label", "priority_seed",
+        "implementation_strategy_candidate", "source_repository_url", "source_repository_commit",
+        "source_license", "upstream_repository_license", "pretrained_weight_license",
+        "research_paper_refs", "research_paper_coverage_note", "reference_code_snapshot_status",
+        "source_review_status", "model_studio_status", "training_status", "portable_export_status",
+        "target_compatibility_status", "quantization_status", "native_compilation_status",
+        "host_functional_validation_status", "physical_hardware_execution_status",
+        "hardware_performance_status", "production_qualification_status", "target_evidence",
+        "specification", "evidence_note", "task_ids"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^ms\\.arch\\.[0-9]{2}\\.[a-z0-9.-]+$"},
+        "name": {"type": "string", "minLength": 1},
+        "family_id": {"type": "string", "pattern": "^ms\\.arch\\.family\\.[0-9]{2}$"},
+        "family": {"type": "string", "minLength": 1},
+        "inventory_source_label": {"type": "string"},
+        "priority_seed": {"enum": ["P0", "P1", "P2", "P3"]},
+        "implementation_strategy_candidate": {
+          "enum": [
+            "native-pytorch",
+            "upstream-adapter-candidate",
+            "specialized-framework",
+            "research-isolation-until-reviewed",
+            "isolated-upstream-adapter-license-review-required",
+            "deferred-until-source-identified"
+          ]
+        },
+        "source_repository_url": {"type": ["string", "null"], "format": "uri"},
+        "source_repository_commit": {"type": ["string", "null"]},
+        "source_license": {"type": "string", "minLength": 1},
+        "upstream_repository_license": {"type": "string", "minLength": 1},
+        "pretrained_weight_license": {"type": "string", "minLength": 1},
+        "research_paper_refs": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "research_paper_coverage_note": {"type": "string"},
+        "reference_code_snapshot_status": {"type": "string"},
+        "source_review_status": {"type": "string"},
+        "model_studio_status": {"type": "string"},
+        "training_status": {"type": "string"},
+        "portable_export_status": {"type": "string"},
+        "target_compatibility_status": {"type": "string"},
+        "quantization_status": {"type": "string"},
+        "native_compilation_status": {"type": "string"},
+        "host_functional_validation_status": {"type": "string"},
+        "physical_hardware_execution_status": {"type": "string"},
+        "hardware_performance_status": {"type": "string"},
+        "production_qualification_status": {"type": "string"},
+        "target_evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["LiteRT", "TensorRT", "Hailo", "Modalix"],
+          "properties": {
+            "LiteRT": {"$ref": "#/$defs/targetEvidence"},
+            "TensorRT": {"$ref": "#/$defs/targetEvidence"},
+            "Hailo": {"$ref": "#/$defs/targetEvidence"},
+            "Modalix": {"$ref": "#/$defs/targetEvidence"}
+          }
+        },
+        "specification": {"type": "string", "minLength": 1},
+        "evidence_note": {"type": "string"},
+        "task_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^MS-ARCH-(REG|TGT)-[0-9]{6}$"}}
+      }
+    },
+    "targetEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "compatibility", "quantization", "native_compilation", "target_preparation",
+        "host_functional_validation", "physical_hardware_execution", "hardware_performance",
+        "production_qualification"
+      ],
+      "properties": {
+        "compatibility": {"type": "string"},
+        "quantization": {"type": "string"},
+        "native_compilation": {"type": "string"},
+        "target_preparation": {"type": "string"},
+        "host_functional_validation": {"type": "string"},
+        "physical_hardware_execution": {"type": "string"},
+        "hardware_performance": {"type": "string"},
+        "production_qualification": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "downloaded_from": "https://arxiv.org/pdf/{arxiv_id}",
+  "downloaded_at": "2026-12-18",
+  "inventory_coverage_complete": false,
+  "papers": [
+    {"arxiv_id":"1505.04597","title":"U-Net: Convolutional Networks for Biomedical Image Segmentation","path":"1505.04597.pdf","sha256":"a3172b2124f38e260dc2c7ed968d87c31bc94dbc19a42a7ab3dcbd7534319c44","license_review":"pending"},
+    {"arxiv_id":"1606.06650","title":"3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation","path":"1606.06650.pdf","sha256":"267ba70094e23ce2655481eec5bca7cea98eb4797390daa94476196a1aa31067","license_review":"pending"},
+    {"arxiv_id":"1512.03385","title":"Deep Residual Learning for Image Recognition","path":"1512.03385.pdf","sha256":"1e0651b6810ecba34a3dbc5b5b0209226f889004607c1f203540a48d64e5a93a","license_review":"pending"},
+    {"arxiv_id":"1801.04381","title":"MobileNetV2: Inverted Residuals and Linear Bottlenecks","path":"1801.04381.pdf","sha256":"1f4c30fa6b938c0b7a4d82bc274077dbece70e7cd553a69f591eba7482b51736","license_review":"pending"},
+    {"arxiv_id":"1905.11946","title":"EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks","path":"1905.11946.pdf","sha256":"af6b1bd620f81bfaea81edf8227484588e1fcc2427d6b5020fa17454d7566c70","license_review":"pending"},
+    {"arxiv_id":"2010.11929","title":"An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale","path":"2010.11929.pdf","sha256":"8ce7b83971a14508ca711a27c875c9b6914c4f6767cf3150fb1ca6c07aa056d6","license_review":"pending"},
+    {"arxiv_id":"2103.14030","title":"Swin Transformer: Hierarchical Vision Transformer using Shifted Windows","path":"2103.14030.pdf","sha256":"dfdc7631fe2a35bb5892080b9c0eeadc4432d55cf1856f84bc88802efa877a7c","license_review":"pending"},
+    {"arxiv_id":"2005.12872","title":"End-to-End Object Detection with Transformers","path":"2005.12872.pdf","sha256":"d4b846bd44896e1d21527f48eddc422c263c9a4f8a3fa4be249750956882698d","license_review":"pending"},
+    {"arxiv_id":"2107.08430","title":"YOLOX: Exceeding YOLO Series in 2021","path":"2107.08430.pdf","sha256":"8b3d8689b65887885b5f6f1061ff9c278a59bcdfa2063ca0a0484d00040e8889","license_review":"pending"},
+    {"arxiv_id":"2205.11487","title":"Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding","path":"2205.11487.pdf","sha256":"0c168c11ddb3757d82a8f45355118df679bbd254364cc3370dfb3034b396c53a","license_review":"pending"},
+    {"arxiv_id":"2304.07193","title":"DINOv2: Learning Robust Visual Features without Supervision","path":"2304.07193.pdf","sha256":"3add205547f3ece5fb1ac7a91720aa9fabf02d9cde29a096643ff022449f3e91","license_review":"pending"},
+    {"arxiv_id":"2312.00752","title":"Mamba: Linear-Time Sequence Modeling with Selective State Spaces","path":"2312.00752.pdf","sha256":"adf70ed1803c85b1899dec3e21f3af0b124411439e8654b840ea65f7b9f52b2e","license_review":"pending"},
+    {"arxiv_id":"2508.10104","title":"DINOv3","path":"2508.10104.pdf","sha256":"6bb2be8874bc354bef485cbc79afbb7b9080e59066d296efc359628586e31927","license_review":"pending"},
+    {"arxiv_id":"2104.14294","title":"Emerging Properties in Self-Supervised Vision Transformers","path":"2104.14294.pdf","sha256":"aa464cfd59a428890190bea1065823a491a853478b4fb2a25f5eb44d442ce296","license_review":"pending"},
+    {"arxiv_id":"2111.09883","title":"Swin Transformer V2: Scaling Up Capacity and Resolution","path":"2111.09883.pdf","sha256":"6580c1c10e0385adcbe19d1a4b0f27d94858c767a9101ba786d604265f2e9672","license_review":"pending"},
+    {"arxiv_id":"2405.21060","title":"Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality","path":"2405.21060.pdf","sha256":"6fe16414fa471a5ab150cddcba5840d3a94e347e96992c50c12c1fb8b919479f","license_review":"pending"},
+    {"arxiv_id":"2207.09918","title":"Large Scale Radio Frequency Signal Classification","path":"2207.09918.pdf","sha256":"8f8d6f82fc59ef4861ad10e7b02aef19d38fb3d50c1dd878f1eaeb6f42639e96","license_review":"pending"}
+  ]
+}

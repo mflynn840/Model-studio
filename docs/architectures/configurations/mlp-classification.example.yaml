@@ -1,0 +1,68 @@
+# Illustrative strict config contract; no Model Studio config loader exists yet.
+schema_version: 1
+experiment_name: tabular-mlp-baseline
+seed: 41
+
+architecture:
+  id: ms.arch.01.multilayer-perceptron-mlp
+  implementation_kind: native-pytorch
+  implementation_version: 1
+  variant: dense_relu_v1
+  params:
+    input_features: 128
+    hidden_features: [256, 128]
+    output_features: 4
+    activation: relu.v1
+    normalization: layer_norm
+    dropout: 0.1
+    bias: true
+    output_activation: null
+
+inputs:
+  - name: features
+    semantic: tabular_features
+    dtype: float32
+    shape: [null, 128]
+    axes: [batch, feature]
+    layout: BF
+    value_range: null
+    preprocessing_ref: tabular.normalize.v1
+outputs:
+  - name: logits
+    semantic: class_logits
+    dtype: float32
+    shape: [null, 4]
+    axes: [batch, class]
+    label_map_ref: labels.v1
+
+task:
+  id: multiclass_classification
+  num_classes: 4
+  loss: cross_entropy_logits.v1
+  primary_metric: macro_f1.v1
+
+dataset:
+  dvc_revision: dvc://datasets/example-tabular@sha256:replace-with-resolved-digest
+  train_split: train
+  validation_split: validation
+  test_split: test
+  calibration_split: calibration
+
+training:
+  backend: lightning
+  max_epochs: 100
+  batch_size: 128
+  precision: 32-true
+  gradient_accumulation: 1
+  deterministic: true
+  checkpoint_monitor: validation.macro_f1
+  checkpoint_mode: max
+
+optimizer:
+  name: adamw
+  learning_rate: 0.0003
+  weight_decay: 0.01
+
+tracking:
+  provider: mlflow
+  experiment: tabular-baselines

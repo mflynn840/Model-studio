@@ -1,0 +1,1047 @@
+# Scientific machine learning and engineering architecture evidence checklist
+
+Generated from `registry/architectures.json` source inventory and canonical task records. Check a task only after attaching evidence.
+
+## Physics-informed neural networks (`ms.arch.22.physics-informed-neural-networks`)
+
+Suggested source: DeepXDE · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013051` Resolve and pin the upstream implementation: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013052` Verify implementation code license: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013053` Curate a license-compliant reference source snapshot: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013054` Verify pretrained-weight terms separately: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013055` Resolve the research paper and rights record: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013056` Inspect implementation, dependencies, and mathematical operations: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013057` Lock isolated architecture dependencies: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013058` Specify input, output, and shape contracts: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013059` Define supported variants and configuration schema: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013060` Verify config validation and model construction: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013061` Validate shape, parameter, compute, and memory estimates: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013062` Specify modality, dataset, preprocessing, and postprocessing: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013063` Build a deterministic architecture data fixture: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013064` Specify training, losses, metrics, and reproducibility: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013065` Run a minimal training and evaluation workflow: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013066` Specify pretrained loading and checkpoint conversion: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013067` Verify checkpoint round-trip and training resume: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013068` Specify surgery and pruning support: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013069` Specify quantization and distillation support: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013070` Specify architecture search dimensions and constraints: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013071` Verify portable export and runtime parity: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013072` Package architecture-specific deployment metadata: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013073` Analyze accelerator target compatibility: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013074` Verify numerical and gradient behavior: Physics-informed neural networks
+- [ ] `MS-ARCH-REG-013075` Specify model-family qualification policy: Physics-informed neural networks
+- [ ] `MS-ARCH-TGT-014617` Analyze architecture compatibility: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014618` Verify target quantization: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014619` Verify target compilation or delegate preparation: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014620` Verify host functional execution: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014621` Verify physical hardware execution: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014622` Verify hardware performance: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014623` Complete production qualification: Physics-informed neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-014624` Analyze architecture compatibility: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014625` Verify target quantization: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014626` Verify target compilation or delegate preparation: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014627` Verify host functional execution: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014628` Verify physical hardware execution: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014629` Verify hardware performance: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014630` Complete production qualification: Physics-informed neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-014631` Analyze architecture compatibility: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014632` Verify target quantization: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014633` Verify target compilation or delegate preparation: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014634` Verify host functional execution: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014635` Verify physical hardware execution: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014636` Verify hardware performance: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014637` Complete production qualification: Physics-informed neural networks on Hailo
+- [ ] `MS-ARCH-TGT-014638` Analyze architecture compatibility: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014639` Verify target quantization: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014640` Verify target compilation or delegate preparation: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014641` Verify host functional execution: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014642` Verify physical hardware execution: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014643` Verify hardware performance: Physics-informed neural networks on Modalix
+- [ ] `MS-ARCH-TGT-014644` Complete production qualification: Physics-informed neural networks on Modalix
+
+## Fourier Neural Operator (`ms.arch.22.fourier-neural-operator`)
+
+Suggested source: NeuralOperator · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013076` Resolve and pin the upstream implementation: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013077` Verify implementation code license: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013078` Curate a license-compliant reference source snapshot: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013079` Verify pretrained-weight terms separately: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013080` Resolve the research paper and rights record: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013081` Inspect implementation, dependencies, and mathematical operations: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013082` Lock isolated architecture dependencies: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013083` Specify input, output, and shape contracts: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013084` Define supported variants and configuration schema: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013085` Verify config validation and model construction: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013086` Validate shape, parameter, compute, and memory estimates: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013087` Specify modality, dataset, preprocessing, and postprocessing: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013088` Build a deterministic architecture data fixture: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013089` Specify training, losses, metrics, and reproducibility: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013090` Run a minimal training and evaluation workflow: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013091` Specify pretrained loading and checkpoint conversion: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013092` Verify checkpoint round-trip and training resume: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013093` Specify surgery and pruning support: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013094` Specify quantization and distillation support: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013095` Specify architecture search dimensions and constraints: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013096` Verify portable export and runtime parity: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013097` Package architecture-specific deployment metadata: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013098` Analyze accelerator target compatibility: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013099` Verify numerical and gradient behavior: Fourier Neural Operator
+- [ ] `MS-ARCH-REG-013100` Specify model-family qualification policy: Fourier Neural Operator
+- [ ] `MS-ARCH-TGT-014645` Analyze architecture compatibility: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014646` Verify target quantization: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014647` Verify target compilation or delegate preparation: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014648` Verify host functional execution: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014649` Verify physical hardware execution: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014650` Verify hardware performance: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014651` Complete production qualification: Fourier Neural Operator on LiteRT
+- [ ] `MS-ARCH-TGT-014652` Analyze architecture compatibility: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014653` Verify target quantization: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014654` Verify target compilation or delegate preparation: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014655` Verify host functional execution: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014656` Verify physical hardware execution: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014657` Verify hardware performance: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014658` Complete production qualification: Fourier Neural Operator on TensorRT
+- [ ] `MS-ARCH-TGT-014659` Analyze architecture compatibility: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014660` Verify target quantization: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014661` Verify target compilation or delegate preparation: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014662` Verify host functional execution: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014663` Verify physical hardware execution: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014664` Verify hardware performance: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014665` Complete production qualification: Fourier Neural Operator on Hailo
+- [ ] `MS-ARCH-TGT-014666` Analyze architecture compatibility: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014667` Verify target quantization: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014668` Verify target compilation or delegate preparation: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014669` Verify host functional execution: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014670` Verify physical hardware execution: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014671` Verify hardware performance: Fourier Neural Operator on Modalix
+- [ ] `MS-ARCH-TGT-014672` Complete production qualification: Fourier Neural Operator on Modalix
+
+## Tensorized FNO (`ms.arch.22.tensorized-fno`)
+
+Suggested source: NeuralOperator · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013101` Resolve and pin the upstream implementation: Tensorized FNO
+- [ ] `MS-ARCH-REG-013102` Verify implementation code license: Tensorized FNO
+- [ ] `MS-ARCH-REG-013103` Curate a license-compliant reference source snapshot: Tensorized FNO
+- [ ] `MS-ARCH-REG-013104` Verify pretrained-weight terms separately: Tensorized FNO
+- [ ] `MS-ARCH-REG-013105` Resolve the research paper and rights record: Tensorized FNO
+- [ ] `MS-ARCH-REG-013106` Inspect implementation, dependencies, and mathematical operations: Tensorized FNO
+- [ ] `MS-ARCH-REG-013107` Lock isolated architecture dependencies: Tensorized FNO
+- [ ] `MS-ARCH-REG-013108` Specify input, output, and shape contracts: Tensorized FNO
+- [ ] `MS-ARCH-REG-013109` Define supported variants and configuration schema: Tensorized FNO
+- [ ] `MS-ARCH-REG-013110` Verify config validation and model construction: Tensorized FNO
+- [ ] `MS-ARCH-REG-013111` Validate shape, parameter, compute, and memory estimates: Tensorized FNO
+- [ ] `MS-ARCH-REG-013112` Specify modality, dataset, preprocessing, and postprocessing: Tensorized FNO
+- [ ] `MS-ARCH-REG-013113` Build a deterministic architecture data fixture: Tensorized FNO
+- [ ] `MS-ARCH-REG-013114` Specify training, losses, metrics, and reproducibility: Tensorized FNO
+- [ ] `MS-ARCH-REG-013115` Run a minimal training and evaluation workflow: Tensorized FNO
+- [ ] `MS-ARCH-REG-013116` Specify pretrained loading and checkpoint conversion: Tensorized FNO
+- [ ] `MS-ARCH-REG-013117` Verify checkpoint round-trip and training resume: Tensorized FNO
+- [ ] `MS-ARCH-REG-013118` Specify surgery and pruning support: Tensorized FNO
+- [ ] `MS-ARCH-REG-013119` Specify quantization and distillation support: Tensorized FNO
+- [ ] `MS-ARCH-REG-013120` Specify architecture search dimensions and constraints: Tensorized FNO
+- [ ] `MS-ARCH-REG-013121` Verify portable export and runtime parity: Tensorized FNO
+- [ ] `MS-ARCH-REG-013122` Package architecture-specific deployment metadata: Tensorized FNO
+- [ ] `MS-ARCH-REG-013123` Analyze accelerator target compatibility: Tensorized FNO
+- [ ] `MS-ARCH-REG-013124` Verify numerical and gradient behavior: Tensorized FNO
+- [ ] `MS-ARCH-REG-013125` Specify model-family qualification policy: Tensorized FNO
+- [ ] `MS-ARCH-TGT-014673` Analyze architecture compatibility: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014674` Verify target quantization: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014675` Verify target compilation or delegate preparation: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014676` Verify host functional execution: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014677` Verify physical hardware execution: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014678` Verify hardware performance: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014679` Complete production qualification: Tensorized FNO on LiteRT
+- [ ] `MS-ARCH-TGT-014680` Analyze architecture compatibility: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014681` Verify target quantization: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014682` Verify target compilation or delegate preparation: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014683` Verify host functional execution: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014684` Verify physical hardware execution: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014685` Verify hardware performance: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014686` Complete production qualification: Tensorized FNO on TensorRT
+- [ ] `MS-ARCH-TGT-014687` Analyze architecture compatibility: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014688` Verify target quantization: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014689` Verify target compilation or delegate preparation: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014690` Verify host functional execution: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014691` Verify physical hardware execution: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014692` Verify hardware performance: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014693` Complete production qualification: Tensorized FNO on Hailo
+- [ ] `MS-ARCH-TGT-014694` Analyze architecture compatibility: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014695` Verify target quantization: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014696` Verify target compilation or delegate preparation: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014697` Verify host functional execution: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014698` Verify physical hardware execution: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014699` Verify hardware performance: Tensorized FNO on Modalix
+- [ ] `MS-ARCH-TGT-014700` Complete production qualification: Tensorized FNO on Modalix
+
+## DeepONet (`ms.arch.22.deeponet`)
+
+Suggested source: DeepXDE · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013126` Resolve and pin the upstream implementation: DeepONet
+- [ ] `MS-ARCH-REG-013127` Verify implementation code license: DeepONet
+- [ ] `MS-ARCH-REG-013128` Curate a license-compliant reference source snapshot: DeepONet
+- [ ] `MS-ARCH-REG-013129` Verify pretrained-weight terms separately: DeepONet
+- [ ] `MS-ARCH-REG-013130` Resolve the research paper and rights record: DeepONet
+- [ ] `MS-ARCH-REG-013131` Inspect implementation, dependencies, and mathematical operations: DeepONet
+- [ ] `MS-ARCH-REG-013132` Lock isolated architecture dependencies: DeepONet
+- [ ] `MS-ARCH-REG-013133` Specify input, output, and shape contracts: DeepONet
+- [ ] `MS-ARCH-REG-013134` Define supported variants and configuration schema: DeepONet
+- [ ] `MS-ARCH-REG-013135` Verify config validation and model construction: DeepONet
+- [ ] `MS-ARCH-REG-013136` Validate shape, parameter, compute, and memory estimates: DeepONet
+- [ ] `MS-ARCH-REG-013137` Specify modality, dataset, preprocessing, and postprocessing: DeepONet
+- [ ] `MS-ARCH-REG-013138` Build a deterministic architecture data fixture: DeepONet
+- [ ] `MS-ARCH-REG-013139` Specify training, losses, metrics, and reproducibility: DeepONet
+- [ ] `MS-ARCH-REG-013140` Run a minimal training and evaluation workflow: DeepONet
+- [ ] `MS-ARCH-REG-013141` Specify pretrained loading and checkpoint conversion: DeepONet
+- [ ] `MS-ARCH-REG-013142` Verify checkpoint round-trip and training resume: DeepONet
+- [ ] `MS-ARCH-REG-013143` Specify surgery and pruning support: DeepONet
+- [ ] `MS-ARCH-REG-013144` Specify quantization and distillation support: DeepONet
+- [ ] `MS-ARCH-REG-013145` Specify architecture search dimensions and constraints: DeepONet
+- [ ] `MS-ARCH-REG-013146` Verify portable export and runtime parity: DeepONet
+- [ ] `MS-ARCH-REG-013147` Package architecture-specific deployment metadata: DeepONet
+- [ ] `MS-ARCH-REG-013148` Analyze accelerator target compatibility: DeepONet
+- [ ] `MS-ARCH-REG-013149` Verify numerical and gradient behavior: DeepONet
+- [ ] `MS-ARCH-REG-013150` Specify model-family qualification policy: DeepONet
+- [ ] `MS-ARCH-TGT-014701` Analyze architecture compatibility: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014702` Verify target quantization: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014703` Verify target compilation or delegate preparation: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014704` Verify host functional execution: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014705` Verify physical hardware execution: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014706` Verify hardware performance: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014707` Complete production qualification: DeepONet on LiteRT
+- [ ] `MS-ARCH-TGT-014708` Analyze architecture compatibility: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014709` Verify target quantization: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014710` Verify target compilation or delegate preparation: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014711` Verify host functional execution: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014712` Verify physical hardware execution: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014713` Verify hardware performance: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014714` Complete production qualification: DeepONet on TensorRT
+- [ ] `MS-ARCH-TGT-014715` Analyze architecture compatibility: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014716` Verify target quantization: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014717` Verify target compilation or delegate preparation: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014718` Verify host functional execution: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014719` Verify physical hardware execution: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014720` Verify hardware performance: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014721` Complete production qualification: DeepONet on Hailo
+- [ ] `MS-ARCH-TGT-014722` Analyze architecture compatibility: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014723` Verify target quantization: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014724` Verify target compilation or delegate preparation: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014725` Verify host functional execution: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014726` Verify physical hardware execution: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014727` Verify hardware performance: DeepONet on Modalix
+- [ ] `MS-ARCH-TGT-014728` Complete production qualification: DeepONet on Modalix
+
+## Physics-informed neural operator (`ms.arch.22.physics-informed-neural-operator`)
+
+Suggested source: NeuralOperator · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013151` Resolve and pin the upstream implementation: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013152` Verify implementation code license: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013153` Curate a license-compliant reference source snapshot: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013154` Verify pretrained-weight terms separately: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013155` Resolve the research paper and rights record: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013156` Inspect implementation, dependencies, and mathematical operations: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013157` Lock isolated architecture dependencies: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013158` Specify input, output, and shape contracts: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013159` Define supported variants and configuration schema: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013160` Verify config validation and model construction: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013161` Validate shape, parameter, compute, and memory estimates: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013162` Specify modality, dataset, preprocessing, and postprocessing: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013163` Build a deterministic architecture data fixture: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013164` Specify training, losses, metrics, and reproducibility: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013165` Run a minimal training and evaluation workflow: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013166` Specify pretrained loading and checkpoint conversion: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013167` Verify checkpoint round-trip and training resume: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013168` Specify surgery and pruning support: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013169` Specify quantization and distillation support: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013170` Specify architecture search dimensions and constraints: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013171` Verify portable export and runtime parity: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013172` Package architecture-specific deployment metadata: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013173` Analyze accelerator target compatibility: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013174` Verify numerical and gradient behavior: Physics-informed neural operator
+- [ ] `MS-ARCH-REG-013175` Specify model-family qualification policy: Physics-informed neural operator
+- [ ] `MS-ARCH-TGT-014729` Analyze architecture compatibility: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014730` Verify target quantization: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014731` Verify target compilation or delegate preparation: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014732` Verify host functional execution: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014733` Verify physical hardware execution: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014734` Verify hardware performance: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014735` Complete production qualification: Physics-informed neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014736` Analyze architecture compatibility: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014737` Verify target quantization: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014738` Verify target compilation or delegate preparation: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014739` Verify host functional execution: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014740` Verify physical hardware execution: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014741` Verify hardware performance: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014742` Complete production qualification: Physics-informed neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014743` Analyze architecture compatibility: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014744` Verify target quantization: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014745` Verify target compilation or delegate preparation: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014746` Verify host functional execution: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014747` Verify physical hardware execution: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014748` Verify hardware performance: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014749` Complete production qualification: Physics-informed neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014750` Analyze architecture compatibility: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014751` Verify target quantization: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014752` Verify target compilation or delegate preparation: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014753` Verify host functional execution: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014754` Verify physical hardware execution: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014755` Verify hardware performance: Physics-informed neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014756` Complete production qualification: Physics-informed neural operator on Modalix
+
+## Graph neural operator (`ms.arch.22.graph-neural-operator`)
+
+Suggested source: NeuralOperator · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013176` Resolve and pin the upstream implementation: Graph neural operator
+- [ ] `MS-ARCH-REG-013177` Verify implementation code license: Graph neural operator
+- [ ] `MS-ARCH-REG-013178` Curate a license-compliant reference source snapshot: Graph neural operator
+- [ ] `MS-ARCH-REG-013179` Verify pretrained-weight terms separately: Graph neural operator
+- [ ] `MS-ARCH-REG-013180` Resolve the research paper and rights record: Graph neural operator
+- [ ] `MS-ARCH-REG-013181` Inspect implementation, dependencies, and mathematical operations: Graph neural operator
+- [ ] `MS-ARCH-REG-013182` Lock isolated architecture dependencies: Graph neural operator
+- [ ] `MS-ARCH-REG-013183` Specify input, output, and shape contracts: Graph neural operator
+- [ ] `MS-ARCH-REG-013184` Define supported variants and configuration schema: Graph neural operator
+- [ ] `MS-ARCH-REG-013185` Verify config validation and model construction: Graph neural operator
+- [ ] `MS-ARCH-REG-013186` Validate shape, parameter, compute, and memory estimates: Graph neural operator
+- [ ] `MS-ARCH-REG-013187` Specify modality, dataset, preprocessing, and postprocessing: Graph neural operator
+- [ ] `MS-ARCH-REG-013188` Build a deterministic architecture data fixture: Graph neural operator
+- [ ] `MS-ARCH-REG-013189` Specify training, losses, metrics, and reproducibility: Graph neural operator
+- [ ] `MS-ARCH-REG-013190` Run a minimal training and evaluation workflow: Graph neural operator
+- [ ] `MS-ARCH-REG-013191` Specify pretrained loading and checkpoint conversion: Graph neural operator
+- [ ] `MS-ARCH-REG-013192` Verify checkpoint round-trip and training resume: Graph neural operator
+- [ ] `MS-ARCH-REG-013193` Specify surgery and pruning support: Graph neural operator
+- [ ] `MS-ARCH-REG-013194` Specify quantization and distillation support: Graph neural operator
+- [ ] `MS-ARCH-REG-013195` Specify architecture search dimensions and constraints: Graph neural operator
+- [ ] `MS-ARCH-REG-013196` Verify portable export and runtime parity: Graph neural operator
+- [ ] `MS-ARCH-REG-013197` Package architecture-specific deployment metadata: Graph neural operator
+- [ ] `MS-ARCH-REG-013198` Analyze accelerator target compatibility: Graph neural operator
+- [ ] `MS-ARCH-REG-013199` Verify numerical and gradient behavior: Graph neural operator
+- [ ] `MS-ARCH-REG-013200` Specify model-family qualification policy: Graph neural operator
+- [ ] `MS-ARCH-TGT-014757` Analyze architecture compatibility: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014758` Verify target quantization: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014759` Verify target compilation or delegate preparation: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014760` Verify host functional execution: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014761` Verify physical hardware execution: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014762` Verify hardware performance: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014763` Complete production qualification: Graph neural operator on LiteRT
+- [ ] `MS-ARCH-TGT-014764` Analyze architecture compatibility: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014765` Verify target quantization: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014766` Verify target compilation or delegate preparation: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014767` Verify host functional execution: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014768` Verify physical hardware execution: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014769` Verify hardware performance: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014770` Complete production qualification: Graph neural operator on TensorRT
+- [ ] `MS-ARCH-TGT-014771` Analyze architecture compatibility: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014772` Verify target quantization: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014773` Verify target compilation or delegate preparation: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014774` Verify host functional execution: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014775` Verify physical hardware execution: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014776` Verify hardware performance: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014777` Complete production qualification: Graph neural operator on Hailo
+- [ ] `MS-ARCH-TGT-014778` Analyze architecture compatibility: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014779` Verify target quantization: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014780` Verify target compilation or delegate preparation: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014781` Verify host functional execution: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014782` Verify physical hardware execution: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014783` Verify hardware performance: Graph neural operator on Modalix
+- [ ] `MS-ARCH-TGT-014784` Complete production qualification: Graph neural operator on Modalix
+
+## MeshGraphNet (`ms.arch.22.meshgraphnet`)
+
+Suggested source: NVIDIA PhysicsNeMo · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013201` Resolve and pin the upstream implementation: MeshGraphNet
+- [ ] `MS-ARCH-REG-013202` Verify implementation code license: MeshGraphNet
+- [ ] `MS-ARCH-REG-013203` Curate a license-compliant reference source snapshot: MeshGraphNet
+- [ ] `MS-ARCH-REG-013204` Verify pretrained-weight terms separately: MeshGraphNet
+- [ ] `MS-ARCH-REG-013205` Resolve the research paper and rights record: MeshGraphNet
+- [ ] `MS-ARCH-REG-013206` Inspect implementation, dependencies, and mathematical operations: MeshGraphNet
+- [ ] `MS-ARCH-REG-013207` Lock isolated architecture dependencies: MeshGraphNet
+- [ ] `MS-ARCH-REG-013208` Specify input, output, and shape contracts: MeshGraphNet
+- [ ] `MS-ARCH-REG-013209` Define supported variants and configuration schema: MeshGraphNet
+- [ ] `MS-ARCH-REG-013210` Verify config validation and model construction: MeshGraphNet
+- [ ] `MS-ARCH-REG-013211` Validate shape, parameter, compute, and memory estimates: MeshGraphNet
+- [ ] `MS-ARCH-REG-013212` Specify modality, dataset, preprocessing, and postprocessing: MeshGraphNet
+- [ ] `MS-ARCH-REG-013213` Build a deterministic architecture data fixture: MeshGraphNet
+- [ ] `MS-ARCH-REG-013214` Specify training, losses, metrics, and reproducibility: MeshGraphNet
+- [ ] `MS-ARCH-REG-013215` Run a minimal training and evaluation workflow: MeshGraphNet
+- [ ] `MS-ARCH-REG-013216` Specify pretrained loading and checkpoint conversion: MeshGraphNet
+- [ ] `MS-ARCH-REG-013217` Verify checkpoint round-trip and training resume: MeshGraphNet
+- [ ] `MS-ARCH-REG-013218` Specify surgery and pruning support: MeshGraphNet
+- [ ] `MS-ARCH-REG-013219` Specify quantization and distillation support: MeshGraphNet
+- [ ] `MS-ARCH-REG-013220` Specify architecture search dimensions and constraints: MeshGraphNet
+- [ ] `MS-ARCH-REG-013221` Verify portable export and runtime parity: MeshGraphNet
+- [ ] `MS-ARCH-REG-013222` Package architecture-specific deployment metadata: MeshGraphNet
+- [ ] `MS-ARCH-REG-013223` Analyze accelerator target compatibility: MeshGraphNet
+- [ ] `MS-ARCH-REG-013224` Verify numerical and gradient behavior: MeshGraphNet
+- [ ] `MS-ARCH-REG-013225` Specify model-family qualification policy: MeshGraphNet
+- [ ] `MS-ARCH-TGT-014785` Analyze architecture compatibility: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014786` Verify target quantization: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014787` Verify target compilation or delegate preparation: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014788` Verify host functional execution: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014789` Verify physical hardware execution: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014790` Verify hardware performance: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014791` Complete production qualification: MeshGraphNet on LiteRT
+- [ ] `MS-ARCH-TGT-014792` Analyze architecture compatibility: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014793` Verify target quantization: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014794` Verify target compilation or delegate preparation: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014795` Verify host functional execution: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014796` Verify physical hardware execution: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014797` Verify hardware performance: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014798` Complete production qualification: MeshGraphNet on TensorRT
+- [ ] `MS-ARCH-TGT-014799` Analyze architecture compatibility: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014800` Verify target quantization: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014801` Verify target compilation or delegate preparation: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014802` Verify host functional execution: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014803` Verify physical hardware execution: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014804` Verify hardware performance: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014805` Complete production qualification: MeshGraphNet on Hailo
+- [ ] `MS-ARCH-TGT-014806` Analyze architecture compatibility: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014807` Verify target quantization: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014808` Verify target compilation or delegate preparation: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014809` Verify host functional execution: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014810` Verify physical hardware execution: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014811` Verify hardware performance: MeshGraphNet on Modalix
+- [ ] `MS-ARCH-TGT-014812` Complete production qualification: MeshGraphNet on Modalix
+
+## Neural ODE (`ms.arch.22.neural-ode`)
+
+Suggested source: torchdiffeq · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013226` Resolve and pin the upstream implementation: Neural ODE
+- [ ] `MS-ARCH-REG-013227` Verify implementation code license: Neural ODE
+- [ ] `MS-ARCH-REG-013228` Curate a license-compliant reference source snapshot: Neural ODE
+- [ ] `MS-ARCH-REG-013229` Verify pretrained-weight terms separately: Neural ODE
+- [ ] `MS-ARCH-REG-013230` Resolve the research paper and rights record: Neural ODE
+- [ ] `MS-ARCH-REG-013231` Inspect implementation, dependencies, and mathematical operations: Neural ODE
+- [ ] `MS-ARCH-REG-013232` Lock isolated architecture dependencies: Neural ODE
+- [ ] `MS-ARCH-REG-013233` Specify input, output, and shape contracts: Neural ODE
+- [ ] `MS-ARCH-REG-013234` Define supported variants and configuration schema: Neural ODE
+- [ ] `MS-ARCH-REG-013235` Verify config validation and model construction: Neural ODE
+- [ ] `MS-ARCH-REG-013236` Validate shape, parameter, compute, and memory estimates: Neural ODE
+- [ ] `MS-ARCH-REG-013237` Specify modality, dataset, preprocessing, and postprocessing: Neural ODE
+- [ ] `MS-ARCH-REG-013238` Build a deterministic architecture data fixture: Neural ODE
+- [ ] `MS-ARCH-REG-013239` Specify training, losses, metrics, and reproducibility: Neural ODE
+- [ ] `MS-ARCH-REG-013240` Run a minimal training and evaluation workflow: Neural ODE
+- [ ] `MS-ARCH-REG-013241` Specify pretrained loading and checkpoint conversion: Neural ODE
+- [ ] `MS-ARCH-REG-013242` Verify checkpoint round-trip and training resume: Neural ODE
+- [ ] `MS-ARCH-REG-013243` Specify surgery and pruning support: Neural ODE
+- [ ] `MS-ARCH-REG-013244` Specify quantization and distillation support: Neural ODE
+- [ ] `MS-ARCH-REG-013245` Specify architecture search dimensions and constraints: Neural ODE
+- [ ] `MS-ARCH-REG-013246` Verify portable export and runtime parity: Neural ODE
+- [ ] `MS-ARCH-REG-013247` Package architecture-specific deployment metadata: Neural ODE
+- [ ] `MS-ARCH-REG-013248` Analyze accelerator target compatibility: Neural ODE
+- [ ] `MS-ARCH-REG-013249` Verify numerical and gradient behavior: Neural ODE
+- [ ] `MS-ARCH-REG-013250` Specify model-family qualification policy: Neural ODE
+- [ ] `MS-ARCH-TGT-014813` Analyze architecture compatibility: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014814` Verify target quantization: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014815` Verify target compilation or delegate preparation: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014816` Verify host functional execution: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014817` Verify physical hardware execution: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014818` Verify hardware performance: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014819` Complete production qualification: Neural ODE on LiteRT
+- [ ] `MS-ARCH-TGT-014820` Analyze architecture compatibility: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014821` Verify target quantization: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014822` Verify target compilation or delegate preparation: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014823` Verify host functional execution: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014824` Verify physical hardware execution: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014825` Verify hardware performance: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014826` Complete production qualification: Neural ODE on TensorRT
+- [ ] `MS-ARCH-TGT-014827` Analyze architecture compatibility: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014828` Verify target quantization: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014829` Verify target compilation or delegate preparation: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014830` Verify host functional execution: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014831` Verify physical hardware execution: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014832` Verify hardware performance: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014833` Complete production qualification: Neural ODE on Hailo
+- [ ] `MS-ARCH-TGT-014834` Analyze architecture compatibility: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014835` Verify target quantization: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014836` Verify target compilation or delegate preparation: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014837` Verify host functional execution: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014838` Verify physical hardware execution: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014839` Verify hardware performance: Neural ODE on Modalix
+- [ ] `MS-ARCH-TGT-014840` Complete production qualification: Neural ODE on Modalix
+
+## Neural SDE (`ms.arch.22.neural-sde`)
+
+Suggested source: torchsde · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013251` Resolve and pin the upstream implementation: Neural SDE
+- [ ] `MS-ARCH-REG-013252` Verify implementation code license: Neural SDE
+- [ ] `MS-ARCH-REG-013253` Curate a license-compliant reference source snapshot: Neural SDE
+- [ ] `MS-ARCH-REG-013254` Verify pretrained-weight terms separately: Neural SDE
+- [ ] `MS-ARCH-REG-013255` Resolve the research paper and rights record: Neural SDE
+- [ ] `MS-ARCH-REG-013256` Inspect implementation, dependencies, and mathematical operations: Neural SDE
+- [ ] `MS-ARCH-REG-013257` Lock isolated architecture dependencies: Neural SDE
+- [ ] `MS-ARCH-REG-013258` Specify input, output, and shape contracts: Neural SDE
+- [ ] `MS-ARCH-REG-013259` Define supported variants and configuration schema: Neural SDE
+- [ ] `MS-ARCH-REG-013260` Verify config validation and model construction: Neural SDE
+- [ ] `MS-ARCH-REG-013261` Validate shape, parameter, compute, and memory estimates: Neural SDE
+- [ ] `MS-ARCH-REG-013262` Specify modality, dataset, preprocessing, and postprocessing: Neural SDE
+- [ ] `MS-ARCH-REG-013263` Build a deterministic architecture data fixture: Neural SDE
+- [ ] `MS-ARCH-REG-013264` Specify training, losses, metrics, and reproducibility: Neural SDE
+- [ ] `MS-ARCH-REG-013265` Run a minimal training and evaluation workflow: Neural SDE
+- [ ] `MS-ARCH-REG-013266` Specify pretrained loading and checkpoint conversion: Neural SDE
+- [ ] `MS-ARCH-REG-013267` Verify checkpoint round-trip and training resume: Neural SDE
+- [ ] `MS-ARCH-REG-013268` Specify surgery and pruning support: Neural SDE
+- [ ] `MS-ARCH-REG-013269` Specify quantization and distillation support: Neural SDE
+- [ ] `MS-ARCH-REG-013270` Specify architecture search dimensions and constraints: Neural SDE
+- [ ] `MS-ARCH-REG-013271` Verify portable export and runtime parity: Neural SDE
+- [ ] `MS-ARCH-REG-013272` Package architecture-specific deployment metadata: Neural SDE
+- [ ] `MS-ARCH-REG-013273` Analyze accelerator target compatibility: Neural SDE
+- [ ] `MS-ARCH-REG-013274` Verify numerical and gradient behavior: Neural SDE
+- [ ] `MS-ARCH-REG-013275` Specify model-family qualification policy: Neural SDE
+- [ ] `MS-ARCH-TGT-014841` Analyze architecture compatibility: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014842` Verify target quantization: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014843` Verify target compilation or delegate preparation: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014844` Verify host functional execution: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014845` Verify physical hardware execution: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014846` Verify hardware performance: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014847` Complete production qualification: Neural SDE on LiteRT
+- [ ] `MS-ARCH-TGT-014848` Analyze architecture compatibility: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014849` Verify target quantization: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014850` Verify target compilation or delegate preparation: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014851` Verify host functional execution: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014852` Verify physical hardware execution: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014853` Verify hardware performance: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014854` Complete production qualification: Neural SDE on TensorRT
+- [ ] `MS-ARCH-TGT-014855` Analyze architecture compatibility: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014856` Verify target quantization: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014857` Verify target compilation or delegate preparation: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014858` Verify host functional execution: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014859` Verify physical hardware execution: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014860` Verify hardware performance: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014861` Complete production qualification: Neural SDE on Hailo
+- [ ] `MS-ARCH-TGT-014862` Analyze architecture compatibility: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014863` Verify target quantization: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014864` Verify target compilation or delegate preparation: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014865` Verify host functional execution: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014866` Verify physical hardware execution: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014867` Verify hardware performance: Neural SDE on Modalix
+- [ ] `MS-ARCH-TGT-014868` Complete production qualification: Neural SDE on Modalix
+
+## Neural controlled differential equation (`ms.arch.22.neural-controlled-differential-equation`)
+
+Suggested source: torchcde · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013276` Resolve and pin the upstream implementation: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013277` Verify implementation code license: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013278` Curate a license-compliant reference source snapshot: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013279` Verify pretrained-weight terms separately: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013280` Resolve the research paper and rights record: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013281` Inspect implementation, dependencies, and mathematical operations: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013282` Lock isolated architecture dependencies: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013283` Specify input, output, and shape contracts: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013284` Define supported variants and configuration schema: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013285` Verify config validation and model construction: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013286` Validate shape, parameter, compute, and memory estimates: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013287` Specify modality, dataset, preprocessing, and postprocessing: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013288` Build a deterministic architecture data fixture: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013289` Specify training, losses, metrics, and reproducibility: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013290` Run a minimal training and evaluation workflow: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013291` Specify pretrained loading and checkpoint conversion: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013292` Verify checkpoint round-trip and training resume: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013293` Specify surgery and pruning support: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013294` Specify quantization and distillation support: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013295` Specify architecture search dimensions and constraints: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013296` Verify portable export and runtime parity: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013297` Package architecture-specific deployment metadata: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013298` Analyze accelerator target compatibility: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013299` Verify numerical and gradient behavior: Neural controlled differential equation
+- [ ] `MS-ARCH-REG-013300` Specify model-family qualification policy: Neural controlled differential equation
+- [ ] `MS-ARCH-TGT-014869` Analyze architecture compatibility: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014870` Verify target quantization: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014871` Verify target compilation or delegate preparation: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014872` Verify host functional execution: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014873` Verify physical hardware execution: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014874` Verify hardware performance: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014875` Complete production qualification: Neural controlled differential equation on LiteRT
+- [ ] `MS-ARCH-TGT-014876` Analyze architecture compatibility: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014877` Verify target quantization: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014878` Verify target compilation or delegate preparation: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014879` Verify host functional execution: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014880` Verify physical hardware execution: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014881` Verify hardware performance: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014882` Complete production qualification: Neural controlled differential equation on TensorRT
+- [ ] `MS-ARCH-TGT-014883` Analyze architecture compatibility: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014884` Verify target quantization: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014885` Verify target compilation or delegate preparation: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014886` Verify host functional execution: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014887` Verify physical hardware execution: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014888` Verify hardware performance: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014889` Complete production qualification: Neural controlled differential equation on Hailo
+- [ ] `MS-ARCH-TGT-014890` Analyze architecture compatibility: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014891` Verify target quantization: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014892` Verify target compilation or delegate preparation: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014893` Verify host functional execution: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014894` Verify physical hardware execution: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014895` Verify hardware performance: Neural controlled differential equation on Modalix
+- [ ] `MS-ARCH-TGT-014896` Complete production qualification: Neural controlled differential equation on Modalix
+
+## Deep equilibrium model (`ms.arch.22.deep-equilibrium-model`)
+
+Suggested source: TorchDEQ · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013301` Resolve and pin the upstream implementation: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013302` Verify implementation code license: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013303` Curate a license-compliant reference source snapshot: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013304` Verify pretrained-weight terms separately: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013305` Resolve the research paper and rights record: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013306` Inspect implementation, dependencies, and mathematical operations: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013307` Lock isolated architecture dependencies: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013308` Specify input, output, and shape contracts: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013309` Define supported variants and configuration schema: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013310` Verify config validation and model construction: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013311` Validate shape, parameter, compute, and memory estimates: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013312` Specify modality, dataset, preprocessing, and postprocessing: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013313` Build a deterministic architecture data fixture: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013314` Specify training, losses, metrics, and reproducibility: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013315` Run a minimal training and evaluation workflow: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013316` Specify pretrained loading and checkpoint conversion: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013317` Verify checkpoint round-trip and training resume: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013318` Specify surgery and pruning support: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013319` Specify quantization and distillation support: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013320` Specify architecture search dimensions and constraints: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013321` Verify portable export and runtime parity: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013322` Package architecture-specific deployment metadata: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013323` Analyze accelerator target compatibility: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013324` Verify numerical and gradient behavior: Deep equilibrium model
+- [ ] `MS-ARCH-REG-013325` Specify model-family qualification policy: Deep equilibrium model
+- [ ] `MS-ARCH-TGT-014897` Analyze architecture compatibility: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014898` Verify target quantization: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014899` Verify target compilation or delegate preparation: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014900` Verify host functional execution: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014901` Verify physical hardware execution: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014902` Verify hardware performance: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014903` Complete production qualification: Deep equilibrium model on LiteRT
+- [ ] `MS-ARCH-TGT-014904` Analyze architecture compatibility: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014905` Verify target quantization: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014906` Verify target compilation or delegate preparation: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014907` Verify host functional execution: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014908` Verify physical hardware execution: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014909` Verify hardware performance: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014910` Complete production qualification: Deep equilibrium model on TensorRT
+- [ ] `MS-ARCH-TGT-014911` Analyze architecture compatibility: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014912` Verify target quantization: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014913` Verify target compilation or delegate preparation: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014914` Verify host functional execution: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014915` Verify physical hardware execution: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014916` Verify hardware performance: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014917` Complete production qualification: Deep equilibrium model on Hailo
+- [ ] `MS-ARCH-TGT-014918` Analyze architecture compatibility: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014919` Verify target quantization: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014920` Verify target compilation or delegate preparation: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014921` Verify host functional execution: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014922` Verify physical hardware execution: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014923` Verify hardware performance: Deep equilibrium model on Modalix
+- [ ] `MS-ARCH-TGT-014924` Complete production qualification: Deep equilibrium model on Modalix
+
+## Learned inverse problems (`ms.arch.22.learned-inverse-problems`)
+
+Suggested source: DeepInv · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013326` Resolve and pin the upstream implementation: Learned inverse problems
+- [ ] `MS-ARCH-REG-013327` Verify implementation code license: Learned inverse problems
+- [ ] `MS-ARCH-REG-013328` Curate a license-compliant reference source snapshot: Learned inverse problems
+- [ ] `MS-ARCH-REG-013329` Verify pretrained-weight terms separately: Learned inverse problems
+- [ ] `MS-ARCH-REG-013330` Resolve the research paper and rights record: Learned inverse problems
+- [ ] `MS-ARCH-REG-013331` Inspect implementation, dependencies, and mathematical operations: Learned inverse problems
+- [ ] `MS-ARCH-REG-013332` Lock isolated architecture dependencies: Learned inverse problems
+- [ ] `MS-ARCH-REG-013333` Specify input, output, and shape contracts: Learned inverse problems
+- [ ] `MS-ARCH-REG-013334` Define supported variants and configuration schema: Learned inverse problems
+- [ ] `MS-ARCH-REG-013335` Verify config validation and model construction: Learned inverse problems
+- [ ] `MS-ARCH-REG-013336` Validate shape, parameter, compute, and memory estimates: Learned inverse problems
+- [ ] `MS-ARCH-REG-013337` Specify modality, dataset, preprocessing, and postprocessing: Learned inverse problems
+- [ ] `MS-ARCH-REG-013338` Build a deterministic architecture data fixture: Learned inverse problems
+- [ ] `MS-ARCH-REG-013339` Specify training, losses, metrics, and reproducibility: Learned inverse problems
+- [ ] `MS-ARCH-REG-013340` Run a minimal training and evaluation workflow: Learned inverse problems
+- [ ] `MS-ARCH-REG-013341` Specify pretrained loading and checkpoint conversion: Learned inverse problems
+- [ ] `MS-ARCH-REG-013342` Verify checkpoint round-trip and training resume: Learned inverse problems
+- [ ] `MS-ARCH-REG-013343` Specify surgery and pruning support: Learned inverse problems
+- [ ] `MS-ARCH-REG-013344` Specify quantization and distillation support: Learned inverse problems
+- [ ] `MS-ARCH-REG-013345` Specify architecture search dimensions and constraints: Learned inverse problems
+- [ ] `MS-ARCH-REG-013346` Verify portable export and runtime parity: Learned inverse problems
+- [ ] `MS-ARCH-REG-013347` Package architecture-specific deployment metadata: Learned inverse problems
+- [ ] `MS-ARCH-REG-013348` Analyze accelerator target compatibility: Learned inverse problems
+- [ ] `MS-ARCH-REG-013349` Verify numerical and gradient behavior: Learned inverse problems
+- [ ] `MS-ARCH-REG-013350` Specify model-family qualification policy: Learned inverse problems
+- [ ] `MS-ARCH-TGT-014925` Analyze architecture compatibility: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014926` Verify target quantization: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014927` Verify target compilation or delegate preparation: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014928` Verify host functional execution: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014929` Verify physical hardware execution: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014930` Verify hardware performance: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014931` Complete production qualification: Learned inverse problems on LiteRT
+- [ ] `MS-ARCH-TGT-014932` Analyze architecture compatibility: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014933` Verify target quantization: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014934` Verify target compilation or delegate preparation: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014935` Verify host functional execution: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014936` Verify physical hardware execution: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014937` Verify hardware performance: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014938` Complete production qualification: Learned inverse problems on TensorRT
+- [ ] `MS-ARCH-TGT-014939` Analyze architecture compatibility: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014940` Verify target quantization: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014941` Verify target compilation or delegate preparation: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014942` Verify host functional execution: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014943` Verify physical hardware execution: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014944` Verify hardware performance: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014945` Complete production qualification: Learned inverse problems on Hailo
+- [ ] `MS-ARCH-TGT-014946` Analyze architecture compatibility: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014947` Verify target quantization: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014948` Verify target compilation or delegate preparation: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014949` Verify host functional execution: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014950` Verify physical hardware execution: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014951` Verify hardware performance: Learned inverse problems on Modalix
+- [ ] `MS-ARCH-TGT-014952` Complete production qualification: Learned inverse problems on Modalix
+
+## Gaussian processes (`ms.arch.22.gaussian-processes`)
+
+Suggested source: GPyTorch · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013351` Resolve and pin the upstream implementation: Gaussian processes
+- [ ] `MS-ARCH-REG-013352` Verify implementation code license: Gaussian processes
+- [ ] `MS-ARCH-REG-013353` Curate a license-compliant reference source snapshot: Gaussian processes
+- [ ] `MS-ARCH-REG-013354` Verify pretrained-weight terms separately: Gaussian processes
+- [ ] `MS-ARCH-REG-013355` Resolve the research paper and rights record: Gaussian processes
+- [ ] `MS-ARCH-REG-013356` Inspect implementation, dependencies, and mathematical operations: Gaussian processes
+- [ ] `MS-ARCH-REG-013357` Lock isolated architecture dependencies: Gaussian processes
+- [ ] `MS-ARCH-REG-013358` Specify input, output, and shape contracts: Gaussian processes
+- [ ] `MS-ARCH-REG-013359` Define supported variants and configuration schema: Gaussian processes
+- [ ] `MS-ARCH-REG-013360` Verify config validation and model construction: Gaussian processes
+- [ ] `MS-ARCH-REG-013361` Validate shape, parameter, compute, and memory estimates: Gaussian processes
+- [ ] `MS-ARCH-REG-013362` Specify modality, dataset, preprocessing, and postprocessing: Gaussian processes
+- [ ] `MS-ARCH-REG-013363` Build a deterministic architecture data fixture: Gaussian processes
+- [ ] `MS-ARCH-REG-013364` Specify training, losses, metrics, and reproducibility: Gaussian processes
+- [ ] `MS-ARCH-REG-013365` Run a minimal training and evaluation workflow: Gaussian processes
+- [ ] `MS-ARCH-REG-013366` Specify pretrained loading and checkpoint conversion: Gaussian processes
+- [ ] `MS-ARCH-REG-013367` Verify checkpoint round-trip and training resume: Gaussian processes
+- [ ] `MS-ARCH-REG-013368` Specify surgery and pruning support: Gaussian processes
+- [ ] `MS-ARCH-REG-013369` Specify quantization and distillation support: Gaussian processes
+- [ ] `MS-ARCH-REG-013370` Specify architecture search dimensions and constraints: Gaussian processes
+- [ ] `MS-ARCH-REG-013371` Verify portable export and runtime parity: Gaussian processes
+- [ ] `MS-ARCH-REG-013372` Package architecture-specific deployment metadata: Gaussian processes
+- [ ] `MS-ARCH-REG-013373` Analyze accelerator target compatibility: Gaussian processes
+- [ ] `MS-ARCH-REG-013374` Verify numerical and gradient behavior: Gaussian processes
+- [ ] `MS-ARCH-REG-013375` Specify model-family qualification policy: Gaussian processes
+- [ ] `MS-ARCH-TGT-014953` Analyze architecture compatibility: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014954` Verify target quantization: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014955` Verify target compilation or delegate preparation: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014956` Verify host functional execution: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014957` Verify physical hardware execution: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014958` Verify hardware performance: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014959` Complete production qualification: Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014960` Analyze architecture compatibility: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014961` Verify target quantization: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014962` Verify target compilation or delegate preparation: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014963` Verify host functional execution: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014964` Verify physical hardware execution: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014965` Verify hardware performance: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014966` Complete production qualification: Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014967` Analyze architecture compatibility: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014968` Verify target quantization: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014969` Verify target compilation or delegate preparation: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014970` Verify host functional execution: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014971` Verify physical hardware execution: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014972` Verify hardware performance: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014973` Complete production qualification: Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014974` Analyze architecture compatibility: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014975` Verify target quantization: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014976` Verify target compilation or delegate preparation: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014977` Verify host functional execution: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014978` Verify physical hardware execution: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014979` Verify hardware performance: Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-014980` Complete production qualification: Gaussian processes on Modalix
+
+## Deep Gaussian processes (`ms.arch.22.deep-gaussian-processes`)
+
+Suggested source: GPyTorch · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013376` Resolve and pin the upstream implementation: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013377` Verify implementation code license: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013378` Curate a license-compliant reference source snapshot: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013379` Verify pretrained-weight terms separately: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013380` Resolve the research paper and rights record: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013381` Inspect implementation, dependencies, and mathematical operations: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013382` Lock isolated architecture dependencies: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013383` Specify input, output, and shape contracts: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013384` Define supported variants and configuration schema: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013385` Verify config validation and model construction: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013386` Validate shape, parameter, compute, and memory estimates: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013387` Specify modality, dataset, preprocessing, and postprocessing: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013388` Build a deterministic architecture data fixture: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013389` Specify training, losses, metrics, and reproducibility: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013390` Run a minimal training and evaluation workflow: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013391` Specify pretrained loading and checkpoint conversion: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013392` Verify checkpoint round-trip and training resume: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013393` Specify surgery and pruning support: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013394` Specify quantization and distillation support: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013395` Specify architecture search dimensions and constraints: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013396` Verify portable export and runtime parity: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013397` Package architecture-specific deployment metadata: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013398` Analyze accelerator target compatibility: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013399` Verify numerical and gradient behavior: Deep Gaussian processes
+- [ ] `MS-ARCH-REG-013400` Specify model-family qualification policy: Deep Gaussian processes
+- [ ] `MS-ARCH-TGT-014981` Analyze architecture compatibility: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014982` Verify target quantization: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014983` Verify target compilation or delegate preparation: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014984` Verify host functional execution: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014985` Verify physical hardware execution: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014986` Verify hardware performance: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014987` Complete production qualification: Deep Gaussian processes on LiteRT
+- [ ] `MS-ARCH-TGT-014988` Analyze architecture compatibility: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014989` Verify target quantization: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014990` Verify target compilation or delegate preparation: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014991` Verify host functional execution: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014992` Verify physical hardware execution: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014993` Verify hardware performance: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014994` Complete production qualification: Deep Gaussian processes on TensorRT
+- [ ] `MS-ARCH-TGT-014995` Analyze architecture compatibility: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014996` Verify target quantization: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014997` Verify target compilation or delegate preparation: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014998` Verify host functional execution: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-014999` Verify physical hardware execution: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-015000` Verify hardware performance: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-015001` Complete production qualification: Deep Gaussian processes on Hailo
+- [ ] `MS-ARCH-TGT-015002` Analyze architecture compatibility: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015003` Verify target quantization: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015004` Verify target compilation or delegate preparation: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015005` Verify host functional execution: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015006` Verify physical hardware execution: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015007` Verify hardware performance: Deep Gaussian processes on Modalix
+- [ ] `MS-ARCH-TGT-015008` Complete production qualification: Deep Gaussian processes on Modalix
+
+## Bayesian neural networks (`ms.arch.22.bayesian-neural-networks`)
+
+Suggested source: Bayesian-Torch · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013401` Resolve and pin the upstream implementation: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013402` Verify implementation code license: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013403` Curate a license-compliant reference source snapshot: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013404` Verify pretrained-weight terms separately: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013405` Resolve the research paper and rights record: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013406` Inspect implementation, dependencies, and mathematical operations: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013407` Lock isolated architecture dependencies: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013408` Specify input, output, and shape contracts: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013409` Define supported variants and configuration schema: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013410` Verify config validation and model construction: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013411` Validate shape, parameter, compute, and memory estimates: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013412` Specify modality, dataset, preprocessing, and postprocessing: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013413` Build a deterministic architecture data fixture: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013414` Specify training, losses, metrics, and reproducibility: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013415` Run a minimal training and evaluation workflow: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013416` Specify pretrained loading and checkpoint conversion: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013417` Verify checkpoint round-trip and training resume: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013418` Specify surgery and pruning support: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013419` Specify quantization and distillation support: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013420` Specify architecture search dimensions and constraints: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013421` Verify portable export and runtime parity: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013422` Package architecture-specific deployment metadata: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013423` Analyze accelerator target compatibility: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013424` Verify numerical and gradient behavior: Bayesian neural networks
+- [ ] `MS-ARCH-REG-013425` Specify model-family qualification policy: Bayesian neural networks
+- [ ] `MS-ARCH-TGT-015009` Analyze architecture compatibility: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015010` Verify target quantization: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015011` Verify target compilation or delegate preparation: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015012` Verify host functional execution: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015013` Verify physical hardware execution: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015014` Verify hardware performance: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015015` Complete production qualification: Bayesian neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015016` Analyze architecture compatibility: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015017` Verify target quantization: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015018` Verify target compilation or delegate preparation: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015019` Verify host functional execution: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015020` Verify physical hardware execution: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015021` Verify hardware performance: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015022` Complete production qualification: Bayesian neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015023` Analyze architecture compatibility: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015024` Verify target quantization: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015025` Verify target compilation or delegate preparation: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015026` Verify host functional execution: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015027` Verify physical hardware execution: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015028` Verify hardware performance: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015029` Complete production qualification: Bayesian neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015030` Analyze architecture compatibility: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015031` Verify target quantization: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015032` Verify target compilation or delegate preparation: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015033` Verify host functional execution: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015034` Verify physical hardware execution: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015035` Verify hardware performance: Bayesian neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015036` Complete production qualification: Bayesian neural networks on Modalix
+
+## Probabilistic neural networks (`ms.arch.22.probabilistic-neural-networks`)
+
+Suggested source: Pyro · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013426` Resolve and pin the upstream implementation: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013427` Verify implementation code license: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013428` Curate a license-compliant reference source snapshot: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013429` Verify pretrained-weight terms separately: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013430` Resolve the research paper and rights record: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013431` Inspect implementation, dependencies, and mathematical operations: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013432` Lock isolated architecture dependencies: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013433` Specify input, output, and shape contracts: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013434` Define supported variants and configuration schema: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013435` Verify config validation and model construction: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013436` Validate shape, parameter, compute, and memory estimates: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013437` Specify modality, dataset, preprocessing, and postprocessing: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013438` Build a deterministic architecture data fixture: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013439` Specify training, losses, metrics, and reproducibility: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013440` Run a minimal training and evaluation workflow: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013441` Specify pretrained loading and checkpoint conversion: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013442` Verify checkpoint round-trip and training resume: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013443` Specify surgery and pruning support: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013444` Specify quantization and distillation support: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013445` Specify architecture search dimensions and constraints: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013446` Verify portable export and runtime parity: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013447` Package architecture-specific deployment metadata: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013448` Analyze accelerator target compatibility: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013449` Verify numerical and gradient behavior: Probabilistic neural networks
+- [ ] `MS-ARCH-REG-013450` Specify model-family qualification policy: Probabilistic neural networks
+- [ ] `MS-ARCH-TGT-015037` Analyze architecture compatibility: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015038` Verify target quantization: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015039` Verify target compilation or delegate preparation: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015040` Verify host functional execution: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015041` Verify physical hardware execution: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015042` Verify hardware performance: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015043` Complete production qualification: Probabilistic neural networks on LiteRT
+- [ ] `MS-ARCH-TGT-015044` Analyze architecture compatibility: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015045` Verify target quantization: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015046` Verify target compilation or delegate preparation: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015047` Verify host functional execution: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015048` Verify physical hardware execution: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015049` Verify hardware performance: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015050` Complete production qualification: Probabilistic neural networks on TensorRT
+- [ ] `MS-ARCH-TGT-015051` Analyze architecture compatibility: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015052` Verify target quantization: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015053` Verify target compilation or delegate preparation: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015054` Verify host functional execution: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015055` Verify physical hardware execution: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015056` Verify hardware performance: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015057` Complete production qualification: Probabilistic neural networks on Hailo
+- [ ] `MS-ARCH-TGT-015058` Analyze architecture compatibility: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015059` Verify target quantization: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015060` Verify target compilation or delegate preparation: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015061` Verify host functional execution: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015062` Verify physical hardware execution: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015063` Verify hardware performance: Probabilistic neural networks on Modalix
+- [ ] `MS-ARCH-TGT-015064` Complete production qualification: Probabilistic neural networks on Modalix
+
+## Neural radiance fields (`ms.arch.22.neural-radiance-fields`)
+
+Suggested source: Nerfstudio · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013451` Resolve and pin the upstream implementation: Neural radiance fields
+- [ ] `MS-ARCH-REG-013452` Verify implementation code license: Neural radiance fields
+- [ ] `MS-ARCH-REG-013453` Curate a license-compliant reference source snapshot: Neural radiance fields
+- [ ] `MS-ARCH-REG-013454` Verify pretrained-weight terms separately: Neural radiance fields
+- [ ] `MS-ARCH-REG-013455` Resolve the research paper and rights record: Neural radiance fields
+- [ ] `MS-ARCH-REG-013456` Inspect implementation, dependencies, and mathematical operations: Neural radiance fields
+- [ ] `MS-ARCH-REG-013457` Lock isolated architecture dependencies: Neural radiance fields
+- [ ] `MS-ARCH-REG-013458` Specify input, output, and shape contracts: Neural radiance fields
+- [ ] `MS-ARCH-REG-013459` Define supported variants and configuration schema: Neural radiance fields
+- [ ] `MS-ARCH-REG-013460` Verify config validation and model construction: Neural radiance fields
+- [ ] `MS-ARCH-REG-013461` Validate shape, parameter, compute, and memory estimates: Neural radiance fields
+- [ ] `MS-ARCH-REG-013462` Specify modality, dataset, preprocessing, and postprocessing: Neural radiance fields
+- [ ] `MS-ARCH-REG-013463` Build a deterministic architecture data fixture: Neural radiance fields
+- [ ] `MS-ARCH-REG-013464` Specify training, losses, metrics, and reproducibility: Neural radiance fields
+- [ ] `MS-ARCH-REG-013465` Run a minimal training and evaluation workflow: Neural radiance fields
+- [ ] `MS-ARCH-REG-013466` Specify pretrained loading and checkpoint conversion: Neural radiance fields
+- [ ] `MS-ARCH-REG-013467` Verify checkpoint round-trip and training resume: Neural radiance fields
+- [ ] `MS-ARCH-REG-013468` Specify surgery and pruning support: Neural radiance fields
+- [ ] `MS-ARCH-REG-013469` Specify quantization and distillation support: Neural radiance fields
+- [ ] `MS-ARCH-REG-013470` Specify architecture search dimensions and constraints: Neural radiance fields
+- [ ] `MS-ARCH-REG-013471` Verify portable export and runtime parity: Neural radiance fields
+- [ ] `MS-ARCH-REG-013472` Package architecture-specific deployment metadata: Neural radiance fields
+- [ ] `MS-ARCH-REG-013473` Analyze accelerator target compatibility: Neural radiance fields
+- [ ] `MS-ARCH-REG-013474` Verify numerical and gradient behavior: Neural radiance fields
+- [ ] `MS-ARCH-REG-013475` Specify model-family qualification policy: Neural radiance fields
+- [ ] `MS-ARCH-TGT-015065` Analyze architecture compatibility: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015066` Verify target quantization: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015067` Verify target compilation or delegate preparation: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015068` Verify host functional execution: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015069` Verify physical hardware execution: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015070` Verify hardware performance: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015071` Complete production qualification: Neural radiance fields on LiteRT
+- [ ] `MS-ARCH-TGT-015072` Analyze architecture compatibility: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015073` Verify target quantization: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015074` Verify target compilation or delegate preparation: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015075` Verify host functional execution: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015076` Verify physical hardware execution: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015077` Verify hardware performance: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015078` Complete production qualification: Neural radiance fields on TensorRT
+- [ ] `MS-ARCH-TGT-015079` Analyze architecture compatibility: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015080` Verify target quantization: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015081` Verify target compilation or delegate preparation: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015082` Verify host functional execution: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015083` Verify physical hardware execution: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015084` Verify hardware performance: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015085` Complete production qualification: Neural radiance fields on Hailo
+- [ ] `MS-ARCH-TGT-015086` Analyze architecture compatibility: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015087` Verify target quantization: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015088` Verify target compilation or delegate preparation: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015089` Verify host functional execution: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015090` Verify physical hardware execution: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015091` Verify hardware performance: Neural radiance fields on Modalix
+- [ ] `MS-ARCH-TGT-015092` Complete production qualification: Neural radiance fields on Modalix
+
+## 3D Gaussian splatting (`ms.arch.22.3d-gaussian-splatting`)
+
+Suggested source: gsplat · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-013476` Resolve and pin the upstream implementation: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013477` Verify implementation code license: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013478` Curate a license-compliant reference source snapshot: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013479` Verify pretrained-weight terms separately: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013480` Resolve the research paper and rights record: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013481` Inspect implementation, dependencies, and mathematical operations: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013482` Lock isolated architecture dependencies: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013483` Specify input, output, and shape contracts: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013484` Define supported variants and configuration schema: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013485` Verify config validation and model construction: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013486` Validate shape, parameter, compute, and memory estimates: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013487` Specify modality, dataset, preprocessing, and postprocessing: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013488` Build a deterministic architecture data fixture: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013489` Specify training, losses, metrics, and reproducibility: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013490` Run a minimal training and evaluation workflow: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013491` Specify pretrained loading and checkpoint conversion: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013492` Verify checkpoint round-trip and training resume: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013493` Specify surgery and pruning support: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013494` Specify quantization and distillation support: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013495` Specify architecture search dimensions and constraints: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013496` Verify portable export and runtime parity: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013497` Package architecture-specific deployment metadata: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013498` Analyze accelerator target compatibility: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013499` Verify numerical and gradient behavior: 3D Gaussian splatting
+- [ ] `MS-ARCH-REG-013500` Specify model-family qualification policy: 3D Gaussian splatting
+- [ ] `MS-ARCH-TGT-015093` Analyze architecture compatibility: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015094` Verify target quantization: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015095` Verify target compilation or delegate preparation: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015096` Verify host functional execution: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015097` Verify physical hardware execution: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015098` Verify hardware performance: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015099` Complete production qualification: 3D Gaussian splatting on LiteRT
+- [ ] `MS-ARCH-TGT-015100` Analyze architecture compatibility: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015101` Verify target quantization: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015102` Verify target compilation or delegate preparation: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015103` Verify host functional execution: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015104` Verify physical hardware execution: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015105` Verify hardware performance: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015106` Complete production qualification: 3D Gaussian splatting on TensorRT
+- [ ] `MS-ARCH-TGT-015107` Analyze architecture compatibility: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015108` Verify target quantization: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015109` Verify target compilation or delegate preparation: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015110` Verify host functional execution: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015111` Verify physical hardware execution: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015112` Verify hardware performance: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015113` Complete production qualification: 3D Gaussian splatting on Hailo
+- [ ] `MS-ARCH-TGT-015114` Analyze architecture compatibility: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015115` Verify target quantization: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015116` Verify target compilation or delegate preparation: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015117` Verify host functional execution: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015118` Verify physical hardware execution: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015119` Verify hardware performance: 3D Gaussian splatting on Modalix
+- [ ] `MS-ARCH-TGT-015120` Complete production qualification: 3D Gaussian splatting on Modalix

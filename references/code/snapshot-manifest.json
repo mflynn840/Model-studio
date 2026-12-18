@@ -1,0 +1,2150 @@
+{
+  "schema_version": 1,
+  "generated_from_clean_git_objects": true,
+  "snapshots": [
+    {
+      "name": "Ultralytics",
+      "path": "agpl/ultralytics",
+      "url": "https://github.com/ultralytics/ultralytics.git",
+      "revision": "9ab16402a18deda4795b7f575cb05d103fe43b03",
+      "license": "AGPL-3.0-only",
+      "weight_license": "not-verified",
+      "role": "isolated-source-reference-pending-license-decision",
+      "caveat": "AGPL code is segregated; no proprietary integration/distribution path is approved. The original local worktree is dirty.",
+      "files": [
+        {
+          "path": "agpl/ultralytics/LICENSE",
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+        },
+        {
+          "path": "agpl/ultralytics/pyproject.toml",
+          "sha256": "41766329864fe339b7ee058c75aeec149288906d8e078befdd3c34fa69eb3f3c"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/cfg/models/11/yolo11.yaml",
+          "sha256": "43d8a7c86acc77282ddf4966d6526e091e5b064c140ed4a6e4c0b68ecbc3784c"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/cfg/models/v8/yolov8.yaml",
+          "sha256": "405a3c302eb6096103a99af4d82c1d2d8b2bbff469a228c55aac944b2c19672a"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/models/yolo/detect/train.py",
+          "sha256": "1010b4c314040fb50b84a768af729a30d505c85f52ceec91e69ff8acfbeb376c"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/nn/modules/block.py",
+          "sha256": "cca26c2b295351ebdca179795e02e08cf4052dc71d9c2da9cb870080f2b8dc35"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/nn/modules/conv.py",
+          "sha256": "ab044048ef014f88dec8af794d9fe86dc8b9569cb74b21df395137219ccade9b"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/nn/modules/head.py",
+          "sha256": "4b9957da18b978cd5513bd7512cfd6dea220508b785fc877ee692df32730fa8c"
+        },
+        {
+          "path": "agpl/ultralytics/ultralytics/nn/tasks.py",
+          "sha256": "8fa227b8e409c884210f5fe44af39aaa543c7e9c3083b330273ab990dc7318df"
+        }
+      ]
+    },
+    {
+      "name": "DinoV3LightningTraining wrapper",
+      "path": "dino-v3-lightning-wrapper",
+      "url": "https://github.com/marjanstoimchev/DinoV3LightningTraining.git",
+      "revision": "1d6ab55798fcde020578fc89509f98a8d1add7c9",
+      "license": "MIT",
+      "weight_license": "not-verified",
+      "role": "training-workflow-reference-only",
+      "caveat": "Uninitialized submodule points to a non-Meta fork; README weight URL appears to identify DINOv2, not DINOv3.",
+      "files": [
+        {
+          "path": "dino-v3-lightning-wrapper/LICENSE",
+          "sha256": "2792ae45838c7fec8a4449be2cd4eba9bf87607fdaf9df7e745c0ceb4a66ad82"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/environment.yml",
+          "sha256": "3cc83c468a3bac7414e993624a96ab8a67fee9f16c0fa335c8c3ff328b60357c"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/requirements.txt",
+          "sha256": "2bd1b6d52c8582c3f54c694739e1951fef56a06f3c749f98818b863011dd2fa5"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/src/classification/learners/classification_learner.py",
+          "sha256": "f509d47fafcc129133187fe53f5f49acb7ec5081ebe12208a9fcb7c0b719d81a"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/src/classification/models/linear_classifier.py",
+          "sha256": "26c51ae6b25d7efcd727b5b3c8f85a8db3ea60c31ce2e305ed0d82a888caa439"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/src/ssl/models/ssl_learner.py",
+          "sha256": "a56574907154ca640f1fe1ea4c89399c3da51e7a573a8c45bfdf80fbbcbd9368"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/src/training/classification/train.py",
+          "sha256": "5cfe6d9850a125a9cb9892f6c03d154eeab49587e9c2005054968b07b2fcfc23"
+        },
+        {
+          "path": "dino-v3-lightning-wrapper/src/training/ssl/train.py",
+          "sha256": "6e09e322dbc4453170079cdcd0a03b336a112cc39b2314452e8e2260167140c4"
+        }
+      ]
+    },
+    {
+      "name": "Imagen PyTorch",
+      "path": "imagen-pytorch",
+      "url": "https://github.com/lucidrains/imagen-pytorch.git",
+      "revision": "192f8b924ba8ebd7b5d2b02422d6b2755e123b1d",
+      "license": "MIT",
+      "weight_license": "not-verified",
+      "role": "community-architecture-reference",
+      "caveat": "Not Google's production code; broad optional dependency surface.",
+      "files": [
+        {
+          "path": "imagen-pytorch/LICENSE",
+          "sha256": "c590e42ada471364cf0807aa29ed5f8dda4a7ab9e5d585be774d63ff596d9005"
+        },
+        {
+          "path": "imagen-pytorch/imagen_pytorch/configs.py",
+          "sha256": "b9c453a896ff4cfa2a72562e6f231a9d55e682055f4c4990098fdfcc1a101475"
+        },
+        {
+          "path": "imagen-pytorch/imagen_pytorch/elucidated_imagen.py",
+          "sha256": "98d51803088eebbca22be62db39a46c1bc94bd8dab255dfc6628cc25af2defd1"
+        },
+        {
+          "path": "imagen-pytorch/imagen_pytorch/imagen_pytorch.py",
+          "sha256": "04b4df17b437a5fe0a7116db895192bd1c17cc37260a77dffde5014a12f6a96b"
+        },
+        {
+          "path": "imagen-pytorch/imagen_pytorch/imagen_video.py",
+          "sha256": "3562f2d3f26811dbf6b59604e16ff4327e66b6130257985466b471a7c02bc8ee"
+        },
+        {
+          "path": "imagen-pytorch/imagen_pytorch/trainer.py",
+          "sha256": "5ae0c1a3e5c71ffa9c4267ca12483b49d281e3ff46eedfb9edad085816a7a32d"
+        },
+        {
+          "path": "imagen-pytorch/setup.py",
+          "sha256": "ad86b46f5f46a0824421090efec7496f9e27f97182bbd7bbf9ffce2759661bb6"
+        }
+      ]
+    },
+    {
+      "name": "pl3dunet",
+      "path": "pl3dunet",
+      "url": "https://github.com/brambozz/pl3dunet.git",
+      "revision": "ed6163ecdbef03faba41ccdbf79c982e073d95f8",
+      "license": "MIT",
+      "weight_license": "not-applicable-no-weights-audited",
+      "role": "narrow-3d-unet-shape-reference",
+      "caveat": "No dependency manifest; source imports torch and Lightning; fixed training assumptions and legacy hooks.",
+      "files": [
+        {
+          "path": "pl3dunet/LICENSE",
+          "sha256": "cbd760bf9c82dc10545d007196585df8990c335774e730438ffaae06a8b4ae4a"
+        },
+        {
+          "path": "pl3dunet/unet.py",
+          "sha256": "cf0088a90b25c08a3c9ed6d782615763aa53891a63aadcd45baef3d593feee8e"
+        }
+      ]
+    },
+    {
+      "name": "timm / PyTorch Image Models",
+      "path": "timm",
+      "url": "https://github.com/huggingface/pytorch-image-models.git",
+      "revision": "70962d05fb5ad43aeadf73364f8fd53aae7fad0c",
+      "license": "Apache-2.0",
+      "weight_license": "varies-by-checkpoint-not-reviewed",
+      "role": "broad-image-backbone-and-transformer-model-definitions",
+      "caveat": "Selected timm.models and timm.layers source only; model-specific optional dependencies, exact source paths, and checkpoint terms still require review.",
+      "files": [
+        {
+          "path": "timm/LICENSE",
+          "sha256": "71b111620fa32c17a80ccd6db2da759d31a591e497d8b5f382174f59d1b59d49"
+        },
+        {
+          "path": "timm/pyproject.toml",
+          "sha256": "cde2b360a1cc097cb513d68e249e9a1d00d1a87ed8462f7ff7996e408c080c7f"
+        },
+        {
+          "path": "timm/timm/__init__.py",
+          "sha256": "9668df8ff48b33f846428cd7607399cf14b4f0feef157930eabf6defe932b1d3"
+        },
+        {
+          "path": "timm/timm/layers/__init__.py",
+          "sha256": "8ecffe0939a838e3425adb8aa2c0816f6488fb974dd0f6371b10a1c832934fa4"
+        },
+        {
+          "path": "timm/timm/layers/_fx.py",
+          "sha256": "234f6b7faf759c0c30e2e84483b20c358c1cc4c6f3c34af221f10b17c957ab8c"
+        },
+        {
+          "path": "timm/timm/layers/activations.py",
+          "sha256": "effc50cc017066d60f3e8bc9f4a65b2765ad374a1b4da7bf023c1db99e8f1cd9"
+        },
+        {
+          "path": "timm/timm/layers/activations_me.py",
+          "sha256": "a17a65e5f72c7938cdcd2ca7e54e779548e49c06af8f488c1666bf8c174cc60b"
+        },
+        {
+          "path": "timm/timm/layers/adaptive_avgmax_pool.py",
+          "sha256": "c82fd5bc5e44c0b2adf1165261cb2f318aa76db3d0a831304e3dd9e5538efe97"
+        },
+        {
+          "path": "timm/timm/layers/attention.py",
+          "sha256": "91094ccb54a743b7e70f38431c7e330e750ce4f575d49ba34153b16829bb5622"
+        },
+        {
+          "path": "timm/timm/layers/attention2d.py",
+          "sha256": "eea95e2f73f1500719dfb2d023d5968bc5ae919fd08ed43c53e5f69158b78c5e"
+        },
+        {
+          "path": "timm/timm/layers/attention_flex.py",
+          "sha256": "bebe8cc6fc7945acb4b963fc72d07d1a942377ce48a8c49275acd5eb405e0a5f"
+        },
+        {
+          "path": "timm/timm/layers/attention_pool.py",
+          "sha256": "9c78e7472898892b02a8c5056380e5177e6fb0a9ffaef8689ec96ef74a048f79"
+        },
+        {
+          "path": "timm/timm/layers/attention_pool2d.py",
+          "sha256": "cb08e0d37275afc296068f7b389d5aa6c9b276757185467e791ad1bcb366672d"
+        },
+        {
+          "path": "timm/timm/layers/blur_pool.py",
+          "sha256": "be6b5a5c89ac86d3c0678e5bb671991a4e9b82c10fd9dbe7eae456043b45a2f0"
+        },
+        {
+          "path": "timm/timm/layers/bottleneck_attn.py",
+          "sha256": "b09c15992ea042c412f17c28bb5145660d20483c10750c6edc8ac04bb00887d1"
+        },
+        {
+          "path": "timm/timm/layers/cbam.py",
+          "sha256": "43512ab18f21a4817c53c9c8af6a8d9bc72c5e66926ea756dc606a5674f833ea"
+        },
+        {
+          "path": "timm/timm/layers/classifier.py",
+          "sha256": "5edd06925ea2a52d63e66af511707bcb653f222d35db949931f7c57f708fba9b"
+        },
+        {
+          "path": "timm/timm/layers/cond_conv2d.py",
+          "sha256": "315fd5d71c324474b8a3bf7a073c006f6773c4bfc2d110a7569c99a68d3c83f2"
+        },
+        {
+          "path": "timm/timm/layers/config.py",
+          "sha256": "6591a0ffaf95c1d45817462102911dd9ed52ef28979da488573ed84eff647342"
+        },
+        {
+          "path": "timm/timm/layers/conv2d_same.py",
+          "sha256": "225395241462682adb5696b8cf29dd853d54babcd2ac78b27b7eb9e0ea55ea1c"
+        },
+        {
+          "path": "timm/timm/layers/conv_bn_act.py",
+          "sha256": "4855d97df31fb588634ac0cebd9fde7f4dced9aee9007c635c670c31cd97981e"
+        },
+        {
+          "path": "timm/timm/layers/coord_attn.py",
+          "sha256": "952afa523e35ae6082ee4705b47189e601bb531ac0019fb7608585650ef77a42"
+        },
+        {
+          "path": "timm/timm/layers/create_act.py",
+          "sha256": "88a6300c35d175c63a37943be714a9b7677edf001489897a95746f720d695b19"
+        },
+        {
+          "path": "timm/timm/layers/create_attn.py",
+          "sha256": "f9b13c1c2879bc3d14378cbc3b7818219d553b569153fbd377cce461dc6a37e8"
+        },
+        {
+          "path": "timm/timm/layers/create_conv2d.py",
+          "sha256": "75aaf153392f3d853182eb89fd625dd4f7a993138ae227f92702730b9202f399"
+        },
+        {
+          "path": "timm/timm/layers/create_norm.py",
+          "sha256": "fe540d7462a2e9031b3c3a941a5fa9ad37c1a89043e65d71109b3044336ac156"
+        },
+        {
+          "path": "timm/timm/layers/create_norm_act.py",
+          "sha256": "7523d591ba2c3c7ac6efe374483f1dc5eaf5357baa953dbb475dd10807449750"
+        },
+        {
+          "path": "timm/timm/layers/diff_attention.py",
+          "sha256": "a3a4d9a7bf034aac5734ef23ad57d5e149452929890efd58a4ffb49076e6bc9d"
+        },
+        {
+          "path": "timm/timm/layers/drop.py",
+          "sha256": "2047ce241398537d6e502716f1f3bb7a285b006554f2e27e9a68618d68376ac2"
+        },
+        {
+          "path": "timm/timm/layers/eca.py",
+          "sha256": "c98058c0876fb71d3bec59c8ce5602685a03809d4f804afea3ea2b96017bcfa4"
+        },
+        {
+          "path": "timm/timm/layers/evo_norm.py",
+          "sha256": "f4f7783e110c8ee899c4f29ce44686e100475fcd7a1fa5cc5bfba03fbdafa180"
+        },
+        {
+          "path": "timm/timm/layers/fast_norm.py",
+          "sha256": "f2bc1b8841ae01ff782ffd768335d27f95ccf7e8ef1d1ad7e930e38580600e0b"
+        },
+        {
+          "path": "timm/timm/layers/filter_response_norm.py",
+          "sha256": "dbd5cfe10d85d21eaf9bc96be6291eff12bdcf9ccd6c8e53ebb678262cb53010"
+        },
+        {
+          "path": "timm/timm/layers/format.py",
+          "sha256": "95c87c90abfc1968f2aa45d7e85e4a80d151eb46d2aa60364329b50073cf2ff0"
+        },
+        {
+          "path": "timm/timm/layers/gather_excite.py",
+          "sha256": "5ea5566fa417ced7a87a39313e63666acb1d4e9eb1d222ab2f99875c48ce5940"
+        },
+        {
+          "path": "timm/timm/layers/global_context.py",
+          "sha256": "82800e62e82da04a383594aa7bd02b8f6bbc22cfdd000884f678c6101d745888"
+        },
+        {
+          "path": "timm/timm/layers/grid.py",
+          "sha256": "94c33c6ccde0831ba7bd016a40207de3749901f63b370d38c3e94568c064c6df"
+        },
+        {
+          "path": "timm/timm/layers/grn.py",
+          "sha256": "7a357b2a2f53c549cf8fc5ba4829934f7eb416456d0f4964cca825f0526ee95d"
+        },
+        {
+          "path": "timm/timm/layers/halo_attn.py",
+          "sha256": "6b06d69e6f591a76f9da1ee18912b86df85c6e4f53fd571ea918450e95fa5b1f"
+        },
+        {
+          "path": "timm/timm/layers/helpers.py",
+          "sha256": "3247dca9f235079e969eb528a7cd2839fecc44308536a6f1234cc007e354d0b8"
+        },
+        {
+          "path": "timm/timm/layers/hybrid_embed.py",
+          "sha256": "02ec811ffbd87a9cd667d45e3300cca2c3341a0d974d6087dadd732942fce009"
+        },
+        {
+          "path": "timm/timm/layers/inplace_abn.py",
+          "sha256": "b84f39bf33413cb651de20543f2af0a346e1de9b60e24a179f9c6e68d2fbfe35"
+        },
+        {
+          "path": "timm/timm/layers/interpolate.py",
+          "sha256": "3aca1b5aa1750aba4b7ba6245cb991cc049b02cc3fbb3cedcaab0167ac5462bb"
+        },
+        {
+          "path": "timm/timm/layers/lambda_layer.py",
+          "sha256": "c3b0c0319ad8b60d7e026e23a8d82c37c180ccfbf3d30aba94fcb9825f983485"
+        },
+        {
+          "path": "timm/timm/layers/layer_scale.py",
+          "sha256": "499631e59c5ae5d2a36e3172a7e9e1a0feb8fc22fa3b404be38c447a1eef7b6c"
+        },
+        {
+          "path": "timm/timm/layers/linear.py",
+          "sha256": "6da4b65a9974bd810b9ef86743a2f0eb98d5a2d689cf98866eba0927d2662113"
+        },
+        {
+          "path": "timm/timm/layers/median_pool.py",
+          "sha256": "8e4eabb9356fef792e1794c47b07d16d4e59d8467c7aee82954656ed63d8f1ef"
+        },
+        {
+          "path": "timm/timm/layers/mixed_conv2d.py",
+          "sha256": "6dbfad421f06f72b558e15349f9cab7bd1e2da6393268c96cbe8b9c0302caca3"
+        },
+        {
+          "path": "timm/timm/layers/ml_decoder.py",
+          "sha256": "de8ad42a254b1960612008c6d4246bb07a9e20d479a2f518c227c36b64901945"
+        },
+        {
+          "path": "timm/timm/layers/mlp.py",
+          "sha256": "c024128a1c7e2a55ebc5e33a7c94c585ae1e960cd032b39b08445ea30f05c5a5"
+        },
+        {
+          "path": "timm/timm/layers/non_local_attn.py",
+          "sha256": "2f8a117c915150d76ef6bf92d177e7ca102adb5c13e62868cd10a374e69162bd"
+        },
+        {
+          "path": "timm/timm/layers/norm.py",
+          "sha256": "afe3abf01a4379065c1c11bf6b6f947a1a743aff7f5e51849b353697b0db557d"
+        },
+        {
+          "path": "timm/timm/layers/norm_act.py",
+          "sha256": "4821c9fa7b73c19cb63d16a4c86912f36380c56e34d25bc6170ea728aa21fed6"
+        },
+        {
+          "path": "timm/timm/layers/other_pool.py",
+          "sha256": "85272f303f4fc61814e28abebb1c93bf6d548bc361264f1fd462ec6f8d5f9f97"
+        },
+        {
+          "path": "timm/timm/layers/padding.py",
+          "sha256": "ed3a083809391e23acf0aa623f3aa935023c5221901c86f0596931927367219a"
+        },
+        {
+          "path": "timm/timm/layers/patch_dropout.py",
+          "sha256": "829053987061419344ed83cefd5ec2f12024bf1801dcc0b4f936d85b1b701ee3"
+        },
+        {
+          "path": "timm/timm/layers/patch_embed.py",
+          "sha256": "535cf495fb01c6216536b3a8d1fdaa25f67600df70522fd253d034b63b0a8c7b"
+        },
+        {
+          "path": "timm/timm/layers/pool1d.py",
+          "sha256": "730f4c3cac736e0d63b564d79fc5d8e024e6255eefff70f3eceb2effba0aefc1"
+        },
+        {
+          "path": "timm/timm/layers/pool2d_same.py",
+          "sha256": "c9fcbfa6f88c587b832ff2662d3fdb893c0a8919c73ed843d0eb2f9aae2a6a95"
+        },
+        {
+          "path": "timm/timm/layers/pos_embed.py",
+          "sha256": "740ea987b2140fe8cbbffe6f3ab476dd377f23d43a6424fd7b8f0a3c0ced1beb"
+        },
+        {
+          "path": "timm/timm/layers/pos_embed_rel.py",
+          "sha256": "fc26e67a46ffcea78508958c6959c9d2ff1267f7aeda9b15862b13e15e877659"
+        },
+        {
+          "path": "timm/timm/layers/pos_embed_sincos.py",
+          "sha256": "3e0d449722ad519d5567d219e861708773730819521b3e1f902b3ec459bbcba0"
+        },
+        {
+          "path": "timm/timm/layers/selective_kernel.py",
+          "sha256": "70e06298d6c9be1d98bb9cc98825db8a612ba9e526f1e2d6fefec08c4efe7b10"
+        },
+        {
+          "path": "timm/timm/layers/separable_conv.py",
+          "sha256": "72b805d1e7bcc5dc3b0c64749d0501fadf1a4fcb3527f01a542376dace0b943c"
+        },
+        {
+          "path": "timm/timm/layers/space_to_depth.py",
+          "sha256": "2fb48f6b310ead760dd31898cf52f329f8620377a48fd31a52a27aaf57a51d35"
+        },
+        {
+          "path": "timm/timm/layers/split_attn.py",
+          "sha256": "fb71f37b4b616848298c1e656c61edb126cb62371b523b0768c5b237dbcb4c02"
+        },
+        {
+          "path": "timm/timm/layers/split_batchnorm.py",
+          "sha256": "d59e380ed03aa93deed35725d003a4e14567144b1fea189275bc92fb874881d7"
+        },
+        {
+          "path": "timm/timm/layers/squeeze_excite.py",
+          "sha256": "6d45bc824a71872e0035c25b2efe32feced5180ef5f702e46b39fb675065d4e5"
+        },
+        {
+          "path": "timm/timm/layers/std_conv.py",
+          "sha256": "7851e78f4cbd91bef5e6e42f42a0fd19c442e688e6ac046021828b932ff8a888"
+        },
+        {
+          "path": "timm/timm/layers/test_time_pool.py",
+          "sha256": "f4efe24ed6d4fa08235d40a7ca04d684171bcdf65c7f3890b1146d509f78dea9"
+        },
+        {
+          "path": "timm/timm/layers/trace_utils.py",
+          "sha256": "71b66e7ce6862a685318431ce764009eacc64537e7e2fbf3aac00e25a2ca250f"
+        },
+        {
+          "path": "timm/timm/layers/typing.py",
+          "sha256": "74f4a5f6ba98a42cc18a0d096118003de530dfba2b73a3f1df4b464745b8761a"
+        },
+        {
+          "path": "timm/timm/layers/weight_init.py",
+          "sha256": "58ac38a821f5a89b86038a5e63ed6140cd7931a10b01b3105d6fe0cf3c63282b"
+        },
+        {
+          "path": "timm/timm/models/__init__.py",
+          "sha256": "2d4536cb0fa470edc2e1498e1e5d15abc56cb685dd31effc25c422733677b8c7"
+        },
+        {
+          "path": "timm/timm/models/_builder.py",
+          "sha256": "c6948bc81cf9d6a4afc6906a1aca0356bcb93f92b5c7ef926f85e42b518c4b49"
+        },
+        {
+          "path": "timm/timm/models/_efficientnet_blocks.py",
+          "sha256": "2a3de2c0371a74d7f4fe165f4ad062d768473ca9565a9ebf63fadbd0aa5ae021"
+        },
+        {
+          "path": "timm/timm/models/_efficientnet_builder.py",
+          "sha256": "4223cd2a27cbc6ddf7220f93b03a74481f93d9c5d811b848403bb3f21a49e55d"
+        },
+        {
+          "path": "timm/timm/models/_factory.py",
+          "sha256": "267e1047979c033589bc3d9fd495df6c78e2d0b9f215920c1ba24a2c0e2aaf6b"
+        },
+        {
+          "path": "timm/timm/models/_features.py",
+          "sha256": "3cbcd7f9772d4d7fe1fec990d021294c202ec1346283542be316cc3c9d092ca3"
+        },
+        {
+          "path": "timm/timm/models/_features_fx.py",
+          "sha256": "0f14bc2648dd3bd89505e5e119883a4f471e48e56e44b373252a830d1ad6d332"
+        },
+        {
+          "path": "timm/timm/models/_helpers.py",
+          "sha256": "008da1e3662ff64775e345e89b57e7eeb4a72fc00621a2f21ee4400f21b28a41"
+        },
+        {
+          "path": "timm/timm/models/_hub.py",
+          "sha256": "2c6d3445c32cd0820cc77ebbb641be4a427158bcf43e561de39fce235ce6c747"
+        },
+        {
+          "path": "timm/timm/models/_input.py",
+          "sha256": "45fab4f003b5d04a6457809982aaae38ed3f0fa5422d0c8757dbad8ee8151ab8"
+        },
+        {
+          "path": "timm/timm/models/_manipulate.py",
+          "sha256": "06e1542f10cec351ea4fa68e415c66099e73b7c40b9d7db8890737a929aeb7b4"
+        },
+        {
+          "path": "timm/timm/models/_pretrained.py",
+          "sha256": "ae6d5d38e817333bcdf5b327739f512b97663bd722005bf5363ea3dea4e36386"
+        },
+        {
+          "path": "timm/timm/models/_prune.py",
+          "sha256": "2598754eae44080a2f99f3085e785c41bb7425b90315b1ff1ec28f59ffbdfa09"
+        },
+        {
+          "path": "timm/timm/models/_pruned/ecaresnet101d_pruned.txt",
+          "sha256": "d7303b5dac6c4e7149c59f4f31b7cc5524fbc0f49070057e5334a07457c68186"
+        },
+        {
+          "path": "timm/timm/models/_pruned/ecaresnet50d_pruned.txt",
+          "sha256": "2780254f069b69207af97ac83423c20d632233f16b74d8ee24dfc92516fcf561"
+        },
+        {
+          "path": "timm/timm/models/_pruned/efficientnet_b1_pruned.txt",
+          "sha256": "a4d0e6d4410d258313f3e1a35d9de45d60970032c3ba7fb88df8a087be1110b1"
+        },
+        {
+          "path": "timm/timm/models/_pruned/efficientnet_b2_pruned.txt",
+          "sha256": "7bfa1a49533e531dcd315011ca727be18c23cf1b81017ff0ee4ccec3d325de03"
+        },
+        {
+          "path": "timm/timm/models/_pruned/efficientnet_b3_pruned.txt",
+          "sha256": "0350c91308c49ab83ca14af4430cf0064740255ddd55e5058e73bda4d0bfd0f8"
+        },
+        {
+          "path": "timm/timm/models/_registry.py",
+          "sha256": "44bd25c573719121f47f871144f54309ebd5ee52d24444630d9339d72c52beac"
+        },
+        {
+          "path": "timm/timm/models/beit.py",
+          "sha256": "d59c0c36219c0781b040f95f17b180adf32e6946ac6ab66890fc41b22a997246"
+        },
+        {
+          "path": "timm/timm/models/byoanet.py",
+          "sha256": "33bc16b394c6db59c4fbd2adbf603fea87cfbf904aa2ac8e1f74e3331a67de6c"
+        },
+        {
+          "path": "timm/timm/models/byobnet.py",
+          "sha256": "dc424a8bb4e410be3399b049f932d5864bae35f0c15af4e9901a15177896f5d5"
+        },
+        {
+          "path": "timm/timm/models/cait.py",
+          "sha256": "dbe0b189667ed4b55ea0b7c7f3449ddd743279ab83604c89137f3d10071bf62c"
+        },
+        {
+          "path": "timm/timm/models/coat.py",
+          "sha256": "feadba088b1cbbe71e90ac525855570cde3e4824160789761fc2565c7dbade55"
+        },
+        {
+          "path": "timm/timm/models/convit.py",
+          "sha256": "b1b65e9fc88ef9766c84dfaa8f3eda2bf627059904b5245d4230505d2942deda"
+        },
+        {
+          "path": "timm/timm/models/convmixer.py",
+          "sha256": "5b4d844f6d793d324a02688d7fe4131005a1bc2542158423922a4cf3f432b8b5"
+        },
+        {
+          "path": "timm/timm/models/convnext.py",
+          "sha256": "b82e7cca0894d69aaef269b0aafa1bb5171c537af64931172da79b9025da4d55"
+        },
+        {
+          "path": "timm/timm/models/cpubone.py",
+          "sha256": "3377484ac344e5665a0c2c1f502d015ae2ab86d165c62b5bbedef1ce2cd2f79a"
+        },
+        {
+          "path": "timm/timm/models/crossvit.py",
+          "sha256": "1b4cde12e0b8bc27d898f794684c066b011d727a399c6fd5cc4574b81b33a7eb"
+        },
+        {
+          "path": "timm/timm/models/csatv2.py",
+          "sha256": "0d4ac6f4374e4538bb32ae120da0295e9bbe962d922f3928cb2912db007ee8bc"
+        },
+        {
+          "path": "timm/timm/models/cspnet.py",
+          "sha256": "06a1876d48e299cdbf608b2de07800845b5292d84d69d6572768b352c846fc75"
+        },
+        {
+          "path": "timm/timm/models/cspnext.py",
+          "sha256": "37ddc24920dee6d4a19339fe26ef2644e0906653042687a7aace2e992fda7bc1"
+        },
+        {
+          "path": "timm/timm/models/davit.py",
+          "sha256": "8d51ec793d30bee759324b6adf86c19fbc856a5d7f16124a91ee680b71618942"
+        },
+        {
+          "path": "timm/timm/models/deepseek_vit.py",
+          "sha256": "f3685f0a36252556580fad53671c82fa6c4b21d295e17610740c85ead5d5b8cd"
+        },
+        {
+          "path": "timm/timm/models/deit.py",
+          "sha256": "dbd2bd4435d448a4caa51c9276df2f2082dc4f68ec940e13d89ca5cabe8ec4f3"
+        },
+        {
+          "path": "timm/timm/models/densenet.py",
+          "sha256": "b2e13510c7b9fa6e6bc3aabb276592493071bd17c70f9ef5bebafd444ac015ed"
+        },
+        {
+          "path": "timm/timm/models/dla.py",
+          "sha256": "3209ac0f2d6bf56a3a5fff436878c00a84542d26f418b855e2d301878ebd5299"
+        },
+        {
+          "path": "timm/timm/models/dpn.py",
+          "sha256": "c2fb15007e8f042b4a4798e3bb5142873881abc57a6cad0a01f6dedd76e94e9e"
+        },
+        {
+          "path": "timm/timm/models/edgenext.py",
+          "sha256": "df1e3bea5d89376e94a9fba4a89d1d0c3b9f40679a3f62bcf4b9cad53abae2a7"
+        },
+        {
+          "path": "timm/timm/models/efficientformer.py",
+          "sha256": "f1bdf1189cab90c34e57846a71da75780621af7736d540d3d960dc2ccc7c5f07"
+        },
+        {
+          "path": "timm/timm/models/efficientformer_v2.py",
+          "sha256": "685d46661bdfbc0a1376610a20c93015d9aa45ef3eb0dafe0a2d4637ca468582"
+        },
+        {
+          "path": "timm/timm/models/efficientnet.py",
+          "sha256": "0a5c47758fe7511489feb52a0073abf67cdc634edcd3bde3d8ac369c8b1c5e04"
+        },
+        {
+          "path": "timm/timm/models/efficientvim.py",
+          "sha256": "f76a1b4bd2747a1bc069460894164401a411d61d9ac4ca4a9adc2992a043cc3b"
+        },
+        {
+          "path": "timm/timm/models/efficientvit_mit.py",
+          "sha256": "dc375bad1157ccf986c6be159b0687756a57cc24a61719d5d861d38d70db5afd"
+        },
+        {
+          "path": "timm/timm/models/efficientvit_msra.py",
+          "sha256": "62933047eabb1044ede0c1d424d77cf3481a1352e8335c71458a240d4fd90b34"
+        },
+        {
+          "path": "timm/timm/models/emo.py",
+          "sha256": "1a747cd97c6b9d5210296ac886b0514c202187267b87651bad95514d2924954d"
+        },
+        {
+          "path": "timm/timm/models/eva.py",
+          "sha256": "5f25ff434d0d2238b70cb5fe51ed1a40100a71df46d58d6e89a21d56fb283362"
+        },
+        {
+          "path": "timm/timm/models/factory.py",
+          "sha256": "bdb5d3ab756c187f07ef54654e2d232cc7a61e93529f9d1f4d3ff82b990db1bd"
+        },
+        {
+          "path": "timm/timm/models/fasternet.py",
+          "sha256": "0dfe632f9b73d749a24496a40d20e16fd2222e17f79e77321e1a3f18cbccb1c4"
+        },
+        {
+          "path": "timm/timm/models/fastvit.py",
+          "sha256": "1149d6c16c85a88ef0e9ef86e200bb22350bc93cc2bea4abfe0186fff9e44cf6"
+        },
+        {
+          "path": "timm/timm/models/features.py",
+          "sha256": "97ed6905adfaaf42264919d545dea42d839da0cc7c4ef50c0a06c8910028a13d"
+        },
+        {
+          "path": "timm/timm/models/focalnet.py",
+          "sha256": "36f263781a679535719a5b4335243fdf553b1f1195fa041c4035f737902b4f6a"
+        },
+        {
+          "path": "timm/timm/models/fx_features.py",
+          "sha256": "fb1c879d3f96a6e54524f562564869751160930e463574acfd1cc56031e42079"
+        },
+        {
+          "path": "timm/timm/models/gcvit.py",
+          "sha256": "8a9666100430abb0dd818e02cd1cd98afd7df191dd573cdc3381915ebf7d914f"
+        },
+        {
+          "path": "timm/timm/models/gemma4_vit.py",
+          "sha256": "068dceb3ad87eba668e11b626173db8303b132906c75435b5290aaeeb77ea549"
+        },
+        {
+          "path": "timm/timm/models/ghostnet.py",
+          "sha256": "e7282faee2ee4e83e11f77bd83bab7b478b65510f8434e6d0ee3f8e7272950f2"
+        },
+        {
+          "path": "timm/timm/models/hardcorenas.py",
+          "sha256": "d9183f9d943519f96f003be5ada7421008f3797330be1f9f980e133ed00e3c30"
+        },
+        {
+          "path": "timm/timm/models/helpers.py",
+          "sha256": "27cd5917e961a7c2f7a291fc6f4d88a1bf9514c9bfdfa95e1755b9a7744b5ace"
+        },
+        {
+          "path": "timm/timm/models/hgnet.py",
+          "sha256": "595a2ca0e9f7d14b4c31bb934e722e044f21d33bffc766f26d35e52953e44268"
+        },
+        {
+          "path": "timm/timm/models/hiera.py",
+          "sha256": "31c29a638308c8e9089a6de44e317653541e526c3a275a96159fd5ed075f904e"
+        },
+        {
+          "path": "timm/timm/models/hieradet_sam2.py",
+          "sha256": "64b25539e6a4c89b4c7443fb7d46227c53fbb337f496c6c53c825ac79b72497a"
+        },
+        {
+          "path": "timm/timm/models/hrnet.py",
+          "sha256": "c6805bbffd754f72c494fcee230c71c78e049708de02f3e4e7483239cb527890"
+        },
+        {
+          "path": "timm/timm/models/hub.py",
+          "sha256": "59d525b346d99537c0b50e38ed69395be8d6134ef86e4ce774e7e528f275bb2a"
+        },
+        {
+          "path": "timm/timm/models/iformer.py",
+          "sha256": "2e6109fee84a809b9e6db1626d2a1d28fa040983f3b8c207f52042855e8afc65"
+        },
+        {
+          "path": "timm/timm/models/inception_next.py",
+          "sha256": "f5ba950cc89e1c635d09b1155bc74d1470d637ebedb2e2ff26a2138cd9ba135f"
+        },
+        {
+          "path": "timm/timm/models/inception_resnet_v2.py",
+          "sha256": "a9a53499714783a286e74494d1809aa46b80925fe8debf35f5e2738c3f62202d"
+        },
+        {
+          "path": "timm/timm/models/inception_v3.py",
+          "sha256": "c6002fdac368e2aff88bc58a369595e16a0e48f0c15d4973fd66a4396efa9c6d"
+        },
+        {
+          "path": "timm/timm/models/inception_v4.py",
+          "sha256": "4065358d3345c3fa64924eb5b51c4bce469c0524cecc0c0cca06723daf792aad"
+        },
+        {
+          "path": "timm/timm/models/layers/__init__.py",
+          "sha256": "1b3551ffeb1ac21207eadf7748974048eeed6dded661f9b7e48e12fb2a9554dc"
+        },
+        {
+          "path": "timm/timm/models/lcnetv2.py",
+          "sha256": "40506f1837bb70ac6150d7586fe9c6f6fd9c7ff6499d5e78666a75884b56525f"
+        },
+        {
+          "path": "timm/timm/models/levit.py",
+          "sha256": "768de35d04db1c1ab4fe8d6e35a08271f3d8d16deddfcf160be9c92966acb796"
+        },
+        {
+          "path": "timm/timm/models/lowformer.py",
+          "sha256": "350bd3ccce7e707265f05c9d7fb91100bc6cd898402183de6ae0bc0af054f175"
+        },
+        {
+          "path": "timm/timm/models/mambaout.py",
+          "sha256": "69ce3cdd335ccb4dfc3f07854ac2ae0dc24d378e66425d9195313279a5cd505c"
+        },
+        {
+          "path": "timm/timm/models/maxxvit.py",
+          "sha256": "5e7f429b6cc23176490b23ab52109190079c656f2797214b9d3fe7ed92e0300c"
+        },
+        {
+          "path": "timm/timm/models/metaformer.py",
+          "sha256": "37daace6bd708494a2c4e1b5200b89c56cb01eef42c773eab30e759c4d12601d"
+        },
+        {
+          "path": "timm/timm/models/mlp_mixer.py",
+          "sha256": "3ef7b3f1f28d3068eb82c8372475c977afba1700cfe4aa0ffe60337819f80431"
+        },
+        {
+          "path": "timm/timm/models/mobilenetv3.py",
+          "sha256": "84f861c7e464193097673b49c93423732a99f68e173851d909d95fa9595b881c"
+        },
+        {
+          "path": "timm/timm/models/mobilenetv5.py",
+          "sha256": "fb31ba79f16179b05770c8bda2d68da6c28fabdf6850f7467ca035e8b2e22121"
+        },
+        {
+          "path": "timm/timm/models/mobilevit.py",
+          "sha256": "d0e6746c16fc0bddd84a68a53183eb199411bafd4f8e1a20dc765624b0378371"
+        },
+        {
+          "path": "timm/timm/models/mvitv2.py",
+          "sha256": "cb8280d1ad4efae0d9dbcbc2c0a85749efcdf17a041bde1c99131cb488053aeb"
+        },
+        {
+          "path": "timm/timm/models/naflexvit.py",
+          "sha256": "cb59e0b1403bb75c73861122e2e0ab989381e8f7d4c35cc10c2b8aa7d96530f1"
+        },
+        {
+          "path": "timm/timm/models/nasnet.py",
+          "sha256": "17e88bae22f862d0a447084323d4561561dc5e64694ab183c40ee5009669eabe"
+        },
+        {
+          "path": "timm/timm/models/nest.py",
+          "sha256": "86ee7ab17689b2bd7a8c2e5a6044b30245cbd40cdfe02ae48950711b48871c22"
+        },
+        {
+          "path": "timm/timm/models/nextvit.py",
+          "sha256": "d42cab442ff58fa4314e402f15ae94d57523863ae75ac11390e4007ca77e2f35"
+        },
+        {
+          "path": "timm/timm/models/nfnet.py",
+          "sha256": "f13a9c6d83cbcf5f4a64a2121e8dfdad8d3e18676f877c1294e649012b96342a"
+        },
+        {
+          "path": "timm/timm/models/pit.py",
+          "sha256": "34e17276243eac17bc435383ee25ef0e9c4613044edbfbb4ffe234e0c91a1af0"
+        },
+        {
+          "path": "timm/timm/models/pnasnet.py",
+          "sha256": "f27f4cd5deaa5aa464c2d814dde68a7b96691a7a5edb93cca2bf022f8df86bf7"
+        },
+        {
+          "path": "timm/timm/models/pvt_v2.py",
+          "sha256": "b799924f2c9a5d507ed75c81c0b0c9ee48aeac7eb57c34b9232b611dc8f5e6ab"
+        },
+        {
+          "path": "timm/timm/models/qwen3_vit.py",
+          "sha256": "99b2017092fdd82c2b13a42de9200104acdccccac575a3462586a9029228689b"
+        },
+        {
+          "path": "timm/timm/models/rdnet.py",
+          "sha256": "5d5a97498180f2a48b9b1ebb69069e15848b8429deaf7ba4dcbdabc5d112b6c7"
+        },
+        {
+          "path": "timm/timm/models/registry.py",
+          "sha256": "25d6d623e6c6c1587382375c8bbdd2330f0942c8c711961a4be12dbad3f3f60d"
+        },
+        {
+          "path": "timm/timm/models/regnet.py",
+          "sha256": "39db988852b4f940c3b6bded936285986427206032b8444c3624214431f2f713"
+        },
+        {
+          "path": "timm/timm/models/repghost.py",
+          "sha256": "38b260d56a9ee311b2972d88f8d33adf772b6a5fb51fe5b2659911ae76e32ecb"
+        },
+        {
+          "path": "timm/timm/models/repvit.py",
+          "sha256": "0883e34d690c6cfb9573d7ff6754490ac3c00ee4f38efa12adcf8aa2f8eb1750"
+        },
+        {
+          "path": "timm/timm/models/res2net.py",
+          "sha256": "476a4668b867eaec591663fbb62bded3f5e92f57e11913389cd10d38fb6f6ee4"
+        },
+        {
+          "path": "timm/timm/models/resnest.py",
+          "sha256": "8300c0aff4a737797c27616e276581f353f11471cfb2f8ffc824952cc7b18d72"
+        },
+        {
+          "path": "timm/timm/models/resnet.py",
+          "sha256": "9d86300af2ba1c28a9d71592bc41be3361eaf0defda840853b356804ef7b8ef6"
+        },
+        {
+          "path": "timm/timm/models/resnetv2.py",
+          "sha256": "3b674d6779bff2c37f6010269f8a6f631404a8503abb1ad49cedde3529fbdd8d"
+        },
+        {
+          "path": "timm/timm/models/rexnet.py",
+          "sha256": "50e2d0eff42966ce2d803be1f0361be0747ba5a6063ffd56bfd068728573cf14"
+        },
+        {
+          "path": "timm/timm/models/selecsls.py",
+          "sha256": "2637318d13b0ec9fb9af8c5bd1589dd2ea30cefe96b19a9d0bde4612bf22ae56"
+        },
+        {
+          "path": "timm/timm/models/senet.py",
+          "sha256": "7d7d304b554c701bc807907b9ebed8e7b2769ef1cfb5161f9356733161574e0b"
+        },
+        {
+          "path": "timm/timm/models/sequencer.py",
+          "sha256": "343a04ae678c7480585770f0fbb9ded0b7ab0347aed6f682aa08a10a4d7e4699"
+        },
+        {
+          "path": "timm/timm/models/shvit.py",
+          "sha256": "682fcf70ecfa826448799942b15f67a30c22bedf37ba0dfaa9bae6786e43ba30"
+        },
+        {
+          "path": "timm/timm/models/sknet.py",
+          "sha256": "be62c6c8de4224a96a77cc4410e8a915aded335719717e59e790bd8200f6902a"
+        },
+        {
+          "path": "timm/timm/models/starnet.py",
+          "sha256": "a25c9c063fc96219d71e9e558c16732f9b6167d18e4d28ab34a6e8eb84b8c29c"
+        },
+        {
+          "path": "timm/timm/models/swiftformer.py",
+          "sha256": "5db56f3d0c17b072984086568728ffcdfae7dcdb18a8d100eb2d08b617a1224e"
+        },
+        {
+          "path": "timm/timm/models/swin_transformer.py",
+          "sha256": "769d1c4761a4a71f837c0f49f5af070a1ba1e7ec8a7c632ca8ef2b19223c061a"
+        },
+        {
+          "path": "timm/timm/models/swin_transformer_v2.py",
+          "sha256": "15c23a542f102d83a78ad9d525bf18feaa4a767d9d82b195f570ebcf68f9ff6a"
+        },
+        {
+          "path": "timm/timm/models/swin_transformer_v2_cr.py",
+          "sha256": "dc64231194a2862e5ef25d8a3ccd8052653516207accfc9ae3c67960c409a38d"
+        },
+        {
+          "path": "timm/timm/models/tiny_vit.py",
+          "sha256": "22675709a2056efa24180359e7c06fbb27ec151d96a8c9d56319ae6bca7a8a40"
+        },
+        {
+          "path": "timm/timm/models/tinynext.py",
+          "sha256": "bb03a88be7c4183cf6da45bb72fe55a2f29b7e5fb8b3b96cc966bac903a20510"
+        },
+        {
+          "path": "timm/timm/models/tnt.py",
+          "sha256": "a085c5dc557f90716ab0cfa8644c866e9cd033698a0ae342c7c159d56e75596a"
+        },
+        {
+          "path": "timm/timm/models/tresnet.py",
+          "sha256": "8ab185071e028ec2ecab80341a50ecbcf42ab92da7927ae193142b21c49b588a"
+        },
+        {
+          "path": "timm/timm/models/twins.py",
+          "sha256": "cebe2077b54a1ad86fc520f56a42735ca401ef4965177a33d88cfb8c187834c6"
+        },
+        {
+          "path": "timm/timm/models/vgg.py",
+          "sha256": "034310fb52d72ae8ca5404f7b6db57f308c57df1d6c83cb1afbb219bf8613aa6"
+        },
+        {
+          "path": "timm/timm/models/visformer.py",
+          "sha256": "1c856fbc5967e21be1c35ff72dda639c5351920834e5c8244407652ed335a6f6"
+        },
+        {
+          "path": "timm/timm/models/vision_transformer.py",
+          "sha256": "d6c1becb8d3e0765fa0697e726ff95e8300dc95365ea82172f0f108533264863"
+        },
+        {
+          "path": "timm/timm/models/vision_transformer_hybrid.py",
+          "sha256": "0cd21eee7c26df46492a4cde97e6bf7cf68a6538aeb8be2f48a26066b8bd8edd"
+        },
+        {
+          "path": "timm/timm/models/vision_transformer_relpos.py",
+          "sha256": "d3fad9dcc9944588ffac06846b19f3dac975890fe05232d7be98839e7a93d8f2"
+        },
+        {
+          "path": "timm/timm/models/vision_transformer_sam.py",
+          "sha256": "f6340b4fdf2cd84687f793996058f5870ad0f0eb4d54e9606b6c9dad4e5278d7"
+        },
+        {
+          "path": "timm/timm/models/vitamin.py",
+          "sha256": "e5f71b741318ae560a5a585e0adeec8dd7a335ea72d3b3f60ab77646c5bb55a6"
+        },
+        {
+          "path": "timm/timm/models/volo.py",
+          "sha256": "1f9b394b24fca6790c7e384258f7b214d0eab5f2dc108d3b27c3c088893948a0"
+        },
+        {
+          "path": "timm/timm/models/vovnet.py",
+          "sha256": "ddd31f1f08e5f7be1d769c7ee776c48348fd201e7607c93a8e66ba20c7c9bf67"
+        },
+        {
+          "path": "timm/timm/models/xception.py",
+          "sha256": "d3570743c29a1efb82c871fdcef4c81b2f933d60cc6edb77905f2fd79973a830"
+        },
+        {
+          "path": "timm/timm/models/xception_aligned.py",
+          "sha256": "9ed115423749d1e980f59e720b7f1f115f46486db0a000464e77e4fee2896200"
+        },
+        {
+          "path": "timm/timm/models/xcit.py",
+          "sha256": "ba1ecbb93d8e7ceb95f8971731fc6f3d249f351147d213b66d06487ee434cdfc"
+        },
+        {
+          "path": "timm/timm/version.py",
+          "sha256": "cbf4a0f9b2edb4dddc17df0adad6d3bdeaab63153c7775ef0c9492f69dca47ea"
+        }
+      ]
+    },
+    {
+      "name": "TorchSig",
+      "path": "torchsig",
+      "url": "https://github.com/TorchDSP/torchsig.git",
+      "revision": "3470b31aca10d32e3344305081b4b1f2461f1eed",
+      "license": "MIT",
+      "weight_license": "not-applicable-to-toolkit; model/checkpoint terms separate",
+      "role": "RF-signal-dataset-transform-and-DSP-reference",
+      "caveat": "The companion torchsig-models repository is separate and not included; this toolkit is not a substitute for architecture-specific model implementations.",
+      "files": [
+        {
+          "path": "torchsig/LICENSE.md",
+          "sha256": "c860dcb0a77739dd605f6c58327eb239b0ba2a1b1af6065ac7d646d745d59492"
+        },
+        {
+          "path": "torchsig/pyproject.toml",
+          "sha256": "13a149f8aaedbb76ffd4b828ae6cbf2eba6ea5c5457e075457084de3e872e014"
+        },
+        {
+          "path": "torchsig/torchsig/__init__.py",
+          "sha256": "37da8f9c7dbf4b46beff325abe584491972430d5198413f6ed52b02ad781b6e9"
+        },
+        {
+          "path": "torchsig/torchsig/_lazy.py",
+          "sha256": "e4033f5657ee1ec4cd74501500da8277b51bc1d42c3dc8b9d8e1f2b3aed63a2a"
+        },
+        {
+          "path": "torchsig/torchsig/cli/__init__.py",
+          "sha256": "f7cff1fe692ad56aa59fa9d72f1e814822a2417d1fa6d5c05aa6c0d21ab21b14"
+        },
+        {
+          "path": "torchsig/torchsig/cli/generate.py",
+          "sha256": "8ead6c1a248f54b78ed688824b7cbaa08ac0f8d85c026b85cc913c19a4807212"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/__init__.py",
+          "sha256": "42cb10ac732d7eac04b906d87060d85df5f0e7200801def959d70ba8107600ed"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/datamodules.py",
+          "sha256": "a7e59a9b52115f75b4d566a58ee944e9e42b3e00262c9360861dbe88fd8ebb87"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/dataset_utils.py",
+          "sha256": "a720185adb7ebba1ee0f8d319d3a8107f25859867dc3fed3aac87c3ee6692356"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/datasets.py",
+          "sha256": "abf5990008beea3b940a27412370fd682f45a5328f6b544c88762dd769fb8810"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/.ipynb_checkpoints/configs-checkpoint.md",
+          "sha256": "cdf7331a0f312d740625015debf067f85faf84365f53f1ef4af7ffa0203642c5"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/__init__.py",
+          "sha256": "75ad4f4c2943325f88064ad2beae890b59674be2bf0404b30afc5584dc4de4bb"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/configs.md",
+          "sha256": "26bfcc47f4a033871770c14295b7ca2129d64142ef2a1063a6bbefbd6fbd2b9d"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_clean_test_all.yaml",
+          "sha256": "10dab809c71fffa8692064b9acebcc12967efb605bba6e14217b6569151b1520"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_clean_train_all.yaml",
+          "sha256": "8fd798290d775cb0f97fc012286f16c16158b38f9d2628e51b98eb7191c952ea"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_clean_val_all.yaml",
+          "sha256": "bb7fadd0e66ae3a7f4610495990428a0e50ca88837736c0cfb6fd44ae3a15306"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_impaired_test_all.yaml",
+          "sha256": "83663ede9bd2925a0683766d34ec76984bec22bd670d2755aa7cdf928696145e"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_impaired_train_all.yaml",
+          "sha256": "7531fb90e870edb9bc93479ea501ad4f997095bdc3320ef4c7f139dc745951d4"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_impaired_val_all.yaml",
+          "sha256": "05363442c3e850d11136144f47a400530956e2f84d6233d82f0c16b32236512f"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/narrowband_toy_dataset.yaml",
+          "sha256": "a784cf84b31be0615d17222b1b0ae0eb1f8ed5e7b41f59ee0ef1c14f392318de"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_clean_test_all.yaml",
+          "sha256": "678e4a41ded021177caa1a9c7e9ba83637804ea752ffac9e53954b005704a210"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_clean_train_all.yaml",
+          "sha256": "b52c3b29c129975af53db1fc290dad0cdf4e0714ed47f6e7a73864e415cd989c"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_clean_val_all.yaml",
+          "sha256": "694fbbc62ceaa59fe66e6b285f84c65093cc09004e9a2f30e1fe6bf8287c2aad"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_impaired_test_all.yaml",
+          "sha256": "975599fbc8c16ce3392c85adc79ae1338352827f1e87fae4a01fb467a59f0bc1"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_impaired_train_all.yaml",
+          "sha256": "d9f42fee90bc73b790c361028ad95f83be39fd6f880550b816de97520d87df2f"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/default_configs/wideband_impaired_val_all.yaml",
+          "sha256": "5dbe5d8a30741b5749a1a5b8855a97a84f5ca50c4fa7053e086635b1d5f19e8d"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/pipeline_failover.py",
+          "sha256": "e87805f1505e1f57c38df35d4cc2e691dbf0f010eee0fda95599a915679f6299"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/split_manifest.py",
+          "sha256": "03890c134e4edabf134e2ef4b04abd8c69629051a152280be5596b8d4090a3dc"
+        },
+        {
+          "path": "torchsig/torchsig/datasets/structured.py",
+          "sha256": "2012cf2056aaaf323048097416c5d657b69823ac8f3b6fb753d6d94234b2b9a3"
+        },
+        {
+          "path": "torchsig/torchsig/geo/__init__.py",
+          "sha256": "abbe1b856c12051fd52de97c26daf7d1d39640fea1c99340013f5250b32c0d8b"
+        },
+        {
+          "path": "torchsig/torchsig/geo/datasets.py",
+          "sha256": "da2ad7f10144033f4d801e55325457cc2077637f7e26cb2453378bd044249854"
+        },
+        {
+          "path": "torchsig/torchsig/geo/transforms.py",
+          "sha256": "d28922f1529510b418e1ce051e0e04bc9115720df37842023981d3792c41eebd"
+        },
+        {
+          "path": "torchsig/torchsig/geo/types.py",
+          "sha256": "6ffa5f5b8dbb1dbb7a7180950fa59c4c45eaab884a4ba48622a20407faab373d"
+        },
+        {
+          "path": "torchsig/torchsig/geo/utils/__init__.py",
+          "sha256": "22efd8409bf1cbbaedd963f60c4a23b559c38890897fe91a90d9ec5acb10cc96"
+        },
+        {
+          "path": "torchsig/torchsig/geo/utils/coordinate_system.py",
+          "sha256": "32ca29e0d7a9bd8078cddba16a561dd0a21189de80881090dbc68c353c61f76e"
+        },
+        {
+          "path": "torchsig/torchsig/geo/utils/file_handler.py",
+          "sha256": "fb42754e586e55ef819eefed23133ab628ca8e929d8c97547ea7215817ebd382"
+        },
+        {
+          "path": "torchsig/torchsig/geo/utils/propagation.py",
+          "sha256": "21271c3ca25e3a339f3b86048cf1ffebe6b957535c7e0a05ae7382a149bb554e"
+        },
+        {
+          "path": "torchsig/torchsig/signals/__init__.py",
+          "sha256": "e4a554976dd8ed4deb995e5aa63326c443effbb9ebd1fb46899319565a16a9b6"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builder.py",
+          "sha256": "77d2abd70144ea63b172e942e31951195cc26ce5259b2ad95362e3d277a25ae1"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/__init__.py",
+          "sha256": "75ad4f4c2943325f88064ad2beae890b59674be2bf0404b30afc5584dc4de4bb"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/adsb.py",
+          "sha256": "41958e1359c57f051e5eae7ad75e85e67cbdaa656b7144f5ef9e01900fe1da70"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/am.py",
+          "sha256": "0a94a807a49646bfeaa99053cbb71fb81b23b324602ebd2a51b167e0a484d109"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/btle.py",
+          "sha256": "ad040623fcbaeca4dfbcc2738e1ddb549ad97819f1678fc252f01727cc383446"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/cellular.py",
+          "sha256": "cd16ef67e1a4441c029ba292c54e08e1a4bde3c95d0cea964fa97566a8a30321"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/chirp.py",
+          "sha256": "e2e3e232f0c6c20c29d6e5a21dbe495b58c6e24d81dc20d8c3b4a1d819995126"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/chirpss.py",
+          "sha256": "1d9d9fc7b0e8f273f7b5f825447651473406b25139012c3263351c3aa404df0d"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/constellation.py",
+          "sha256": "e28b84ed4645ebf56d457b3244435555fba1d6da87da2ffe9c6d40221fb5fe47"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/constellation_maps.py",
+          "sha256": "4efa6b18b17761f2c593b271ce4f92742eabd801769da14ee4a8164404c22c8c"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/dvb.py",
+          "sha256": "0e1490a9f89d9883b627a9c9cda0dea56cabd4e18a07e735f103bfe46c422e3e"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/fhss.py",
+          "sha256": "5ea2106e0d876d4da671106a54e371d37c80c817229acd79c9db61a54e16227d"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/fm.py",
+          "sha256": "be0915e07d11a26291ffe760d956fbe6e0ecd32c46c0a8c87a706a74021a6d73"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/fsk.py",
+          "sha256": "5e83589271e679cebf195e8794cbc835f6dc39d63f07ce0dd7128c926bcc20c2"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/lfm.py",
+          "sha256": "d9ebb1f22a6135f9921cda78975a6df8e9b5d038e5e715967b68b64f6dc5a040"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/lmr.py",
+          "sha256": "ebabcb1d8cddc9dbb694fff55bdc4dcb187f4675f0dc5851beb807a0306d747d"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/lora.py",
+          "sha256": "fd844bd272632bdc15b8df6d16c532009213a277e41b352fd82ece049b8f142e"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/ofdm.py",
+          "sha256": "18a420fdd820d217d3c8a6555cc5ff2b70d3e46da741c6d874fe3252e12104b1"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/tone.py",
+          "sha256": "07ee98e862f72a38e0c909c27dceda1c773d9168377dc687a31386e566074e42"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/wifi.py",
+          "sha256": "82b8828ddda14fe6d81065e5a42ef1fc120fbb18740fc0087d056bdc3f562063"
+        },
+        {
+          "path": "torchsig/torchsig/signals/builders/zigbee.py",
+          "sha256": "24a22ce0e707aff3c864c7d7c6966a750823895e26af7297666ebf71dab36c85"
+        },
+        {
+          "path": "torchsig/torchsig/signals/signal_lists.py",
+          "sha256": "43f309a2ac7b1043114b96c7667763766786ef0be00716d63bbc42be98c8e1a8"
+        },
+        {
+          "path": "torchsig/torchsig/signals/signal_types.py",
+          "sha256": "fcbd605c02df5b9c9ba34bf782270de9aebbfab0de85d821c76814a45f450965"
+        },
+        {
+          "path": "torchsig/torchsig/signals/signal_utils.py",
+          "sha256": "071f2166ce1e11e842f6dbdff04d5acfc076eb66ff12332d1e86d69011abc72a"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/__init__.py",
+          "sha256": "4704dafd68f46e7792eb80857e5d2298a0a4f5c4687d882733d5d0d3222aa208"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/base_transforms.py",
+          "sha256": "d33646a3a0088ae365cd923a5cc0bfaaa534273793616186a5f0dcdc81c3f961"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/config.py",
+          "sha256": "9c118c7c73e8ff5dc697d4ee7b3077aacee002f41bbe09f69940711c02dd989e"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/functional.py",
+          "sha256": "d1c730b5ba6fba20eecd95f99cb3b415ee8add0ab289552ed1d9a8738bb5b9f5"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/impairments.py",
+          "sha256": "5b77d1d01f89c217aec6fc56d82035b9c253377c5f30505ae2f0dc70b6cbfdff"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/metadata_transforms.py",
+          "sha256": "2799142b01f71ad9bc41e66f14e9d2033220f8f03072c339a72f771f6fe3d726"
+        },
+        {
+          "path": "torchsig/torchsig/transforms/transforms.py",
+          "sha256": "c9804be838c02cf6943794b6fadfe3374fb201a74bfa4ade12bda621eb76f762"
+        },
+        {
+          "path": "torchsig/torchsig/utils/__init__.py",
+          "sha256": "4063ac1ceb988d07e88dbbfc751a04ed6b75f53cce8ec227991480aedddba6b2"
+        },
+        {
+          "path": "torchsig/torchsig/utils/abstractions.py",
+          "sha256": "00c4d669b4489a1d7879621bab1d6a328e51dc509451790c60605f816a589253"
+        },
+        {
+          "path": "torchsig/torchsig/utils/coordinate_system.py",
+          "sha256": "b0afad77e4af0b887b86afc787187f8236134fe67290703107c80ab6dee83fbf"
+        },
+        {
+          "path": "torchsig/torchsig/utils/data_loading.py",
+          "sha256": "e2294d4a7514c2924c47aa3b92279e914f0133e90a61dd3813fcd7e524ce33a8"
+        },
+        {
+          "path": "torchsig/torchsig/utils/dataset_summarizer.py",
+          "sha256": "46d92176c803ff6efd8d058c3660e770e0ee29d92fa8d012ffa40b2c05227c26"
+        },
+        {
+          "path": "torchsig/torchsig/utils/defaults.py",
+          "sha256": "831de2c208b160adc6237ae930003816d2b0e90cf3e56e1e1cda7ee14ea17cb6"
+        },
+        {
+          "path": "torchsig/torchsig/utils/dsp.py",
+          "sha256": "0b9bf57629ec2b8384469e6b5724cb1655d25f5df3495ae7e0c7403b24e58242"
+        },
+        {
+          "path": "torchsig/torchsig/utils/dsp_numba.py",
+          "sha256": "144bb2815d6af02de885abd2581f50f4698571d5c12fd7e31d0a08377f82953f"
+        },
+        {
+          "path": "torchsig/torchsig/utils/experiment_config.py",
+          "sha256": "a8eaa22589d979dee3014aefa7712440c77727e71b08e44cfd31c3c9345480b5"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/__init__.py",
+          "sha256": "157cfe0ffe517356e64ffc4377d737ae8ac7bc789eb9e130215296d517b0d435"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/audio.py",
+          "sha256": "07d96a29c0591729362c3142d41636deddeb53f0635114c2a8e7554f278a135a"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/audio_reader.py",
+          "sha256": "49f39e48cdc2f587d6a3af59c71c853a27c70139d40011c3dddbb32e2589cf6c"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/base_handler.py",
+          "sha256": "997e2e18727e19868244c71eee58a339c48f4939bfeedede9d03645309411499"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/errors.py",
+          "sha256": "245a965bc80ad0ae24312e4116a4e0da81eddce4496210d0cc5f44aabe4b33f0"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/hdf5.py",
+          "sha256": "7ab2a4c3c37e2faea20115cc1b04269d7586698da43e1811059e09af3469d8a3"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/hdf5_schema.py",
+          "sha256": "9096986bd52c1251fce2a4dca01288b7977afa1a0fdb1ecfaad72734b1dcb97e"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/homogeneous_hdf5.py",
+          "sha256": "6b3a60cd6200ba0a429491040892381c5dafc0603e463d587fb0eaa1ea9b7501"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/metadata_codec.py",
+          "sha256": "e885e3349807742d2e5518f22d56ec53d725d625fcda872157699dc7a95f8a59"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/metadata_reader.py",
+          "sha256": "aaca76a82d53059447dfde193b7c583711f1855735ced661fb36611947e5ece9"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/metrics.py",
+          "sha256": "d98a557fc718b3dee28e44502fd67e3b633e957392c168c9288ccaf9cc4e32e7"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/npy.py",
+          "sha256": "3eeba8d9216c7eac81c9f906a2376515c3f58fea8b5cc20ef6fefec1fe687a8c"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/ogg.py",
+          "sha256": "097f96e83fdcee93cb90e5e2f50ffaa0872042c4c1a2fbb517cdf8be358df2e4"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/packed_hdf5.py",
+          "sha256": "ad3a3834201b03cb65c7291e3d75b00a97c6bf1bda97975162b1e1880a98a5e4"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/packed_npy.py",
+          "sha256": "7ba8bd69357861c660cf434cad8dbbf75b6940dbdbd0da4eb997a0d06127a5f5"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/registry.py",
+          "sha256": "78ce3e18887d5acfdb0c8222ba95e7e91bf550b01dda0ad89960f87a876e5809"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/resources.py",
+          "sha256": "5b778c75adbd3c8da320ad30906ee3a4664efead00b9ff074689101a175e9c95"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/sigmf.py",
+          "sha256": "b64db237e1b5313649409b4490fb7057989077c5a78bc09547a1e1a7f4f0ea22"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/structured_hdf5.py",
+          "sha256": "722e04f4aa124d37cc089fde160b854adcae6941feb2fe2aff98bd5b1c05a742"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/structured_schema.py",
+          "sha256": "1b50d69b2dee8d5a8dc26f6a6ffb6d8eba8f28d68ed05da093348c30208c427a"
+        },
+        {
+          "path": "torchsig/torchsig/utils/file_handlers/wav.py",
+          "sha256": "e9834462f87e67c986eeb98bee739dcf55cdf614d37ef22dd316b35849d27d96"
+        },
+        {
+          "path": "torchsig/torchsig/utils/metadata_debug_mixin.py",
+          "sha256": "2ada16ef9f2a454bf905cc6c772909d89384348b9f4ab371ec25055433b2a743"
+        },
+        {
+          "path": "torchsig/torchsig/utils/metadata_logging.py",
+          "sha256": "8a22cee57470357fdbe3597b465ce3f26618a52fafc382df3a8cc6d0b8b225e3"
+        },
+        {
+          "path": "torchsig/torchsig/utils/printing.py",
+          "sha256": "2c45283b581ec04b6fcaf1ecb45c136fdb27ae6e81fc0ec3536f6a29f0a2d007"
+        },
+        {
+          "path": "torchsig/torchsig/utils/random.py",
+          "sha256": "859bcb2a407fc2259f7804ed91a329c431e4f3b80841c12e944a831892f49775"
+        },
+        {
+          "path": "torchsig/torchsig/utils/signal_building.py",
+          "sha256": "92b269a43a01aa66e5125458ac21a828a51a9a5897e4887c350948c2a2a37fce"
+        },
+        {
+          "path": "torchsig/torchsig/utils/verify.py",
+          "sha256": "c2cd0fb782892c7b2eb2e25f2cf5c4b8269f0a1ff3ad59d73335da48f7165837"
+        },
+        {
+          "path": "torchsig/torchsig/utils/writer.py",
+          "sha256": "716321dd54e1b23589e99ea4778e1fe2f100fe23ce4e2200d7d2492e598d5750"
+        },
+        {
+          "path": "torchsig/torchsig/utils/yaml.py",
+          "sha256": "3a47d2ff30497b8961f1da0ea0fea7e4c61526223b6a61fcf347f9bb3215cfe0"
+        }
+      ]
+    },
+    {
+      "name": "TorchSig Models",
+      "path": "torchsig-models",
+      "url": "https://github.com/TorchDSP/torchsig-models.git",
+      "revision": "0c30fc6579e58c01428cb11f724c7412cb9b207e",
+      "license": "MIT",
+      "weight_license": "not-verified",
+      "role": "RFML architecture/training reference",
+      "caveat": "Curated model and adapter source is MIT; pyproject includes ultralytics>=8.4 (AGPL-3.0) as a runtime dependency, so dependency isolation and licensing review are required before use. Checkpoint/data terms are independent and not verified.",
+      "files": [
+        {
+          "path": "torchsig-models/LICENSE.md",
+          "sha256": "dc76d8d4c1ecec6aae4f750684b32f1a26a520c17a6c60e9dab945179946fdd8"
+        },
+        {
+          "path": "torchsig-models/README.md",
+          "sha256": "6c7aff7f3c22dfd9d355d93fefe65b62f3726aace4bc0d4f73571de9774821ee"
+        },
+        {
+          "path": "torchsig-models/pyproject.toml",
+          "sha256": "eed9b2b556f06d08ad4210c545632a1ad3f5d41204705a9db32d468f24f8d08d"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/__init__.py",
+          "sha256": "dcc9702b8830eb5b8dadbf08aaacc909b23f6c57f710435e8c64e942adc4e0fb"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/adapters/__init__.py",
+          "sha256": "e922ffe437aa88fe45086b90312e832b106b011486c3aec14bbcba9363750231"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/adapters/anomalib_utils.py",
+          "sha256": "9f24f7b9376d7cf24254d03105c636d4b843d6ce83229f83b0d87bb339978caa"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/adapters/yolo_inference_detector.py",
+          "sha256": "95f8d39c56edafad6c30c8707512a2018ac195c74d49a986a386aa93acc9f46d"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/adapters/yolo_train_detector.py",
+          "sha256": "175d6031297f68ae2b4f5127cc68065aefa13b86f8f67875ee3e344826b79014"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/adapters/yolo_utils.py",
+          "sha256": "41d63c3ca50298dba85f414c5200fc3fecad1f54564b99f2f6739fa294d4c85d"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/__init__.py",
+          "sha256": "191c013bf26cf7e059f2d47506c72e6d21928dc579f6f171dd21f7d654fe5d2d"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/__init__.py",
+          "sha256": "edeb3a4c0c6ee61eafcabd18399fcfd5a1ee044c7d50ae4f44bde4dac93d9f8c"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/LICENSE.md",
+          "sha256": "0ab1c194d7aef16a49b97fb64b992a6cbf0f98138a7c6423cc782c9bfd7844ad"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/README.md",
+          "sha256": "8d0db8ef3ef4572cb964ac30c4bd48f81e1ead4ebbfc8f3918557dd89320a91b"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/__init__.py",
+          "sha256": "4e380f205dc92b9f060a73cc59dde18ecef9a22eabadc08b1dcba95f918b3e07"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/efficientnet1d.py",
+          "sha256": "d4b28fd75bc934f410b150136124db0ff207815480fbedc43c6e0e98b805862d"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/efficientnet1d_inference.py",
+          "sha256": "3ef54e8c0c49fcb83a295a109a48dbabef2ad534aa363364101ee5eb952df585"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/efficientnet/efficientnet1d_train.py",
+          "sha256": "7a010daf5271a326208a54a1ed9e9f6d961cbe7ce9e7de7d96ba35ec7ae817dc"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/xcit/__init__.py",
+          "sha256": "5ba30b1b058abca52453cab4679c104141e28414f4445c370c049873edda8d6b"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/xcit/xcit1d.py",
+          "sha256": "a16280932ece39e05256d45db5c269ab0d09b9b8a0b4e624a4f021555d0e40f6"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/xcit/xcit1d_inference.py",
+          "sha256": "e22d0e9e52cdab5171b15c2f397ed45a8a5e5270338111f64804c33c18c90419"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/xcit/xcit1d_train.py",
+          "sha256": "94b7465a7388d15935fa94aa105f49ec1a73a06a2e0f0462fd80b30d0827ab55"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/models/iq_models/xcit/xcit_checkpoints_demo.ipynb",
+          "sha256": "6a5fbeaf48552cb5e3b61b0713b08c8b1bb94c7d7ec023e023dd0f4286b9b488"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/utils/__init__.py",
+          "sha256": "2d55269c90dcd014f1f267dec244abc89b6ff70842733f8e210280812bbc6d76"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/utils/classifier_metrics_tracker.py",
+          "sha256": "b258d262e5fceef351b47fc20149742719961380db551a3950b814a8d6962215"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/utils/datasets.py",
+          "sha256": "b77832099b48e57be4f11293b345df93b1cb7d517c2560a28a0bf1b356961a12"
+        },
+        {
+          "path": "torchsig-models/torchsig_models/utils/training.py",
+          "sha256": "8adcf4fb229e5d8e8e2d33f5c6f4bdbba9aeb859228bfd305f66191f7b98f3a8"
+        }
+      ]
+    },
+    {
+      "name": "TorchVision models",
+      "path": "torchvision",
+      "url": "https://github.com/pytorch/vision.git",
+      "revision": "4174d08e42fb04453a373a1208bb086913347adf",
+      "license": "BSD-3-Clause",
+      "weight_license": "varies-by-checkpoint-not-reviewed",
+      "role": "official-pytorch-vision-models-source",
+      "caveat": "Selected torchvision.models plus build metadata; custom C++/CUDA ops and the wider package are omitted, so this snapshot is not standalone.",
+      "files": [
+        {
+          "path": "torchvision/LICENSE",
+          "sha256": "6502f676851cfe25f8af75531dfb32375b7325b73c37e7b43741fa422893e71d"
+        },
+        {
+          "path": "torchvision/pyproject.toml",
+          "sha256": "001e4180c2901b86ae0c6e84d39a90e30362f1edc679cb0b0e95f43b0807c375"
+        },
+        {
+          "path": "torchvision/setup.py",
+          "sha256": "d27fd3ffa07c95d563f3cb7be25f36f271e58e976f43ff4ac7a0961c24ffda33"
+        },
+        {
+          "path": "torchvision/torchvision/models/__init__.py",
+          "sha256": "03c1903c4d5b977a141e9b83f4d0f9dc3579e7b20f638e39f4534b5bab155c62"
+        },
+        {
+          "path": "torchvision/torchvision/models/_api.py",
+          "sha256": "fdcb80072255feca18b21f43d1cb9433630118ec925e1a89cc66d0b2a39efe50"
+        },
+        {
+          "path": "torchvision/torchvision/models/_meta.py",
+          "sha256": "7eaa5e401b1ff441186e602943c4342cac8cf7f505c238ab7882399b00dbc096"
+        },
+        {
+          "path": "torchvision/torchvision/models/_utils.py",
+          "sha256": "972289ecdb2b81d2eedaba50b3e62f4d6e30704affcc26e15e2001ef62717036"
+        },
+        {
+          "path": "torchvision/torchvision/models/alexnet.py",
+          "sha256": "76f0592d51fad133931c234d9168344c52edb89e46861ff15cdef7af7572ab9f"
+        },
+        {
+          "path": "torchvision/torchvision/models/convnext.py",
+          "sha256": "5c00c412bc79e5c650f887dfe0d21aa8028903a3bbeae1a95c3b0fdfbdaf55c2"
+        },
+        {
+          "path": "torchvision/torchvision/models/densenet.py",
+          "sha256": "76a71797b7873088c27ca0458588861c197528e86421f57525dc8e3ad771c59a"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/__init__.py",
+          "sha256": "270626fdf4c63bf15e460e1e4ce40bc103d9f650bd8e1799f90128260a8a4e38"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/_utils.py",
+          "sha256": "6ad943e4bb650904c8f8d360a1658753204a7bca994b8e4fd9953ef0b1029325"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/anchor_utils.py",
+          "sha256": "078515268414cf8483812268e1bc478ad7ffd41b3dce60c5371d1fd365f9fb48"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/backbone_utils.py",
+          "sha256": "23283dc7597676459b29b130177d4e27d43cdf8b35dccd68666ccdfec3f4db9d"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/faster_rcnn.py",
+          "sha256": "54e05318954718c9cf269996cd56fbe35dc935ae0c2df108a7098b25a52b2dc2"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/fcos.py",
+          "sha256": "b316db1ea0dd0848ec828fa82028707197ac8f4bb7473ad287eba28feb693e28"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/generalized_rcnn.py",
+          "sha256": "a6928bb128839cb9995e8f5f8e64db47caccecccbe5761cddc94e6004926a874"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/image_list.py",
+          "sha256": "319a71a31f0be325e4de07520033fffd7ab8d0e70def9a747651b684621bd841"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/keypoint_rcnn.py",
+          "sha256": "bf36999735a556697bab25ec4f1cb8b6e32c58178b86e80ba040c372fb9d022d"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/mask_rcnn.py",
+          "sha256": "28aff430b1193fd1967c20c497a989b9804789d5a874661f3f18b246629684d1"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/retinanet.py",
+          "sha256": "2bb5699a6abfd3d84d1b87190ffc4b0c25b36dab576795602aba2da17cb028e2"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/roi_heads.py",
+          "sha256": "ddf91a1c89603c86c0e7b30f3ad9f1613adf4623ed1c1688ed03e9af47579ff8"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/rpn.py",
+          "sha256": "17eb939224b28c435839b7958c6ab25765f041c151be1cf137507dd0e4d5ddd5"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/ssd.py",
+          "sha256": "997913443d1742e549279140b7f38335c2d3cb1857f8e78367a2317660638979"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/ssdlite.py",
+          "sha256": "f69f0d6883c80a2d80f9d6c3e286b5c99c8a3b7d31e54486cf65cd6ff974f597"
+        },
+        {
+          "path": "torchvision/torchvision/models/detection/transform.py",
+          "sha256": "8f53149cd93c3bc291cf081535686282137ae29b2362938e7329f2361325061f"
+        },
+        {
+          "path": "torchvision/torchvision/models/efficientnet.py",
+          "sha256": "82d058e1989ef84e4ef7ce43e4a49dc10f1b95dcd003303c2c052438de823b17"
+        },
+        {
+          "path": "torchvision/torchvision/models/feature_extraction.py",
+          "sha256": "ecfe3119d7b7310b7aaef7595193307c293ddc364005c11063bb1aec20d05d5c"
+        },
+        {
+          "path": "torchvision/torchvision/models/googlenet.py",
+          "sha256": "cd5821c513c6440a5cdcb8f897f033123d7a11647605c353ed60be13643ad253"
+        },
+        {
+          "path": "torchvision/torchvision/models/inception.py",
+          "sha256": "6791db7e2ee8b7a29359acb6d20d9e5b474418ba46c0ddba5bcc15d253b8ad85"
+        },
+        {
+          "path": "torchvision/torchvision/models/maxvit.py",
+          "sha256": "73abc5ac42dd021446d573ab5e8c13249a76e4589f76abba4de2a02133b83ea6"
+        },
+        {
+          "path": "torchvision/torchvision/models/mnasnet.py",
+          "sha256": "cc64727c4546b8ff002523e9c1b2026790fe5c47c1e78b1c1f8f6d689b025314"
+        },
+        {
+          "path": "torchvision/torchvision/models/mobilenet.py",
+          "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb"
+        },
+        {
+          "path": "torchvision/torchvision/models/mobilenetv2.py",
+          "sha256": "7d8a74ebeaf80e2ecfc6a48c2d07921e268cd5dd97b5994dba5ef701b46d3b24"
+        },
+        {
+          "path": "torchvision/torchvision/models/mobilenetv3.py",
+          "sha256": "5444909362734ab54f07ba64cd2d54e90854965d4d1ce6b2b337e055d0fcbb3e"
+        },
+        {
+          "path": "torchvision/torchvision/models/optical_flow/__init__.py",
+          "sha256": "d334653164090a316aa1469f5175603bcf7ecfb7a6eed002a3d13c8474aaf514"
+        },
+        {
+          "path": "torchvision/torchvision/models/optical_flow/_utils.py",
+          "sha256": "bfeb5027362662e92b0f5b10004fb98f98f1caf0a89b017551d1a4cf9b554cbc"
+        },
+        {
+          "path": "torchvision/torchvision/models/optical_flow/raft.py",
+          "sha256": "1d89f39616e3b8e89f56cbdc813e6707793a5116b331746cf80b0450e9e8cd38"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/__init__.py",
+          "sha256": "82a14cef32385141ca2810c902e9a8cce9fbc4f2f426dbf2352f048f3e905e9d"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/googlenet.py",
+          "sha256": "f165ea8e6955c34b15cb8bd4910be8000d585ce184de4fed553920dfa49e2380"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/inception.py",
+          "sha256": "8b96d41a5e06e7d4a534e8f17df1e526a0e291e7ac8229b7d46c061f2b9b3302"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/mobilenet.py",
+          "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/mobilenetv2.py",
+          "sha256": "48ff2e8920bdbf02ad224833c51b7802f9fc1d699f05b1cb0c1db5064932b822"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/mobilenetv3.py",
+          "sha256": "06c86f13ea918dd0db6347987a9fbc4f62f704d1dde36761c450f840e9f7bfde"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/resnet.py",
+          "sha256": "3c128c743c5a2301035e69f221b52fca11be92dfa09ab58ebacf134277ecfd30"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/shufflenetv2.py",
+          "sha256": "fffaf953c32c344c43fa68320ba9a8608b407dd6913ede24af52edc02f8ac1ad"
+        },
+        {
+          "path": "torchvision/torchvision/models/quantization/utils.py",
+          "sha256": "d5fb233dd5ccd00c5c23b2d16163722ce939d89b5ee7a7a4c0b3092fda2c174f"
+        },
+        {
+          "path": "torchvision/torchvision/models/regnet.py",
+          "sha256": "987c6dc9a8861fa9f891fa7cc1e85ad3d56e3bac9230c2c676d57bc348a497a2"
+        },
+        {
+          "path": "torchvision/torchvision/models/resnet.py",
+          "sha256": "9faf2f321fdaf7edbd791aedc6e3610c7edf9c892112cbd75861beae1e9518d1"
+        },
+        {
+          "path": "torchvision/torchvision/models/segmentation/__init__.py",
+          "sha256": "4c693a51d55700cb7006961a96bbdd5d99e64b0ab34c3393d6580aadfce11eb4"
+        },
+        {
+          "path": "torchvision/torchvision/models/segmentation/_utils.py",
+          "sha256": "741c777a582082a7a5edfdea84fbe277f643056702e8370977ad354be50b6b3e"
+        },
+        {
+          "path": "torchvision/torchvision/models/segmentation/deeplabv3.py",
+          "sha256": "5bddc3d66990bb055e43afd6ed3667f021142390f418a67fd9ab912a106207e4"
+        },
+        {
+          "path": "torchvision/torchvision/models/segmentation/fcn.py",
+          "sha256": "23516a6996553dcdc56e0ffb1362f9aa9ba69eea7105873b298b16d37106fc2b"
+        },
+        {
+          "path": "torchvision/torchvision/models/segmentation/lraspp.py",
+          "sha256": "a1518c72647a0ef1be33c1b7df1c364280054b2fc97c7907127d8794d95bbef5"
+        },
+        {
+          "path": "torchvision/torchvision/models/shufflenetv2.py",
+          "sha256": "2c87bf229ea30b36d86d0e335b8cd8c16bb124df2a4c9a1b1fc48fb0c2efc9d4"
+        },
+        {
+          "path": "torchvision/torchvision/models/squeezenet.py",
+          "sha256": "6a98c53c42399ebff8f776c042c476e39128af368c6175504aa75cbdec807f2d"
+        },
+        {
+          "path": "torchvision/torchvision/models/swin_transformer.py",
+          "sha256": "9ec73f2333108389e152fda346b6f195ebced02e9ced367cef60f405093b40b1"
+        },
+        {
+          "path": "torchvision/torchvision/models/vgg.py",
+          "sha256": "214a5a421d7e5693315bb91c5087b47431660f39c905c97a806cc54840dfb04f"
+        },
+        {
+          "path": "torchvision/torchvision/models/video/__init__.py",
+          "sha256": "3b81c1f91697802b67be930302e30168878a22260490dc6b6bf7e60072d42093"
+        },
+        {
+          "path": "torchvision/torchvision/models/video/mvit.py",
+          "sha256": "76ca465f2be0bb7ff914ca434264ceb6736402856d164e5810491d5ba77d4210"
+        },
+        {
+          "path": "torchvision/torchvision/models/video/resnet.py",
+          "sha256": "26fc0604859cf853767cf28716b1cde73bbb9b7fdea260c9743e0c059ab30bec"
+        },
+        {
+          "path": "torchvision/torchvision/models/video/s3d.py",
+          "sha256": "8f1f6030fd7c0736fb50edef8de8d504796b0ab24f7561437d39fb5de53990c8"
+        },
+        {
+          "path": "torchvision/torchvision/models/video/swin_transformer.py",
+          "sha256": "6553bb8d700d7d6336c0e01ab050b50b48cbe265a1f4cb328ba88650d6c3dae4"
+        },
+        {
+          "path": "torchvision/torchvision/models/vision_transformer.py",
+          "sha256": "0bc594b9ca7bdd84a8b4631d4adfeee9e9a4093776e1d0b42ff77736fedaefb6"
+        }
+      ]
+    },
+    {
+      "name": "Hugging Face Transformers model families",
+      "path": "transformers",
+      "url": "https://github.com/huggingface/transformers.git",
+      "revision": "6368664fd8ed7853c222ca878bb3210842a905a2",
+      "license": "Apache-2.0",
+      "weight_license": "varies-by-model-card-not-reviewed",
+      "role": "selected-BERT-ViT-LLM-CLIP-speech-model-definitions",
+      "caveat": "Only selected model subdirectories plus packaging metadata; common utilities and optional dependency environment are omitted. Each model and checkpoint needs separate review.",
+      "files": [
+        {
+          "path": "transformers/LICENSE",
+          "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049"
+        },
+        {
+          "path": "transformers/pyproject.toml",
+          "sha256": "c0b3bebe48448192407ec134b9d5cbfab30ac2c7a768683752e80f32d2dcc953"
+        },
+        {
+          "path": "transformers/setup.py",
+          "sha256": "12b96fccc960c9dd6c85e98db19b49a7bbe7d8e0ab5469f4c4074f32456ae25b"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/__init__.py",
+          "sha256": "9e7e58debccaacc09af96f287f5defa1c6161ff3ec65daf482ccbe75648ad6a2"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/configuration_bert.py",
+          "sha256": "7571591482cb348896e46789f272325cab38a0225b12c1c65a5d4dbbdcdf913b"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/convert_bert_original_tf2_checkpoint_to_pytorch.py",
+          "sha256": "abb440ff84bd3a403115d9a619457f2dff6a298a11b212496d03001f1b1cb115"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/convert_bert_original_tf_checkpoint_to_pytorch.py",
+          "sha256": "ad16999eb7ec1a77c59733c207386b0e2e9b6f4e8781dcdc9863ad6a8df66f5d"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/convert_bert_token_dropping_original_tf2_checkpoint_to_pytorch.py",
+          "sha256": "b4230eb640a469169019ba7d4c58840f61c0fe67cf449b06a04b3899133c6893"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/modeling_bert.py",
+          "sha256": "ccebb52cffe81f095f930c92127a91bb5234fcf59a877bd65b5ff9840936b3c2"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/tokenization_bert.py",
+          "sha256": "ff6ab7214c7b8edc33e04585cbaffabde081f53641a1f1650d0803a91ef8d028"
+        },
+        {
+          "path": "transformers/src/transformers/models/bert/tokenization_bert_legacy.py",
+          "sha256": "45e4c663c1d3c704123d1be9d10ffd1100a632d5e7f9111120d4fc7fbc4d8a7e"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/__init__.py",
+          "sha256": "541443d511fae770182d96f3b69f4322b2a3acc1cf35926e1e9ec7657f4bdf60"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/configuration_clip.py",
+          "sha256": "226ae3988e3a16c282adf5f08c9f610bcfaa02af6d14768f9656b326d05ba82d"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/convert_clip_original_pytorch_to_hf.py",
+          "sha256": "8950db3047c67ce8633052c5498e15ca287f4881f501362272b929bac4c3b7fd"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/image_processing_clip.py",
+          "sha256": "f0073751aec05f185f47345f90510e48ea4ea09089ba0be0173000bb0803209e"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/image_processing_pil_clip.py",
+          "sha256": "252e10876195f0d800a2d0edb9b054739556c03e4a71e6a3fa4a85327af92f24"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/modeling_clip.py",
+          "sha256": "a7a5492330c4cd33fc610eff4980e482ed088f7422d451f76ea8262c7b684ee7"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/processing_clip.py",
+          "sha256": "526e8a34e519de992c42a08aacc6c05ea6897b020d1a4987d84e6a918efc7332"
+        },
+        {
+          "path": "transformers/src/transformers/models/clip/tokenization_clip.py",
+          "sha256": "d7d2c0c65502c5c49c0fed8db35d8c4d92d6984bddf3483b69d46a23f56e484c"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/__init__.py",
+          "sha256": "d096075b69e4555169f7fc4b4b8781357aa5e5a9e6b9a451b5d7d31042021479"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/configuration_gemma.py",
+          "sha256": "a2282b80e638e830b5a152fd562c609770ba18612b5a1ab39cc1a46880d69885"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/convert_gemma_weights_to_hf.py",
+          "sha256": "16f6109e57780a8fb1f7e13bb6ff3c98918c1357c72d1e8db84f49a15119234b"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/modeling_gemma.py",
+          "sha256": "8b74f05e45d977aec82d5b7c94b6a4ab56f8d8e0154d494424c3e7570efbf444"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/modular_gemma.py",
+          "sha256": "dc9002010ae2456c83f0d220057807fdf15f54549c7dfe1ea7a96a099fdf00b9"
+        },
+        {
+          "path": "transformers/src/transformers/models/gemma/tokenization_gemma.py",
+          "sha256": "ff2481e06983015188575dc62bd2fa0e6f33ed2d01165d940efe77b80ee8d419"
+        },
+        {
+          "path": "transformers/src/transformers/models/llama/__init__.py",
+          "sha256": "74ba5ae65ea156b99b1eaf81c753f472fc4d383132ab8ba17d3cf28bab805a8a"
+        },
+        {
+          "path": "transformers/src/transformers/models/llama/configuration_llama.py",
+          "sha256": "049f7a130f0701d15fc1c130db44535ef24fd4660fe9373c40904e963077e5b1"
+        },
+        {
+          "path": "transformers/src/transformers/models/llama/convert_llama_weights_to_hf.py",
+          "sha256": "7e6c217b276339442b5391373f8629c53b7f3b80d4eea4228dfd2d0a3fb2bad6"
+        },
+        {
+          "path": "transformers/src/transformers/models/llama/modeling_llama.py",
+          "sha256": "372c7cbc56a0d265b43ab5acf96b0e3bc4cdd01010ef64106558206e51258432"
+        },
+        {
+          "path": "transformers/src/transformers/models/llama/tokenization_llama.py",
+          "sha256": "5290c5497fb21c8a6d5919b3d52e10f0b32bd811162c7de7f8991eb9265c6cb6"
+        },
+        {
+          "path": "transformers/src/transformers/models/mistral/__init__.py",
+          "sha256": "9eccc7be0323b561885f7947d6840c0605e88d8a86588859407eb4d3a70d348d"
+        },
+        {
+          "path": "transformers/src/transformers/models/mistral/configuration_mistral.py",
+          "sha256": "fee84e78b9025aa792d31cdc01d20a6ad7d2d7a5de2cd22a26e8c51f67e7554f"
+        },
+        {
+          "path": "transformers/src/transformers/models/mistral/convert_mistral_weights_to_hf.py",
+          "sha256": "eb5de0146162336d09af18c7605d31dbee9e7c31424dad59e573c44a33ce26f6"
+        },
+        {
+          "path": "transformers/src/transformers/models/mistral/modeling_mistral.py",
+          "sha256": "28da84fbf15a182ed8dd0288035678d77ba0cdb263269f876e7c809e3f57d265"
+        },
+        {
+          "path": "transformers/src/transformers/models/mistral/modular_mistral.py",
+          "sha256": "ba3437111b416535dead1b360d2b1dc5658d31f6253192e1f15c64c556d658fd"
+        },
+        {
+          "path": "transformers/src/transformers/models/phi/__init__.py",
+          "sha256": "465ac2da8e97f43ea1a32b49d465434c00640a702522e0314db8a889b8117773"
+        },
+        {
+          "path": "transformers/src/transformers/models/phi/configuration_phi.py",
+          "sha256": "6dd0c6da5a1a97874c3fe62d680c5d0b0bdef34ba049162aa5f1aa008d13706a"
+        },
+        {
+          "path": "transformers/src/transformers/models/phi/convert_phi_weights_to_hf.py",
+          "sha256": "9eeec04fc6494fe2526e0ca33896032602ee9ca6f4fea6ecf6cb721b656a6cf9"
+        },
+        {
+          "path": "transformers/src/transformers/models/phi/modeling_phi.py",
+          "sha256": "c9b4be79e4955b5c82b3f2f2126d611bec1a876bd385749b337c3ca0652d26bf"
+        },
+        {
+          "path": "transformers/src/transformers/models/phi/modular_phi.py",
+          "sha256": "a2f56c39dcbc94e1ad00561621aa2f6969631aae5ed3792ef2542e8fc3a442cf"
+        },
+        {
+          "path": "transformers/src/transformers/models/qwen2/__init__.py",
+          "sha256": "54401231a8159f333aaee17b4505e6ff7d581bd35b64a5985717aabdc8a95522"
+        },
+        {
+          "path": "transformers/src/transformers/models/qwen2/configuration_qwen2.py",
+          "sha256": "ed455fd63d9f6eb17026537421347be6471fc6b84387aecb9e9a03162c004d11"
+        },
+        {
+          "path": "transformers/src/transformers/models/qwen2/modeling_qwen2.py",
+          "sha256": "58048bfa2fa4687e0222b41912fde6b439f50c009ee61d18d696daad01222095"
+        },
+        {
+          "path": "transformers/src/transformers/models/qwen2/modular_qwen2.py",
+          "sha256": "7cd4d7e4a6b8eb3d865fa77b6831f370875f5bfd690c7326ffe1ddf62cdf2f97"
+        },
+        {
+          "path": "transformers/src/transformers/models/qwen2/tokenization_qwen2.py",
+          "sha256": "fac4e6576bfe2369731be147a4e530f262bdf32f2ac50436f96f0d8bdd2fc628"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/__init__.py",
+          "sha256": "e2fe87dfeed365e1130198d04d3442a6f9a2e914c5e2930fe43cfe51038d55ec"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/configuration_vit.py",
+          "sha256": "0ec851794e2692154466915ecd7344ab77f42b8c1ca7832078bfe9e5af5e506c"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/convert_dino_to_pytorch.py",
+          "sha256": "ca18accd1d860c605cc20037923ebdd5153ed880e0da24e900710ee6a8650cbe"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/convert_vit_timm_to_pytorch.py",
+          "sha256": "33a46c574e4313aa9ae9bdfc36ef9624169ed0d57a56269d91191a9892b750cb"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/image_processing_pil_vit.py",
+          "sha256": "4d0e23446e71e8aa7feb8c8cb4fdeca2b383087a12a394696440c29b3f73e953"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/image_processing_vit.py",
+          "sha256": "577efcaea463026feabca901673b23e421cfcbe3544a79f3affdad5ac38213c4"
+        },
+        {
+          "path": "transformers/src/transformers/models/vit/modeling_vit.py",
+          "sha256": "918bf2cb437bdcfcff35dc97f3cc9ada55c7acda8f0d5caa6d5e8004a4dc4765"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/__init__.py",
+          "sha256": "6ab01b5dcef4bb01169ecb935c246dd9ccd000f9e8e6325ae289c0b2e670480e"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/configuration_wav2vec2.py",
+          "sha256": "0980b1c75eae8565d19acdfd66239f52be9eaaa34b48d5f72266dacfc06b7e55"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/convert_wav2vec2_original_pytorch_checkpoint_to_pytorch.py",
+          "sha256": "b4e6c14dce21669f07e0df1c03d58785d65a5560b7b9a50ade23ecb3a052e340"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/convert_wav2vec2_original_s3prl_checkpoint_to_pytorch.py",
+          "sha256": "113f296cccc010d25eeb27ffb14b741a48faa71e1f31a5abca88498e93d7649a"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/feature_extraction_wav2vec2.py",
+          "sha256": "e5e9a0baf70716fee503f4f66a7a61312a132be989b2d7e2649e057ccbefa2cc"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/modeling_wav2vec2.py",
+          "sha256": "abb51a7311c7e0ffdc734a320c6c8f036a17b4fe0d9cac36d1a9b1906730141b"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/processing_wav2vec2.py",
+          "sha256": "fe19c4470f9f76cd0da1d0a7abc81f03698291949dce17312240be3974cf5e2f"
+        },
+        {
+          "path": "transformers/src/transformers/models/wav2vec2/tokenization_wav2vec2.py",
+          "sha256": "1ffc7492298ac354bd2e141e703db7eb7d3b703977b100dbf2ec9d0b08b69ace"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/__init__.py",
+          "sha256": "5743d0ccaf7986ecee9a22f8507f5511444403b04a4117b252603034ed404b6a"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/configuration_whisper.py",
+          "sha256": "0b801baaa0bfe0cd527fc4f4712fdc5e517883e20b801eeb8aad2556c4c29b48"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/convert_openai_to_hf.py",
+          "sha256": "032e6be906cdf2b37d8560558a735a0032e66d77caa732f299f593131dec1a8a"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/english_normalizer.py",
+          "sha256": "e0fc3dc9373209dbecd5881dab6a9834f76cf21d8031914c8f4fa1c3a1288461"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/feature_extraction_whisper.py",
+          "sha256": "dcce2e7820be059e657a9e12a60e8a55cfd37b1a82ee202ca15fc7d0934374cb"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/generation_whisper.py",
+          "sha256": "1c3ae6cace0ceccd4f3daac4f49de62c8b24396aef0096c7b2ab8db822c69891"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/modeling_whisper.py",
+          "sha256": "1844ecf05ac0f6c4f7ba9018344b5a5a5730781dbc9a39a9f663310a91373fd1"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/processing_whisper.py",
+          "sha256": "940603025729c0ed1f0ddfb33be37320286476c20ed5482abd806e639a0230d6"
+        },
+        {
+          "path": "transformers/src/transformers/models/whisper/tokenization_whisper.py",
+          "sha256": "0e2bff994c654cd7e210e9b1c02ccc16a37383481046387eeb6c19a9fd3be06d"
+        }
+      ]
+    },
+    {
+      "name": "vit-pytorch",
+      "path": "vit-pytorch",
+      "url": "https://github.com/lucidrains/vit-pytorch.git",
+      "revision": "8fcb2e4d428a2eab369b2e27a064f4411624aa15",
+      "license": "MIT",
+      "weight_license": "not-verified",
+      "role": "selected-community-vision-transformer-modules",
+      "caveat": "Each selected module is separately reviewed; repository name does not make it canonical upstream for all families.",
+      "files": [
+        {
+          "path": "vit-pytorch/LICENSE",
+          "sha256": "02cf6ed7df17f94fafa61e67a089ee51faac006db35ffa173c70e6763c253cf6"
+        },
+        {
+          "path": "vit-pytorch/pyproject.toml",
+          "sha256": "034c68c5219012f436dbfda34c281ff953db948b8168e46290e38867cd15b327"
+        },
+        {
+          "path": "vit-pytorch/vit_pytorch/mae.py",
+          "sha256": "5d5640546417abe457ca3fef38c7a5723845894b6a93390b5e733bc8cbaad4db"
+        },
+        {
+          "path": "vit-pytorch/vit_pytorch/mobile_vit.py",
+          "sha256": "812281dedffb5db9e6567ab064c4d2f90f668c9113f910eb008e7c3ac1826eb0"
+        },
+        {
+          "path": "vit-pytorch/vit_pytorch/simple_vit.py",
+          "sha256": "ad03683a1fdef197a5cbccae716f32d9feabcbaac4a75a055a08b47a63ebfe9c"
+        },
+        {
+          "path": "vit-pytorch/vit_pytorch/vit.py",
+          "sha256": "60c502dc805bffa20ef03ecf22537491576b08d8082fd542b624af1f945ba578"
+        }
+      ]
+    },
+    {
+      "name": "x-transformers",
+      "path": "x-transformers",
+      "url": "https://github.com/lucidrains/x-transformers.git",
+      "revision": "627e5f78acafa5722181535ee268735cf77663cc",
+      "license": "MIT",
+      "weight_license": "not-verified",
+      "role": "optional-transformer-block-reference",
+      "caveat": "Not canonical implementation of BERT, Llama, Qwen, or other named pretrained model families.",
+      "files": [
+        {
+          "path": "x-transformers/LICENSE",
+          "sha256": "02cf6ed7df17f94fafa61e67a089ee51faac006db35ffa173c70e6763c253cf6"
+        },
+        {
+          "path": "x-transformers/pyproject.toml",
+          "sha256": "8f46b2a5d1e4fd2fbbcb7adea770736ec617900b37408d5f814fd72370703326"
+        },
+        {
+          "path": "x-transformers/x_transformers/attend.py",
+          "sha256": "1a46890f29e9988cd297137af816569172c780ca6c9d2ab98b5c8cc9a9df05f0"
+        },
+        {
+          "path": "x-transformers/x_transformers/autoregressive_wrapper.py",
+          "sha256": "587d5c4efd152cc4f37031c93c9c865aeafbf4c8a4515909decd96075d06c0e2"
+        },
+        {
+          "path": "x-transformers/x_transformers/x_transformers.py",
+          "sha256": "12f2138c1ed1280b8cecd0d1733448c2ee653c173a7bf6caea3e88c907a4d5e9"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+# Illustrative RF contract. Example is not a registered or implemented model.
+schema_version: 1
+experiment_name: raw-iq-cnn-baseline
+seed: 23
+
+architecture:
+  id: ms.arch.09.raw-iq-1d-cnn
+  implementation_kind: native-pytorch
+  implementation_version: 1
+  variant: conv1d_iq_channels_v1
+  params:
+    input_channels: 2
+    channels: [32, 64, 128]
+    kernels: [7, 5, 3]
+    strides: [2, 2, 1]
+    pooling: adaptive_avg_1d
+    output_features: 12
+
+inputs:
+  - name: iq
+    semantic: complex_iq_samples
+    dtype: float32
+    shape: [null, 1, 4096, 2]
+    axes: [batch, antenna, time, iq_component]
+    layout: BATI
+    iq_order: [I, Q]
+    sample_rate_hz: 2000000
+    center_frequency_hz: 915000000
+    finite_values_required: true
+outputs:
+  - name: logits
+    semantic: modulation_class_logits
+    dtype: float32
+    shape: [null, 12]
+    axes: [batch, class]
+    label_map_ref: modulation.labels.v1
+
+task:
+  id: rf_modulation_classification
+  num_classes: 12
+  loss: cross_entropy_logits.v1
+  primary_metric: accuracy_by_snr.v1
+
+dataset:
+  dvc_revision: dvc://datasets/example-rf-iq@sha256:replace-with-resolved-digest
+  split_group: capture_session
+  train_split: train
+  validation_split: validation
+  test_split: test
+
+training:
+  backend: lightning
+  max_epochs: 80
+  batch_size: 256
+  precision: 32-true
+  deterministic: true
+  augmentations:
+    - id: complex_gain_phase.v1
+      parameters: {gain_db: [-4, 4], phase_deg: [-20, 20]}
+    - id: awgn_snr.v1
+      parameters: {snr_db: [-10, 30]}
+
+provenance:
+  source_license: not-verified
+  weight_license: not-verified
+  capture_authority: required

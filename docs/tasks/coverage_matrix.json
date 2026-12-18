@@ -1,0 +1,143 @@
+{
+  "inventory_architectures": 568,
+  "architecture_tasks": 30104,
+  "tasks_per_architecture": 53,
+  "targets": [
+    "LiteRT",
+    "TensorRT",
+    "Hailo",
+    "Modalix"
+  ],
+  "target_stages_per_target": 7,
+  "reusable_components": 36,
+  "reusable_block_tasks": 216,
+  "canonical_task_count": 30320,
+  "by_priority": {
+    "P0": 196,
+    "P2": 72,
+    "P1": 299,
+    "P3": 1
+  },
+  "by_family": {
+    "ms.arch.family.01": {
+      "name": "Foundational neural network architectures",
+      "architectures": 19,
+      "tasks": 1007
+    },
+    "ms.arch.family.02": {
+      "name": "CNN backbones and image classification",
+      "architectures": 40,
+      "tasks": 2120
+    },
+    "ms.arch.family.03": {
+      "name": "Vision transformers and hybrid backbones",
+      "architectures": 23,
+      "tasks": 1219
+    },
+    "ms.arch.family.04": {
+      "name": "Object detection",
+      "architectures": 38,
+      "tasks": 2014
+    },
+    "ms.arch.family.05": {
+      "name": "Image segmentation",
+      "architectures": 24,
+      "tasks": 1272
+    },
+    "ms.arch.family.06": {
+      "name": "Pose estimation",
+      "architectures": 17,
+      "tasks": 901
+    },
+    "ms.arch.family.07": {
+      "name": "Depth estimation, stereo vision and optical flow",
+      "architectures": 18,
+      "tasks": 954
+    },
+    "ms.arch.family.08": {
+      "name": "Object tracking and re-identification",
+      "architectures": 14,
+      "tasks": 742
+    },
+    "ms.arch.family.09": {
+      "name": "RFML and signal processing architectures",
+      "architectures": 37,
+      "tasks": 1961
+    },
+    "ms.arch.family.10": {
+      "name": "Autoencoders and representation learning",
+      "architectures": 22,
+      "tasks": 1166
+    },
+    "ms.arch.family.11": {
+      "name": "Language models and transformer architectures",
+      "architectures": 53,
+      "tasks": 2809
+    },
+    "ms.arch.family.12": {
+      "name": "Vision-language and multimodal architectures",
+      "architectures": 18,
+      "tasks": 954
+    },
+    "ms.arch.family.13": {
+      "name": "Audio and speech architectures",
+      "architectures": 27,
+      "tasks": 1431
+    },
+    "ms.arch.family.14": {
+      "name": "Time-series architectures",
+      "architectures": 24,
+      "tasks": 1272
+    },
+    "ms.arch.family.15": {
+      "name": "LiDAR, radar and point-cloud architectures",
+      "architectures": 22,
+      "tasks": 1166
+    },
+    "ms.arch.family.16": {
+      "name": "Sensor fusion and autonomous vehicle architectures",
+      "architectures": 21,
+      "tasks": 1113
+    },
+    "ms.arch.family.17": {
+      "name": "Graph neural networks",
+      "architectures": 20,
+      "tasks": 1060
+    },
+    "ms.arch.family.18": {
+      "name": "Generative models",
+      "architectures": 29,
+      "tasks": 1537
+    },
+    "ms.arch.family.19": {
+      "name": "Image restoration, denoising and super-resolution",
+      "architectures": 18,
+      "tasks": 954
+    },
+    "ms.arch.family.20": {
+      "name": "Video understanding architectures",
+      "architectures": 13,
+      "tasks": 689
+    },
+    "ms.arch.family.21": {
+      "name": "Reinforcement learning and robotics policies",
+      "architectures": 25,
+      "tasks": 1325
+    },
+    "ms.arch.family.22": {
+      "name": "Scientific machine learning and engineering",
+      "architectures": 18,
+      "tasks": 954
+    },
+    "ms.arch.family.23": {
+      "name": "Anomaly detection architectures",
+      "architectures": 16,
+      "tasks": 848
+    },
+    "ms.arch.family.24": {
+      "name": "Tabular neural network architectures",
+      "architectures": 12,
+      "tasks": 636
+    }
+  }
+}

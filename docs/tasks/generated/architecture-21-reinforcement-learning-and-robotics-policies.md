@@ -1,0 +1,1453 @@
+# Reinforcement learning and robotics policies architecture evidence checklist
+
+Generated from `registry/architectures.json` source inventory and canonical task records. Check a task only after attaching evidence.
+
+## DQN (`ms.arch.21.dqn`)
+
+Suggested source: Stable Baselines3 · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012426` Resolve and pin the upstream implementation: DQN
+- [ ] `MS-ARCH-REG-012427` Verify implementation code license: DQN
+- [ ] `MS-ARCH-REG-012428` Curate a license-compliant reference source snapshot: DQN
+- [ ] `MS-ARCH-REG-012429` Verify pretrained-weight terms separately: DQN
+- [ ] `MS-ARCH-REG-012430` Resolve the research paper and rights record: DQN
+- [ ] `MS-ARCH-REG-012431` Inspect implementation, dependencies, and mathematical operations: DQN
+- [ ] `MS-ARCH-REG-012432` Lock isolated architecture dependencies: DQN
+- [ ] `MS-ARCH-REG-012433` Specify input, output, and shape contracts: DQN
+- [ ] `MS-ARCH-REG-012434` Define supported variants and configuration schema: DQN
+- [ ] `MS-ARCH-REG-012435` Verify config validation and model construction: DQN
+- [ ] `MS-ARCH-REG-012436` Validate shape, parameter, compute, and memory estimates: DQN
+- [ ] `MS-ARCH-REG-012437` Specify modality, dataset, preprocessing, and postprocessing: DQN
+- [ ] `MS-ARCH-REG-012438` Build a deterministic architecture data fixture: DQN
+- [ ] `MS-ARCH-REG-012439` Specify training, losses, metrics, and reproducibility: DQN
+- [ ] `MS-ARCH-REG-012440` Run a minimal training and evaluation workflow: DQN
+- [ ] `MS-ARCH-REG-012441` Specify pretrained loading and checkpoint conversion: DQN
+- [ ] `MS-ARCH-REG-012442` Verify checkpoint round-trip and training resume: DQN
+- [ ] `MS-ARCH-REG-012443` Specify surgery and pruning support: DQN
+- [ ] `MS-ARCH-REG-012444` Specify quantization and distillation support: DQN
+- [ ] `MS-ARCH-REG-012445` Specify architecture search dimensions and constraints: DQN
+- [ ] `MS-ARCH-REG-012446` Verify portable export and runtime parity: DQN
+- [ ] `MS-ARCH-REG-012447` Package architecture-specific deployment metadata: DQN
+- [ ] `MS-ARCH-REG-012448` Analyze accelerator target compatibility: DQN
+- [ ] `MS-ARCH-REG-012449` Verify numerical and gradient behavior: DQN
+- [ ] `MS-ARCH-REG-012450` Specify model-family qualification policy: DQN
+- [ ] `MS-ARCH-TGT-013917` Analyze architecture compatibility: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013918` Verify target quantization: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013919` Verify target compilation or delegate preparation: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013920` Verify host functional execution: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013921` Verify physical hardware execution: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013922` Verify hardware performance: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013923` Complete production qualification: DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013924` Analyze architecture compatibility: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013925` Verify target quantization: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013926` Verify target compilation or delegate preparation: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013927` Verify host functional execution: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013928` Verify physical hardware execution: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013929` Verify hardware performance: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013930` Complete production qualification: DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013931` Analyze architecture compatibility: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013932` Verify target quantization: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013933` Verify target compilation or delegate preparation: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013934` Verify host functional execution: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013935` Verify physical hardware execution: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013936` Verify hardware performance: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013937` Complete production qualification: DQN on Hailo
+- [ ] `MS-ARCH-TGT-013938` Analyze architecture compatibility: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013939` Verify target quantization: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013940` Verify target compilation or delegate preparation: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013941` Verify host functional execution: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013942` Verify physical hardware execution: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013943` Verify hardware performance: DQN on Modalix
+- [ ] `MS-ARCH-TGT-013944` Complete production qualification: DQN on Modalix
+
+## Double DQN (`ms.arch.21.double-dqn`)
+
+Suggested source: CleanRL · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012451` Resolve and pin the upstream implementation: Double DQN
+- [ ] `MS-ARCH-REG-012452` Verify implementation code license: Double DQN
+- [ ] `MS-ARCH-REG-012453` Curate a license-compliant reference source snapshot: Double DQN
+- [ ] `MS-ARCH-REG-012454` Verify pretrained-weight terms separately: Double DQN
+- [ ] `MS-ARCH-REG-012455` Resolve the research paper and rights record: Double DQN
+- [ ] `MS-ARCH-REG-012456` Inspect implementation, dependencies, and mathematical operations: Double DQN
+- [ ] `MS-ARCH-REG-012457` Lock isolated architecture dependencies: Double DQN
+- [ ] `MS-ARCH-REG-012458` Specify input, output, and shape contracts: Double DQN
+- [ ] `MS-ARCH-REG-012459` Define supported variants and configuration schema: Double DQN
+- [ ] `MS-ARCH-REG-012460` Verify config validation and model construction: Double DQN
+- [ ] `MS-ARCH-REG-012461` Validate shape, parameter, compute, and memory estimates: Double DQN
+- [ ] `MS-ARCH-REG-012462` Specify modality, dataset, preprocessing, and postprocessing: Double DQN
+- [ ] `MS-ARCH-REG-012463` Build a deterministic architecture data fixture: Double DQN
+- [ ] `MS-ARCH-REG-012464` Specify training, losses, metrics, and reproducibility: Double DQN
+- [ ] `MS-ARCH-REG-012465` Run a minimal training and evaluation workflow: Double DQN
+- [ ] `MS-ARCH-REG-012466` Specify pretrained loading and checkpoint conversion: Double DQN
+- [ ] `MS-ARCH-REG-012467` Verify checkpoint round-trip and training resume: Double DQN
+- [ ] `MS-ARCH-REG-012468` Specify surgery and pruning support: Double DQN
+- [ ] `MS-ARCH-REG-012469` Specify quantization and distillation support: Double DQN
+- [ ] `MS-ARCH-REG-012470` Specify architecture search dimensions and constraints: Double DQN
+- [ ] `MS-ARCH-REG-012471` Verify portable export and runtime parity: Double DQN
+- [ ] `MS-ARCH-REG-012472` Package architecture-specific deployment metadata: Double DQN
+- [ ] `MS-ARCH-REG-012473` Analyze accelerator target compatibility: Double DQN
+- [ ] `MS-ARCH-REG-012474` Verify numerical and gradient behavior: Double DQN
+- [ ] `MS-ARCH-REG-012475` Specify model-family qualification policy: Double DQN
+- [ ] `MS-ARCH-TGT-013945` Analyze architecture compatibility: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013946` Verify target quantization: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013947` Verify target compilation or delegate preparation: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013948` Verify host functional execution: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013949` Verify physical hardware execution: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013950` Verify hardware performance: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013951` Complete production qualification: Double DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013952` Analyze architecture compatibility: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013953` Verify target quantization: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013954` Verify target compilation or delegate preparation: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013955` Verify host functional execution: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013956` Verify physical hardware execution: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013957` Verify hardware performance: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013958` Complete production qualification: Double DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013959` Analyze architecture compatibility: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013960` Verify target quantization: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013961` Verify target compilation or delegate preparation: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013962` Verify host functional execution: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013963` Verify physical hardware execution: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013964` Verify hardware performance: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013965` Complete production qualification: Double DQN on Hailo
+- [ ] `MS-ARCH-TGT-013966` Analyze architecture compatibility: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013967` Verify target quantization: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013968` Verify target compilation or delegate preparation: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013969` Verify host functional execution: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013970` Verify physical hardware execution: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013971` Verify hardware performance: Double DQN on Modalix
+- [ ] `MS-ARCH-TGT-013972` Complete production qualification: Double DQN on Modalix
+
+## Dueling DQN (`ms.arch.21.dueling-dqn`)
+
+Suggested source: TorchRL · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012476` Resolve and pin the upstream implementation: Dueling DQN
+- [ ] `MS-ARCH-REG-012477` Verify implementation code license: Dueling DQN
+- [ ] `MS-ARCH-REG-012478` Curate a license-compliant reference source snapshot: Dueling DQN
+- [ ] `MS-ARCH-REG-012479` Verify pretrained-weight terms separately: Dueling DQN
+- [ ] `MS-ARCH-REG-012480` Resolve the research paper and rights record: Dueling DQN
+- [ ] `MS-ARCH-REG-012481` Inspect implementation, dependencies, and mathematical operations: Dueling DQN
+- [ ] `MS-ARCH-REG-012482` Lock isolated architecture dependencies: Dueling DQN
+- [ ] `MS-ARCH-REG-012483` Specify input, output, and shape contracts: Dueling DQN
+- [ ] `MS-ARCH-REG-012484` Define supported variants and configuration schema: Dueling DQN
+- [ ] `MS-ARCH-REG-012485` Verify config validation and model construction: Dueling DQN
+- [ ] `MS-ARCH-REG-012486` Validate shape, parameter, compute, and memory estimates: Dueling DQN
+- [ ] `MS-ARCH-REG-012487` Specify modality, dataset, preprocessing, and postprocessing: Dueling DQN
+- [ ] `MS-ARCH-REG-012488` Build a deterministic architecture data fixture: Dueling DQN
+- [ ] `MS-ARCH-REG-012489` Specify training, losses, metrics, and reproducibility: Dueling DQN
+- [ ] `MS-ARCH-REG-012490` Run a minimal training and evaluation workflow: Dueling DQN
+- [ ] `MS-ARCH-REG-012491` Specify pretrained loading and checkpoint conversion: Dueling DQN
+- [ ] `MS-ARCH-REG-012492` Verify checkpoint round-trip and training resume: Dueling DQN
+- [ ] `MS-ARCH-REG-012493` Specify surgery and pruning support: Dueling DQN
+- [ ] `MS-ARCH-REG-012494` Specify quantization and distillation support: Dueling DQN
+- [ ] `MS-ARCH-REG-012495` Specify architecture search dimensions and constraints: Dueling DQN
+- [ ] `MS-ARCH-REG-012496` Verify portable export and runtime parity: Dueling DQN
+- [ ] `MS-ARCH-REG-012497` Package architecture-specific deployment metadata: Dueling DQN
+- [ ] `MS-ARCH-REG-012498` Analyze accelerator target compatibility: Dueling DQN
+- [ ] `MS-ARCH-REG-012499` Verify numerical and gradient behavior: Dueling DQN
+- [ ] `MS-ARCH-REG-012500` Specify model-family qualification policy: Dueling DQN
+- [ ] `MS-ARCH-TGT-013973` Analyze architecture compatibility: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013974` Verify target quantization: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013975` Verify target compilation or delegate preparation: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013976` Verify host functional execution: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013977` Verify physical hardware execution: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013978` Verify hardware performance: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013979` Complete production qualification: Dueling DQN on LiteRT
+- [ ] `MS-ARCH-TGT-013980` Analyze architecture compatibility: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013981` Verify target quantization: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013982` Verify target compilation or delegate preparation: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013983` Verify host functional execution: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013984` Verify physical hardware execution: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013985` Verify hardware performance: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013986` Complete production qualification: Dueling DQN on TensorRT
+- [ ] `MS-ARCH-TGT-013987` Analyze architecture compatibility: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013988` Verify target quantization: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013989` Verify target compilation or delegate preparation: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013990` Verify host functional execution: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013991` Verify physical hardware execution: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013992` Verify hardware performance: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013993` Complete production qualification: Dueling DQN on Hailo
+- [ ] `MS-ARCH-TGT-013994` Analyze architecture compatibility: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-013995` Verify target quantization: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-013996` Verify target compilation or delegate preparation: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-013997` Verify host functional execution: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-013998` Verify physical hardware execution: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-013999` Verify hardware performance: Dueling DQN on Modalix
+- [ ] `MS-ARCH-TGT-014000` Complete production qualification: Dueling DQN on Modalix
+
+## Rainbow DQN (`ms.arch.21.rainbow-dqn`)
+
+Suggested source: Dopamine PyTorch alternatives via TorchRL · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012501` Resolve and pin the upstream implementation: Rainbow DQN
+- [ ] `MS-ARCH-REG-012502` Verify implementation code license: Rainbow DQN
+- [ ] `MS-ARCH-REG-012503` Curate a license-compliant reference source snapshot: Rainbow DQN
+- [ ] `MS-ARCH-REG-012504` Verify pretrained-weight terms separately: Rainbow DQN
+- [ ] `MS-ARCH-REG-012505` Resolve the research paper and rights record: Rainbow DQN
+- [ ] `MS-ARCH-REG-012506` Inspect implementation, dependencies, and mathematical operations: Rainbow DQN
+- [ ] `MS-ARCH-REG-012507` Lock isolated architecture dependencies: Rainbow DQN
+- [ ] `MS-ARCH-REG-012508` Specify input, output, and shape contracts: Rainbow DQN
+- [ ] `MS-ARCH-REG-012509` Define supported variants and configuration schema: Rainbow DQN
+- [ ] `MS-ARCH-REG-012510` Verify config validation and model construction: Rainbow DQN
+- [ ] `MS-ARCH-REG-012511` Validate shape, parameter, compute, and memory estimates: Rainbow DQN
+- [ ] `MS-ARCH-REG-012512` Specify modality, dataset, preprocessing, and postprocessing: Rainbow DQN
+- [ ] `MS-ARCH-REG-012513` Build a deterministic architecture data fixture: Rainbow DQN
+- [ ] `MS-ARCH-REG-012514` Specify training, losses, metrics, and reproducibility: Rainbow DQN
+- [ ] `MS-ARCH-REG-012515` Run a minimal training and evaluation workflow: Rainbow DQN
+- [ ] `MS-ARCH-REG-012516` Specify pretrained loading and checkpoint conversion: Rainbow DQN
+- [ ] `MS-ARCH-REG-012517` Verify checkpoint round-trip and training resume: Rainbow DQN
+- [ ] `MS-ARCH-REG-012518` Specify surgery and pruning support: Rainbow DQN
+- [ ] `MS-ARCH-REG-012519` Specify quantization and distillation support: Rainbow DQN
+- [ ] `MS-ARCH-REG-012520` Specify architecture search dimensions and constraints: Rainbow DQN
+- [ ] `MS-ARCH-REG-012521` Verify portable export and runtime parity: Rainbow DQN
+- [ ] `MS-ARCH-REG-012522` Package architecture-specific deployment metadata: Rainbow DQN
+- [ ] `MS-ARCH-REG-012523` Analyze accelerator target compatibility: Rainbow DQN
+- [ ] `MS-ARCH-REG-012524` Verify numerical and gradient behavior: Rainbow DQN
+- [ ] `MS-ARCH-REG-012525` Specify model-family qualification policy: Rainbow DQN
+- [ ] `MS-ARCH-TGT-014001` Analyze architecture compatibility: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014002` Verify target quantization: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014003` Verify target compilation or delegate preparation: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014004` Verify host functional execution: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014005` Verify physical hardware execution: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014006` Verify hardware performance: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014007` Complete production qualification: Rainbow DQN on LiteRT
+- [ ] `MS-ARCH-TGT-014008` Analyze architecture compatibility: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014009` Verify target quantization: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014010` Verify target compilation or delegate preparation: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014011` Verify host functional execution: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014012` Verify physical hardware execution: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014013` Verify hardware performance: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014014` Complete production qualification: Rainbow DQN on TensorRT
+- [ ] `MS-ARCH-TGT-014015` Analyze architecture compatibility: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014016` Verify target quantization: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014017` Verify target compilation or delegate preparation: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014018` Verify host functional execution: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014019` Verify physical hardware execution: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014020` Verify hardware performance: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014021` Complete production qualification: Rainbow DQN on Hailo
+- [ ] `MS-ARCH-TGT-014022` Analyze architecture compatibility: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014023` Verify target quantization: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014024` Verify target compilation or delegate preparation: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014025` Verify host functional execution: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014026` Verify physical hardware execution: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014027` Verify hardware performance: Rainbow DQN on Modalix
+- [ ] `MS-ARCH-TGT-014028` Complete production qualification: Rainbow DQN on Modalix
+
+## REINFORCE (`ms.arch.21.reinforce`)
+
+Suggested source: PyTorch Examples · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012526` Resolve and pin the upstream implementation: REINFORCE
+- [ ] `MS-ARCH-REG-012527` Verify implementation code license: REINFORCE
+- [ ] `MS-ARCH-REG-012528` Curate a license-compliant reference source snapshot: REINFORCE
+- [ ] `MS-ARCH-REG-012529` Verify pretrained-weight terms separately: REINFORCE
+- [ ] `MS-ARCH-REG-012530` Resolve the research paper and rights record: REINFORCE
+- [ ] `MS-ARCH-REG-012531` Inspect implementation, dependencies, and mathematical operations: REINFORCE
+- [ ] `MS-ARCH-REG-012532` Lock isolated architecture dependencies: REINFORCE
+- [ ] `MS-ARCH-REG-012533` Specify input, output, and shape contracts: REINFORCE
+- [ ] `MS-ARCH-REG-012534` Define supported variants and configuration schema: REINFORCE
+- [ ] `MS-ARCH-REG-012535` Verify config validation and model construction: REINFORCE
+- [ ] `MS-ARCH-REG-012536` Validate shape, parameter, compute, and memory estimates: REINFORCE
+- [ ] `MS-ARCH-REG-012537` Specify modality, dataset, preprocessing, and postprocessing: REINFORCE
+- [ ] `MS-ARCH-REG-012538` Build a deterministic architecture data fixture: REINFORCE
+- [ ] `MS-ARCH-REG-012539` Specify training, losses, metrics, and reproducibility: REINFORCE
+- [ ] `MS-ARCH-REG-012540` Run a minimal training and evaluation workflow: REINFORCE
+- [ ] `MS-ARCH-REG-012541` Specify pretrained loading and checkpoint conversion: REINFORCE
+- [ ] `MS-ARCH-REG-012542` Verify checkpoint round-trip and training resume: REINFORCE
+- [ ] `MS-ARCH-REG-012543` Specify surgery and pruning support: REINFORCE
+- [ ] `MS-ARCH-REG-012544` Specify quantization and distillation support: REINFORCE
+- [ ] `MS-ARCH-REG-012545` Specify architecture search dimensions and constraints: REINFORCE
+- [ ] `MS-ARCH-REG-012546` Verify portable export and runtime parity: REINFORCE
+- [ ] `MS-ARCH-REG-012547` Package architecture-specific deployment metadata: REINFORCE
+- [ ] `MS-ARCH-REG-012548` Analyze accelerator target compatibility: REINFORCE
+- [ ] `MS-ARCH-REG-012549` Verify numerical and gradient behavior: REINFORCE
+- [ ] `MS-ARCH-REG-012550` Specify model-family qualification policy: REINFORCE
+- [ ] `MS-ARCH-TGT-014029` Analyze architecture compatibility: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014030` Verify target quantization: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014031` Verify target compilation or delegate preparation: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014032` Verify host functional execution: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014033` Verify physical hardware execution: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014034` Verify hardware performance: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014035` Complete production qualification: REINFORCE on LiteRT
+- [ ] `MS-ARCH-TGT-014036` Analyze architecture compatibility: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014037` Verify target quantization: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014038` Verify target compilation or delegate preparation: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014039` Verify host functional execution: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014040` Verify physical hardware execution: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014041` Verify hardware performance: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014042` Complete production qualification: REINFORCE on TensorRT
+- [ ] `MS-ARCH-TGT-014043` Analyze architecture compatibility: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014044` Verify target quantization: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014045` Verify target compilation or delegate preparation: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014046` Verify host functional execution: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014047` Verify physical hardware execution: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014048` Verify hardware performance: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014049` Complete production qualification: REINFORCE on Hailo
+- [ ] `MS-ARCH-TGT-014050` Analyze architecture compatibility: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014051` Verify target quantization: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014052` Verify target compilation or delegate preparation: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014053` Verify host functional execution: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014054` Verify physical hardware execution: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014055` Verify hardware performance: REINFORCE on Modalix
+- [ ] `MS-ARCH-TGT-014056` Complete production qualification: REINFORCE on Modalix
+
+## A2C (`ms.arch.21.a2c`)
+
+Suggested source: Stable Baselines3 · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012551` Resolve and pin the upstream implementation: A2C
+- [ ] `MS-ARCH-REG-012552` Verify implementation code license: A2C
+- [ ] `MS-ARCH-REG-012553` Curate a license-compliant reference source snapshot: A2C
+- [ ] `MS-ARCH-REG-012554` Verify pretrained-weight terms separately: A2C
+- [ ] `MS-ARCH-REG-012555` Resolve the research paper and rights record: A2C
+- [ ] `MS-ARCH-REG-012556` Inspect implementation, dependencies, and mathematical operations: A2C
+- [ ] `MS-ARCH-REG-012557` Lock isolated architecture dependencies: A2C
+- [ ] `MS-ARCH-REG-012558` Specify input, output, and shape contracts: A2C
+- [ ] `MS-ARCH-REG-012559` Define supported variants and configuration schema: A2C
+- [ ] `MS-ARCH-REG-012560` Verify config validation and model construction: A2C
+- [ ] `MS-ARCH-REG-012561` Validate shape, parameter, compute, and memory estimates: A2C
+- [ ] `MS-ARCH-REG-012562` Specify modality, dataset, preprocessing, and postprocessing: A2C
+- [ ] `MS-ARCH-REG-012563` Build a deterministic architecture data fixture: A2C
+- [ ] `MS-ARCH-REG-012564` Specify training, losses, metrics, and reproducibility: A2C
+- [ ] `MS-ARCH-REG-012565` Run a minimal training and evaluation workflow: A2C
+- [ ] `MS-ARCH-REG-012566` Specify pretrained loading and checkpoint conversion: A2C
+- [ ] `MS-ARCH-REG-012567` Verify checkpoint round-trip and training resume: A2C
+- [ ] `MS-ARCH-REG-012568` Specify surgery and pruning support: A2C
+- [ ] `MS-ARCH-REG-012569` Specify quantization and distillation support: A2C
+- [ ] `MS-ARCH-REG-012570` Specify architecture search dimensions and constraints: A2C
+- [ ] `MS-ARCH-REG-012571` Verify portable export and runtime parity: A2C
+- [ ] `MS-ARCH-REG-012572` Package architecture-specific deployment metadata: A2C
+- [ ] `MS-ARCH-REG-012573` Analyze accelerator target compatibility: A2C
+- [ ] `MS-ARCH-REG-012574` Verify numerical and gradient behavior: A2C
+- [ ] `MS-ARCH-REG-012575` Specify model-family qualification policy: A2C
+- [ ] `MS-ARCH-TGT-014057` Analyze architecture compatibility: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014058` Verify target quantization: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014059` Verify target compilation or delegate preparation: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014060` Verify host functional execution: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014061` Verify physical hardware execution: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014062` Verify hardware performance: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014063` Complete production qualification: A2C on LiteRT
+- [ ] `MS-ARCH-TGT-014064` Analyze architecture compatibility: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014065` Verify target quantization: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014066` Verify target compilation or delegate preparation: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014067` Verify host functional execution: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014068` Verify physical hardware execution: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014069` Verify hardware performance: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014070` Complete production qualification: A2C on TensorRT
+- [ ] `MS-ARCH-TGT-014071` Analyze architecture compatibility: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014072` Verify target quantization: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014073` Verify target compilation or delegate preparation: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014074` Verify host functional execution: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014075` Verify physical hardware execution: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014076` Verify hardware performance: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014077` Complete production qualification: A2C on Hailo
+- [ ] `MS-ARCH-TGT-014078` Analyze architecture compatibility: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014079` Verify target quantization: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014080` Verify target compilation or delegate preparation: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014081` Verify host functional execution: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014082` Verify physical hardware execution: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014083` Verify hardware performance: A2C on Modalix
+- [ ] `MS-ARCH-TGT-014084` Complete production qualification: A2C on Modalix
+
+## PPO (`ms.arch.21.ppo`)
+
+Suggested source: Stable Baselines3 · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012576` Resolve and pin the upstream implementation: PPO
+- [ ] `MS-ARCH-REG-012577` Verify implementation code license: PPO
+- [ ] `MS-ARCH-REG-012578` Curate a license-compliant reference source snapshot: PPO
+- [ ] `MS-ARCH-REG-012579` Verify pretrained-weight terms separately: PPO
+- [ ] `MS-ARCH-REG-012580` Resolve the research paper and rights record: PPO
+- [ ] `MS-ARCH-REG-012581` Inspect implementation, dependencies, and mathematical operations: PPO
+- [ ] `MS-ARCH-REG-012582` Lock isolated architecture dependencies: PPO
+- [ ] `MS-ARCH-REG-012583` Specify input, output, and shape contracts: PPO
+- [ ] `MS-ARCH-REG-012584` Define supported variants and configuration schema: PPO
+- [ ] `MS-ARCH-REG-012585` Verify config validation and model construction: PPO
+- [ ] `MS-ARCH-REG-012586` Validate shape, parameter, compute, and memory estimates: PPO
+- [ ] `MS-ARCH-REG-012587` Specify modality, dataset, preprocessing, and postprocessing: PPO
+- [ ] `MS-ARCH-REG-012588` Build a deterministic architecture data fixture: PPO
+- [ ] `MS-ARCH-REG-012589` Specify training, losses, metrics, and reproducibility: PPO
+- [ ] `MS-ARCH-REG-012590` Run a minimal training and evaluation workflow: PPO
+- [ ] `MS-ARCH-REG-012591` Specify pretrained loading and checkpoint conversion: PPO
+- [ ] `MS-ARCH-REG-012592` Verify checkpoint round-trip and training resume: PPO
+- [ ] `MS-ARCH-REG-012593` Specify surgery and pruning support: PPO
+- [ ] `MS-ARCH-REG-012594` Specify quantization and distillation support: PPO
+- [ ] `MS-ARCH-REG-012595` Specify architecture search dimensions and constraints: PPO
+- [ ] `MS-ARCH-REG-012596` Verify portable export and runtime parity: PPO
+- [ ] `MS-ARCH-REG-012597` Package architecture-specific deployment metadata: PPO
+- [ ] `MS-ARCH-REG-012598` Analyze accelerator target compatibility: PPO
+- [ ] `MS-ARCH-REG-012599` Verify numerical and gradient behavior: PPO
+- [ ] `MS-ARCH-REG-012600` Specify model-family qualification policy: PPO
+- [ ] `MS-ARCH-TGT-014085` Analyze architecture compatibility: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014086` Verify target quantization: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014087` Verify target compilation or delegate preparation: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014088` Verify host functional execution: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014089` Verify physical hardware execution: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014090` Verify hardware performance: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014091` Complete production qualification: PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014092` Analyze architecture compatibility: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014093` Verify target quantization: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014094` Verify target compilation or delegate preparation: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014095` Verify host functional execution: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014096` Verify physical hardware execution: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014097` Verify hardware performance: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014098` Complete production qualification: PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014099` Analyze architecture compatibility: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014100` Verify target quantization: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014101` Verify target compilation or delegate preparation: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014102` Verify host functional execution: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014103` Verify physical hardware execution: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014104` Verify hardware performance: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014105` Complete production qualification: PPO on Hailo
+- [ ] `MS-ARCH-TGT-014106` Analyze architecture compatibility: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014107` Verify target quantization: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014108` Verify target compilation or delegate preparation: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014109` Verify host functional execution: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014110` Verify physical hardware execution: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014111` Verify hardware performance: PPO on Modalix
+- [ ] `MS-ARCH-TGT-014112` Complete production qualification: PPO on Modalix
+
+## SAC (`ms.arch.21.sac`)
+
+Suggested source: Stable Baselines3 · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012601` Resolve and pin the upstream implementation: SAC
+- [ ] `MS-ARCH-REG-012602` Verify implementation code license: SAC
+- [ ] `MS-ARCH-REG-012603` Curate a license-compliant reference source snapshot: SAC
+- [ ] `MS-ARCH-REG-012604` Verify pretrained-weight terms separately: SAC
+- [ ] `MS-ARCH-REG-012605` Resolve the research paper and rights record: SAC
+- [ ] `MS-ARCH-REG-012606` Inspect implementation, dependencies, and mathematical operations: SAC
+- [ ] `MS-ARCH-REG-012607` Lock isolated architecture dependencies: SAC
+- [ ] `MS-ARCH-REG-012608` Specify input, output, and shape contracts: SAC
+- [ ] `MS-ARCH-REG-012609` Define supported variants and configuration schema: SAC
+- [ ] `MS-ARCH-REG-012610` Verify config validation and model construction: SAC
+- [ ] `MS-ARCH-REG-012611` Validate shape, parameter, compute, and memory estimates: SAC
+- [ ] `MS-ARCH-REG-012612` Specify modality, dataset, preprocessing, and postprocessing: SAC
+- [ ] `MS-ARCH-REG-012613` Build a deterministic architecture data fixture: SAC
+- [ ] `MS-ARCH-REG-012614` Specify training, losses, metrics, and reproducibility: SAC
+- [ ] `MS-ARCH-REG-012615` Run a minimal training and evaluation workflow: SAC
+- [ ] `MS-ARCH-REG-012616` Specify pretrained loading and checkpoint conversion: SAC
+- [ ] `MS-ARCH-REG-012617` Verify checkpoint round-trip and training resume: SAC
+- [ ] `MS-ARCH-REG-012618` Specify surgery and pruning support: SAC
+- [ ] `MS-ARCH-REG-012619` Specify quantization and distillation support: SAC
+- [ ] `MS-ARCH-REG-012620` Specify architecture search dimensions and constraints: SAC
+- [ ] `MS-ARCH-REG-012621` Verify portable export and runtime parity: SAC
+- [ ] `MS-ARCH-REG-012622` Package architecture-specific deployment metadata: SAC
+- [ ] `MS-ARCH-REG-012623` Analyze accelerator target compatibility: SAC
+- [ ] `MS-ARCH-REG-012624` Verify numerical and gradient behavior: SAC
+- [ ] `MS-ARCH-REG-012625` Specify model-family qualification policy: SAC
+- [ ] `MS-ARCH-TGT-014113` Analyze architecture compatibility: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014114` Verify target quantization: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014115` Verify target compilation or delegate preparation: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014116` Verify host functional execution: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014117` Verify physical hardware execution: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014118` Verify hardware performance: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014119` Complete production qualification: SAC on LiteRT
+- [ ] `MS-ARCH-TGT-014120` Analyze architecture compatibility: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014121` Verify target quantization: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014122` Verify target compilation or delegate preparation: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014123` Verify host functional execution: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014124` Verify physical hardware execution: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014125` Verify hardware performance: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014126` Complete production qualification: SAC on TensorRT
+- [ ] `MS-ARCH-TGT-014127` Analyze architecture compatibility: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014128` Verify target quantization: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014129` Verify target compilation or delegate preparation: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014130` Verify host functional execution: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014131` Verify physical hardware execution: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014132` Verify hardware performance: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014133` Complete production qualification: SAC on Hailo
+- [ ] `MS-ARCH-TGT-014134` Analyze architecture compatibility: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014135` Verify target quantization: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014136` Verify target compilation or delegate preparation: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014137` Verify host functional execution: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014138` Verify physical hardware execution: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014139` Verify hardware performance: SAC on Modalix
+- [ ] `MS-ARCH-TGT-014140` Complete production qualification: SAC on Modalix
+
+## TD3 (`ms.arch.21.td3`)
+
+Suggested source: Stable Baselines3 · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012626` Resolve and pin the upstream implementation: TD3
+- [ ] `MS-ARCH-REG-012627` Verify implementation code license: TD3
+- [ ] `MS-ARCH-REG-012628` Curate a license-compliant reference source snapshot: TD3
+- [ ] `MS-ARCH-REG-012629` Verify pretrained-weight terms separately: TD3
+- [ ] `MS-ARCH-REG-012630` Resolve the research paper and rights record: TD3
+- [ ] `MS-ARCH-REG-012631` Inspect implementation, dependencies, and mathematical operations: TD3
+- [ ] `MS-ARCH-REG-012632` Lock isolated architecture dependencies: TD3
+- [ ] `MS-ARCH-REG-012633` Specify input, output, and shape contracts: TD3
+- [ ] `MS-ARCH-REG-012634` Define supported variants and configuration schema: TD3
+- [ ] `MS-ARCH-REG-012635` Verify config validation and model construction: TD3
+- [ ] `MS-ARCH-REG-012636` Validate shape, parameter, compute, and memory estimates: TD3
+- [ ] `MS-ARCH-REG-012637` Specify modality, dataset, preprocessing, and postprocessing: TD3
+- [ ] `MS-ARCH-REG-012638` Build a deterministic architecture data fixture: TD3
+- [ ] `MS-ARCH-REG-012639` Specify training, losses, metrics, and reproducibility: TD3
+- [ ] `MS-ARCH-REG-012640` Run a minimal training and evaluation workflow: TD3
+- [ ] `MS-ARCH-REG-012641` Specify pretrained loading and checkpoint conversion: TD3
+- [ ] `MS-ARCH-REG-012642` Verify checkpoint round-trip and training resume: TD3
+- [ ] `MS-ARCH-REG-012643` Specify surgery and pruning support: TD3
+- [ ] `MS-ARCH-REG-012644` Specify quantization and distillation support: TD3
+- [ ] `MS-ARCH-REG-012645` Specify architecture search dimensions and constraints: TD3
+- [ ] `MS-ARCH-REG-012646` Verify portable export and runtime parity: TD3
+- [ ] `MS-ARCH-REG-012647` Package architecture-specific deployment metadata: TD3
+- [ ] `MS-ARCH-REG-012648` Analyze accelerator target compatibility: TD3
+- [ ] `MS-ARCH-REG-012649` Verify numerical and gradient behavior: TD3
+- [ ] `MS-ARCH-REG-012650` Specify model-family qualification policy: TD3
+- [ ] `MS-ARCH-TGT-014141` Analyze architecture compatibility: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014142` Verify target quantization: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014143` Verify target compilation or delegate preparation: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014144` Verify host functional execution: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014145` Verify physical hardware execution: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014146` Verify hardware performance: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014147` Complete production qualification: TD3 on LiteRT
+- [ ] `MS-ARCH-TGT-014148` Analyze architecture compatibility: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014149` Verify target quantization: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014150` Verify target compilation or delegate preparation: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014151` Verify host functional execution: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014152` Verify physical hardware execution: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014153` Verify hardware performance: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014154` Complete production qualification: TD3 on TensorRT
+- [ ] `MS-ARCH-TGT-014155` Analyze architecture compatibility: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014156` Verify target quantization: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014157` Verify target compilation or delegate preparation: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014158` Verify host functional execution: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014159` Verify physical hardware execution: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014160` Verify hardware performance: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014161` Complete production qualification: TD3 on Hailo
+- [ ] `MS-ARCH-TGT-014162` Analyze architecture compatibility: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014163` Verify target quantization: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014164` Verify target compilation or delegate preparation: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014165` Verify host functional execution: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014166` Verify physical hardware execution: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014167` Verify hardware performance: TD3 on Modalix
+- [ ] `MS-ARCH-TGT-014168` Complete production qualification: TD3 on Modalix
+
+## DDPG (`ms.arch.21.ddpg`)
+
+Suggested source: Stable Baselines3 · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012651` Resolve and pin the upstream implementation: DDPG
+- [ ] `MS-ARCH-REG-012652` Verify implementation code license: DDPG
+- [ ] `MS-ARCH-REG-012653` Curate a license-compliant reference source snapshot: DDPG
+- [ ] `MS-ARCH-REG-012654` Verify pretrained-weight terms separately: DDPG
+- [ ] `MS-ARCH-REG-012655` Resolve the research paper and rights record: DDPG
+- [ ] `MS-ARCH-REG-012656` Inspect implementation, dependencies, and mathematical operations: DDPG
+- [ ] `MS-ARCH-REG-012657` Lock isolated architecture dependencies: DDPG
+- [ ] `MS-ARCH-REG-012658` Specify input, output, and shape contracts: DDPG
+- [ ] `MS-ARCH-REG-012659` Define supported variants and configuration schema: DDPG
+- [ ] `MS-ARCH-REG-012660` Verify config validation and model construction: DDPG
+- [ ] `MS-ARCH-REG-012661` Validate shape, parameter, compute, and memory estimates: DDPG
+- [ ] `MS-ARCH-REG-012662` Specify modality, dataset, preprocessing, and postprocessing: DDPG
+- [ ] `MS-ARCH-REG-012663` Build a deterministic architecture data fixture: DDPG
+- [ ] `MS-ARCH-REG-012664` Specify training, losses, metrics, and reproducibility: DDPG
+- [ ] `MS-ARCH-REG-012665` Run a minimal training and evaluation workflow: DDPG
+- [ ] `MS-ARCH-REG-012666` Specify pretrained loading and checkpoint conversion: DDPG
+- [ ] `MS-ARCH-REG-012667` Verify checkpoint round-trip and training resume: DDPG
+- [ ] `MS-ARCH-REG-012668` Specify surgery and pruning support: DDPG
+- [ ] `MS-ARCH-REG-012669` Specify quantization and distillation support: DDPG
+- [ ] `MS-ARCH-REG-012670` Specify architecture search dimensions and constraints: DDPG
+- [ ] `MS-ARCH-REG-012671` Verify portable export and runtime parity: DDPG
+- [ ] `MS-ARCH-REG-012672` Package architecture-specific deployment metadata: DDPG
+- [ ] `MS-ARCH-REG-012673` Analyze accelerator target compatibility: DDPG
+- [ ] `MS-ARCH-REG-012674` Verify numerical and gradient behavior: DDPG
+- [ ] `MS-ARCH-REG-012675` Specify model-family qualification policy: DDPG
+- [ ] `MS-ARCH-TGT-014169` Analyze architecture compatibility: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014170` Verify target quantization: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014171` Verify target compilation or delegate preparation: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014172` Verify host functional execution: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014173` Verify physical hardware execution: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014174` Verify hardware performance: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014175` Complete production qualification: DDPG on LiteRT
+- [ ] `MS-ARCH-TGT-014176` Analyze architecture compatibility: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014177` Verify target quantization: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014178` Verify target compilation or delegate preparation: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014179` Verify host functional execution: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014180` Verify physical hardware execution: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014181` Verify hardware performance: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014182` Complete production qualification: DDPG on TensorRT
+- [ ] `MS-ARCH-TGT-014183` Analyze architecture compatibility: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014184` Verify target quantization: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014185` Verify target compilation or delegate preparation: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014186` Verify host functional execution: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014187` Verify physical hardware execution: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014188` Verify hardware performance: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014189` Complete production qualification: DDPG on Hailo
+- [ ] `MS-ARCH-TGT-014190` Analyze architecture compatibility: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014191` Verify target quantization: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014192` Verify target compilation or delegate preparation: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014193` Verify host functional execution: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014194` Verify physical hardware execution: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014195` Verify hardware performance: DDPG on Modalix
+- [ ] `MS-ARCH-TGT-014196` Complete production qualification: DDPG on Modalix
+
+## TRPO (`ms.arch.21.trpo`)
+
+Suggested source: SB3 Contrib · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012676` Resolve and pin the upstream implementation: TRPO
+- [ ] `MS-ARCH-REG-012677` Verify implementation code license: TRPO
+- [ ] `MS-ARCH-REG-012678` Curate a license-compliant reference source snapshot: TRPO
+- [ ] `MS-ARCH-REG-012679` Verify pretrained-weight terms separately: TRPO
+- [ ] `MS-ARCH-REG-012680` Resolve the research paper and rights record: TRPO
+- [ ] `MS-ARCH-REG-012681` Inspect implementation, dependencies, and mathematical operations: TRPO
+- [ ] `MS-ARCH-REG-012682` Lock isolated architecture dependencies: TRPO
+- [ ] `MS-ARCH-REG-012683` Specify input, output, and shape contracts: TRPO
+- [ ] `MS-ARCH-REG-012684` Define supported variants and configuration schema: TRPO
+- [ ] `MS-ARCH-REG-012685` Verify config validation and model construction: TRPO
+- [ ] `MS-ARCH-REG-012686` Validate shape, parameter, compute, and memory estimates: TRPO
+- [ ] `MS-ARCH-REG-012687` Specify modality, dataset, preprocessing, and postprocessing: TRPO
+- [ ] `MS-ARCH-REG-012688` Build a deterministic architecture data fixture: TRPO
+- [ ] `MS-ARCH-REG-012689` Specify training, losses, metrics, and reproducibility: TRPO
+- [ ] `MS-ARCH-REG-012690` Run a minimal training and evaluation workflow: TRPO
+- [ ] `MS-ARCH-REG-012691` Specify pretrained loading and checkpoint conversion: TRPO
+- [ ] `MS-ARCH-REG-012692` Verify checkpoint round-trip and training resume: TRPO
+- [ ] `MS-ARCH-REG-012693` Specify surgery and pruning support: TRPO
+- [ ] `MS-ARCH-REG-012694` Specify quantization and distillation support: TRPO
+- [ ] `MS-ARCH-REG-012695` Specify architecture search dimensions and constraints: TRPO
+- [ ] `MS-ARCH-REG-012696` Verify portable export and runtime parity: TRPO
+- [ ] `MS-ARCH-REG-012697` Package architecture-specific deployment metadata: TRPO
+- [ ] `MS-ARCH-REG-012698` Analyze accelerator target compatibility: TRPO
+- [ ] `MS-ARCH-REG-012699` Verify numerical and gradient behavior: TRPO
+- [ ] `MS-ARCH-REG-012700` Specify model-family qualification policy: TRPO
+- [ ] `MS-ARCH-TGT-014197` Analyze architecture compatibility: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014198` Verify target quantization: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014199` Verify target compilation or delegate preparation: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014200` Verify host functional execution: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014201` Verify physical hardware execution: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014202` Verify hardware performance: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014203` Complete production qualification: TRPO on LiteRT
+- [ ] `MS-ARCH-TGT-014204` Analyze architecture compatibility: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014205` Verify target quantization: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014206` Verify target compilation or delegate preparation: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014207` Verify host functional execution: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014208` Verify physical hardware execution: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014209` Verify hardware performance: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014210` Complete production qualification: TRPO on TensorRT
+- [ ] `MS-ARCH-TGT-014211` Analyze architecture compatibility: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014212` Verify target quantization: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014213` Verify target compilation or delegate preparation: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014214` Verify host functional execution: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014215` Verify physical hardware execution: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014216` Verify hardware performance: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014217` Complete production qualification: TRPO on Hailo
+- [ ] `MS-ARCH-TGT-014218` Analyze architecture compatibility: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014219` Verify target quantization: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014220` Verify target compilation or delegate preparation: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014221` Verify host functional execution: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014222` Verify physical hardware execution: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014223` Verify hardware performance: TRPO on Modalix
+- [ ] `MS-ARCH-TGT-014224` Complete production qualification: TRPO on Modalix
+
+## Recurrent PPO (`ms.arch.21.recurrent-ppo`)
+
+Suggested source: SB3 Contrib · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012701` Resolve and pin the upstream implementation: Recurrent PPO
+- [ ] `MS-ARCH-REG-012702` Verify implementation code license: Recurrent PPO
+- [ ] `MS-ARCH-REG-012703` Curate a license-compliant reference source snapshot: Recurrent PPO
+- [ ] `MS-ARCH-REG-012704` Verify pretrained-weight terms separately: Recurrent PPO
+- [ ] `MS-ARCH-REG-012705` Resolve the research paper and rights record: Recurrent PPO
+- [ ] `MS-ARCH-REG-012706` Inspect implementation, dependencies, and mathematical operations: Recurrent PPO
+- [ ] `MS-ARCH-REG-012707` Lock isolated architecture dependencies: Recurrent PPO
+- [ ] `MS-ARCH-REG-012708` Specify input, output, and shape contracts: Recurrent PPO
+- [ ] `MS-ARCH-REG-012709` Define supported variants and configuration schema: Recurrent PPO
+- [ ] `MS-ARCH-REG-012710` Verify config validation and model construction: Recurrent PPO
+- [ ] `MS-ARCH-REG-012711` Validate shape, parameter, compute, and memory estimates: Recurrent PPO
+- [ ] `MS-ARCH-REG-012712` Specify modality, dataset, preprocessing, and postprocessing: Recurrent PPO
+- [ ] `MS-ARCH-REG-012713` Build a deterministic architecture data fixture: Recurrent PPO
+- [ ] `MS-ARCH-REG-012714` Specify training, losses, metrics, and reproducibility: Recurrent PPO
+- [ ] `MS-ARCH-REG-012715` Run a minimal training and evaluation workflow: Recurrent PPO
+- [ ] `MS-ARCH-REG-012716` Specify pretrained loading and checkpoint conversion: Recurrent PPO
+- [ ] `MS-ARCH-REG-012717` Verify checkpoint round-trip and training resume: Recurrent PPO
+- [ ] `MS-ARCH-REG-012718` Specify surgery and pruning support: Recurrent PPO
+- [ ] `MS-ARCH-REG-012719` Specify quantization and distillation support: Recurrent PPO
+- [ ] `MS-ARCH-REG-012720` Specify architecture search dimensions and constraints: Recurrent PPO
+- [ ] `MS-ARCH-REG-012721` Verify portable export and runtime parity: Recurrent PPO
+- [ ] `MS-ARCH-REG-012722` Package architecture-specific deployment metadata: Recurrent PPO
+- [ ] `MS-ARCH-REG-012723` Analyze accelerator target compatibility: Recurrent PPO
+- [ ] `MS-ARCH-REG-012724` Verify numerical and gradient behavior: Recurrent PPO
+- [ ] `MS-ARCH-REG-012725` Specify model-family qualification policy: Recurrent PPO
+- [ ] `MS-ARCH-TGT-014225` Analyze architecture compatibility: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014226` Verify target quantization: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014227` Verify target compilation or delegate preparation: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014228` Verify host functional execution: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014229` Verify physical hardware execution: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014230` Verify hardware performance: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014231` Complete production qualification: Recurrent PPO on LiteRT
+- [ ] `MS-ARCH-TGT-014232` Analyze architecture compatibility: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014233` Verify target quantization: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014234` Verify target compilation or delegate preparation: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014235` Verify host functional execution: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014236` Verify physical hardware execution: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014237` Verify hardware performance: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014238` Complete production qualification: Recurrent PPO on TensorRT
+- [ ] `MS-ARCH-TGT-014239` Analyze architecture compatibility: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014240` Verify target quantization: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014241` Verify target compilation or delegate preparation: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014242` Verify host functional execution: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014243` Verify physical hardware execution: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014244` Verify hardware performance: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014245` Complete production qualification: Recurrent PPO on Hailo
+- [ ] `MS-ARCH-TGT-014246` Analyze architecture compatibility: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014247` Verify target quantization: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014248` Verify target compilation or delegate preparation: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014249` Verify host functional execution: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014250` Verify physical hardware execution: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014251` Verify hardware performance: Recurrent PPO on Modalix
+- [ ] `MS-ARCH-TGT-014252` Complete production qualification: Recurrent PPO on Modalix
+
+## Decision Transformer (`ms.arch.21.decision-transformer`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012726` Resolve and pin the upstream implementation: Decision Transformer
+- [ ] `MS-ARCH-REG-012727` Verify implementation code license: Decision Transformer
+- [ ] `MS-ARCH-REG-012728` Curate a license-compliant reference source snapshot: Decision Transformer
+- [ ] `MS-ARCH-REG-012729` Verify pretrained-weight terms separately: Decision Transformer
+- [ ] `MS-ARCH-REG-012730` Resolve the research paper and rights record: Decision Transformer
+- [ ] `MS-ARCH-REG-012731` Inspect implementation, dependencies, and mathematical operations: Decision Transformer
+- [ ] `MS-ARCH-REG-012732` Lock isolated architecture dependencies: Decision Transformer
+- [ ] `MS-ARCH-REG-012733` Specify input, output, and shape contracts: Decision Transformer
+- [ ] `MS-ARCH-REG-012734` Define supported variants and configuration schema: Decision Transformer
+- [ ] `MS-ARCH-REG-012735` Verify config validation and model construction: Decision Transformer
+- [ ] `MS-ARCH-REG-012736` Validate shape, parameter, compute, and memory estimates: Decision Transformer
+- [ ] `MS-ARCH-REG-012737` Specify modality, dataset, preprocessing, and postprocessing: Decision Transformer
+- [ ] `MS-ARCH-REG-012738` Build a deterministic architecture data fixture: Decision Transformer
+- [ ] `MS-ARCH-REG-012739` Specify training, losses, metrics, and reproducibility: Decision Transformer
+- [ ] `MS-ARCH-REG-012740` Run a minimal training and evaluation workflow: Decision Transformer
+- [ ] `MS-ARCH-REG-012741` Specify pretrained loading and checkpoint conversion: Decision Transformer
+- [ ] `MS-ARCH-REG-012742` Verify checkpoint round-trip and training resume: Decision Transformer
+- [ ] `MS-ARCH-REG-012743` Specify surgery and pruning support: Decision Transformer
+- [ ] `MS-ARCH-REG-012744` Specify quantization and distillation support: Decision Transformer
+- [ ] `MS-ARCH-REG-012745` Specify architecture search dimensions and constraints: Decision Transformer
+- [ ] `MS-ARCH-REG-012746` Verify portable export and runtime parity: Decision Transformer
+- [ ] `MS-ARCH-REG-012747` Package architecture-specific deployment metadata: Decision Transformer
+- [ ] `MS-ARCH-REG-012748` Analyze accelerator target compatibility: Decision Transformer
+- [ ] `MS-ARCH-REG-012749` Verify numerical and gradient behavior: Decision Transformer
+- [ ] `MS-ARCH-REG-012750` Specify model-family qualification policy: Decision Transformer
+- [ ] `MS-ARCH-TGT-014253` Analyze architecture compatibility: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014254` Verify target quantization: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014255` Verify target compilation or delegate preparation: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014256` Verify host functional execution: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014257` Verify physical hardware execution: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014258` Verify hardware performance: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014259` Complete production qualification: Decision Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014260` Analyze architecture compatibility: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014261` Verify target quantization: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014262` Verify target compilation or delegate preparation: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014263` Verify host functional execution: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014264` Verify physical hardware execution: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014265` Verify hardware performance: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014266` Complete production qualification: Decision Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014267` Analyze architecture compatibility: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014268` Verify target quantization: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014269` Verify target compilation or delegate preparation: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014270` Verify host functional execution: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014271` Verify physical hardware execution: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014272` Verify hardware performance: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014273` Complete production qualification: Decision Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014274` Analyze architecture compatibility: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014275` Verify target quantization: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014276` Verify target compilation or delegate preparation: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014277` Verify host functional execution: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014278` Verify physical hardware execution: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014279` Verify hardware performance: Decision Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014280` Complete production qualification: Decision Transformer on Modalix
+
+## Dreamer V3 (`ms.arch.21.dreamer-v3`)
+
+Suggested source: DreamerV3 PyTorch · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-012751` Resolve and pin the upstream implementation: Dreamer V3
+- [ ] `MS-ARCH-REG-012752` Verify implementation code license: Dreamer V3
+- [ ] `MS-ARCH-REG-012753` Curate a license-compliant reference source snapshot: Dreamer V3
+- [ ] `MS-ARCH-REG-012754` Verify pretrained-weight terms separately: Dreamer V3
+- [ ] `MS-ARCH-REG-012755` Resolve the research paper and rights record: Dreamer V3
+- [ ] `MS-ARCH-REG-012756` Inspect implementation, dependencies, and mathematical operations: Dreamer V3
+- [ ] `MS-ARCH-REG-012757` Lock isolated architecture dependencies: Dreamer V3
+- [ ] `MS-ARCH-REG-012758` Specify input, output, and shape contracts: Dreamer V3
+- [ ] `MS-ARCH-REG-012759` Define supported variants and configuration schema: Dreamer V3
+- [ ] `MS-ARCH-REG-012760` Verify config validation and model construction: Dreamer V3
+- [ ] `MS-ARCH-REG-012761` Validate shape, parameter, compute, and memory estimates: Dreamer V3
+- [ ] `MS-ARCH-REG-012762` Specify modality, dataset, preprocessing, and postprocessing: Dreamer V3
+- [ ] `MS-ARCH-REG-012763` Build a deterministic architecture data fixture: Dreamer V3
+- [ ] `MS-ARCH-REG-012764` Specify training, losses, metrics, and reproducibility: Dreamer V3
+- [ ] `MS-ARCH-REG-012765` Run a minimal training and evaluation workflow: Dreamer V3
+- [ ] `MS-ARCH-REG-012766` Specify pretrained loading and checkpoint conversion: Dreamer V3
+- [ ] `MS-ARCH-REG-012767` Verify checkpoint round-trip and training resume: Dreamer V3
+- [ ] `MS-ARCH-REG-012768` Specify surgery and pruning support: Dreamer V3
+- [ ] `MS-ARCH-REG-012769` Specify quantization and distillation support: Dreamer V3
+- [ ] `MS-ARCH-REG-012770` Specify architecture search dimensions and constraints: Dreamer V3
+- [ ] `MS-ARCH-REG-012771` Verify portable export and runtime parity: Dreamer V3
+- [ ] `MS-ARCH-REG-012772` Package architecture-specific deployment metadata: Dreamer V3
+- [ ] `MS-ARCH-REG-012773` Analyze accelerator target compatibility: Dreamer V3
+- [ ] `MS-ARCH-REG-012774` Verify numerical and gradient behavior: Dreamer V3
+- [ ] `MS-ARCH-REG-012775` Specify model-family qualification policy: Dreamer V3
+- [ ] `MS-ARCH-TGT-014281` Analyze architecture compatibility: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014282` Verify target quantization: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014283` Verify target compilation or delegate preparation: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014284` Verify host functional execution: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014285` Verify physical hardware execution: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014286` Verify hardware performance: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014287` Complete production qualification: Dreamer V3 on LiteRT
+- [ ] `MS-ARCH-TGT-014288` Analyze architecture compatibility: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014289` Verify target quantization: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014290` Verify target compilation or delegate preparation: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014291` Verify host functional execution: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014292` Verify physical hardware execution: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014293` Verify hardware performance: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014294` Complete production qualification: Dreamer V3 on TensorRT
+- [ ] `MS-ARCH-TGT-014295` Analyze architecture compatibility: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014296` Verify target quantization: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014297` Verify target compilation or delegate preparation: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014298` Verify host functional execution: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014299` Verify physical hardware execution: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014300` Verify hardware performance: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014301` Complete production qualification: Dreamer V3 on Hailo
+- [ ] `MS-ARCH-TGT-014302` Analyze architecture compatibility: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014303` Verify target quantization: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014304` Verify target compilation or delegate preparation: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014305` Verify host functional execution: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014306` Verify physical hardware execution: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014307` Verify hardware performance: Dreamer V3 on Modalix
+- [ ] `MS-ARCH-TGT-014308` Complete production qualification: Dreamer V3 on Modalix
+
+## MuZero (`ms.arch.21.muzero`)
+
+Suggested source: MuZero General · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-012776` Resolve and pin the upstream implementation: MuZero
+- [ ] `MS-ARCH-REG-012777` Verify implementation code license: MuZero
+- [ ] `MS-ARCH-REG-012778` Curate a license-compliant reference source snapshot: MuZero
+- [ ] `MS-ARCH-REG-012779` Verify pretrained-weight terms separately: MuZero
+- [ ] `MS-ARCH-REG-012780` Resolve the research paper and rights record: MuZero
+- [ ] `MS-ARCH-REG-012781` Inspect implementation, dependencies, and mathematical operations: MuZero
+- [ ] `MS-ARCH-REG-012782` Lock isolated architecture dependencies: MuZero
+- [ ] `MS-ARCH-REG-012783` Specify input, output, and shape contracts: MuZero
+- [ ] `MS-ARCH-REG-012784` Define supported variants and configuration schema: MuZero
+- [ ] `MS-ARCH-REG-012785` Verify config validation and model construction: MuZero
+- [ ] `MS-ARCH-REG-012786` Validate shape, parameter, compute, and memory estimates: MuZero
+- [ ] `MS-ARCH-REG-012787` Specify modality, dataset, preprocessing, and postprocessing: MuZero
+- [ ] `MS-ARCH-REG-012788` Build a deterministic architecture data fixture: MuZero
+- [ ] `MS-ARCH-REG-012789` Specify training, losses, metrics, and reproducibility: MuZero
+- [ ] `MS-ARCH-REG-012790` Run a minimal training and evaluation workflow: MuZero
+- [ ] `MS-ARCH-REG-012791` Specify pretrained loading and checkpoint conversion: MuZero
+- [ ] `MS-ARCH-REG-012792` Verify checkpoint round-trip and training resume: MuZero
+- [ ] `MS-ARCH-REG-012793` Specify surgery and pruning support: MuZero
+- [ ] `MS-ARCH-REG-012794` Specify quantization and distillation support: MuZero
+- [ ] `MS-ARCH-REG-012795` Specify architecture search dimensions and constraints: MuZero
+- [ ] `MS-ARCH-REG-012796` Verify portable export and runtime parity: MuZero
+- [ ] `MS-ARCH-REG-012797` Package architecture-specific deployment metadata: MuZero
+- [ ] `MS-ARCH-REG-012798` Analyze accelerator target compatibility: MuZero
+- [ ] `MS-ARCH-REG-012799` Verify numerical and gradient behavior: MuZero
+- [ ] `MS-ARCH-REG-012800` Specify model-family qualification policy: MuZero
+- [ ] `MS-ARCH-TGT-014309` Analyze architecture compatibility: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014310` Verify target quantization: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014311` Verify target compilation or delegate preparation: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014312` Verify host functional execution: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014313` Verify physical hardware execution: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014314` Verify hardware performance: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014315` Complete production qualification: MuZero on LiteRT
+- [ ] `MS-ARCH-TGT-014316` Analyze architecture compatibility: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014317` Verify target quantization: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014318` Verify target compilation or delegate preparation: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014319` Verify host functional execution: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014320` Verify physical hardware execution: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014321` Verify hardware performance: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014322` Complete production qualification: MuZero on TensorRT
+- [ ] `MS-ARCH-TGT-014323` Analyze architecture compatibility: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014324` Verify target quantization: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014325` Verify target compilation or delegate preparation: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014326` Verify host functional execution: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014327` Verify physical hardware execution: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014328` Verify hardware performance: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014329` Complete production qualification: MuZero on Hailo
+- [ ] `MS-ARCH-TGT-014330` Analyze architecture compatibility: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014331` Verify target quantization: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014332` Verify target compilation or delegate preparation: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014333` Verify host functional execution: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014334` Verify physical hardware execution: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014335` Verify hardware performance: MuZero on Modalix
+- [ ] `MS-ARCH-TGT-014336` Complete production qualification: MuZero on Modalix
+
+## Behavioral cloning (`ms.arch.21.behavioral-cloning`)
+
+Suggested source: Imitation · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012801` Resolve and pin the upstream implementation: Behavioral cloning
+- [ ] `MS-ARCH-REG-012802` Verify implementation code license: Behavioral cloning
+- [ ] `MS-ARCH-REG-012803` Curate a license-compliant reference source snapshot: Behavioral cloning
+- [ ] `MS-ARCH-REG-012804` Verify pretrained-weight terms separately: Behavioral cloning
+- [ ] `MS-ARCH-REG-012805` Resolve the research paper and rights record: Behavioral cloning
+- [ ] `MS-ARCH-REG-012806` Inspect implementation, dependencies, and mathematical operations: Behavioral cloning
+- [ ] `MS-ARCH-REG-012807` Lock isolated architecture dependencies: Behavioral cloning
+- [ ] `MS-ARCH-REG-012808` Specify input, output, and shape contracts: Behavioral cloning
+- [ ] `MS-ARCH-REG-012809` Define supported variants and configuration schema: Behavioral cloning
+- [ ] `MS-ARCH-REG-012810` Verify config validation and model construction: Behavioral cloning
+- [ ] `MS-ARCH-REG-012811` Validate shape, parameter, compute, and memory estimates: Behavioral cloning
+- [ ] `MS-ARCH-REG-012812` Specify modality, dataset, preprocessing, and postprocessing: Behavioral cloning
+- [ ] `MS-ARCH-REG-012813` Build a deterministic architecture data fixture: Behavioral cloning
+- [ ] `MS-ARCH-REG-012814` Specify training, losses, metrics, and reproducibility: Behavioral cloning
+- [ ] `MS-ARCH-REG-012815` Run a minimal training and evaluation workflow: Behavioral cloning
+- [ ] `MS-ARCH-REG-012816` Specify pretrained loading and checkpoint conversion: Behavioral cloning
+- [ ] `MS-ARCH-REG-012817` Verify checkpoint round-trip and training resume: Behavioral cloning
+- [ ] `MS-ARCH-REG-012818` Specify surgery and pruning support: Behavioral cloning
+- [ ] `MS-ARCH-REG-012819` Specify quantization and distillation support: Behavioral cloning
+- [ ] `MS-ARCH-REG-012820` Specify architecture search dimensions and constraints: Behavioral cloning
+- [ ] `MS-ARCH-REG-012821` Verify portable export and runtime parity: Behavioral cloning
+- [ ] `MS-ARCH-REG-012822` Package architecture-specific deployment metadata: Behavioral cloning
+- [ ] `MS-ARCH-REG-012823` Analyze accelerator target compatibility: Behavioral cloning
+- [ ] `MS-ARCH-REG-012824` Verify numerical and gradient behavior: Behavioral cloning
+- [ ] `MS-ARCH-REG-012825` Specify model-family qualification policy: Behavioral cloning
+- [ ] `MS-ARCH-TGT-014337` Analyze architecture compatibility: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014338` Verify target quantization: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014339` Verify target compilation or delegate preparation: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014340` Verify host functional execution: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014341` Verify physical hardware execution: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014342` Verify hardware performance: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014343` Complete production qualification: Behavioral cloning on LiteRT
+- [ ] `MS-ARCH-TGT-014344` Analyze architecture compatibility: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014345` Verify target quantization: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014346` Verify target compilation or delegate preparation: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014347` Verify host functional execution: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014348` Verify physical hardware execution: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014349` Verify hardware performance: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014350` Complete production qualification: Behavioral cloning on TensorRT
+- [ ] `MS-ARCH-TGT-014351` Analyze architecture compatibility: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014352` Verify target quantization: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014353` Verify target compilation or delegate preparation: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014354` Verify host functional execution: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014355` Verify physical hardware execution: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014356` Verify hardware performance: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014357` Complete production qualification: Behavioral cloning on Hailo
+- [ ] `MS-ARCH-TGT-014358` Analyze architecture compatibility: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014359` Verify target quantization: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014360` Verify target compilation or delegate preparation: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014361` Verify host functional execution: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014362` Verify physical hardware execution: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014363` Verify hardware performance: Behavioral cloning on Modalix
+- [ ] `MS-ARCH-TGT-014364` Complete production qualification: Behavioral cloning on Modalix
+
+## GAIL (`ms.arch.21.gail`)
+
+Suggested source: Imitation · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012826` Resolve and pin the upstream implementation: GAIL
+- [ ] `MS-ARCH-REG-012827` Verify implementation code license: GAIL
+- [ ] `MS-ARCH-REG-012828` Curate a license-compliant reference source snapshot: GAIL
+- [ ] `MS-ARCH-REG-012829` Verify pretrained-weight terms separately: GAIL
+- [ ] `MS-ARCH-REG-012830` Resolve the research paper and rights record: GAIL
+- [ ] `MS-ARCH-REG-012831` Inspect implementation, dependencies, and mathematical operations: GAIL
+- [ ] `MS-ARCH-REG-012832` Lock isolated architecture dependencies: GAIL
+- [ ] `MS-ARCH-REG-012833` Specify input, output, and shape contracts: GAIL
+- [ ] `MS-ARCH-REG-012834` Define supported variants and configuration schema: GAIL
+- [ ] `MS-ARCH-REG-012835` Verify config validation and model construction: GAIL
+- [ ] `MS-ARCH-REG-012836` Validate shape, parameter, compute, and memory estimates: GAIL
+- [ ] `MS-ARCH-REG-012837` Specify modality, dataset, preprocessing, and postprocessing: GAIL
+- [ ] `MS-ARCH-REG-012838` Build a deterministic architecture data fixture: GAIL
+- [ ] `MS-ARCH-REG-012839` Specify training, losses, metrics, and reproducibility: GAIL
+- [ ] `MS-ARCH-REG-012840` Run a minimal training and evaluation workflow: GAIL
+- [ ] `MS-ARCH-REG-012841` Specify pretrained loading and checkpoint conversion: GAIL
+- [ ] `MS-ARCH-REG-012842` Verify checkpoint round-trip and training resume: GAIL
+- [ ] `MS-ARCH-REG-012843` Specify surgery and pruning support: GAIL
+- [ ] `MS-ARCH-REG-012844` Specify quantization and distillation support: GAIL
+- [ ] `MS-ARCH-REG-012845` Specify architecture search dimensions and constraints: GAIL
+- [ ] `MS-ARCH-REG-012846` Verify portable export and runtime parity: GAIL
+- [ ] `MS-ARCH-REG-012847` Package architecture-specific deployment metadata: GAIL
+- [ ] `MS-ARCH-REG-012848` Analyze accelerator target compatibility: GAIL
+- [ ] `MS-ARCH-REG-012849` Verify numerical and gradient behavior: GAIL
+- [ ] `MS-ARCH-REG-012850` Specify model-family qualification policy: GAIL
+- [ ] `MS-ARCH-TGT-014365` Analyze architecture compatibility: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014366` Verify target quantization: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014367` Verify target compilation or delegate preparation: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014368` Verify host functional execution: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014369` Verify physical hardware execution: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014370` Verify hardware performance: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014371` Complete production qualification: GAIL on LiteRT
+- [ ] `MS-ARCH-TGT-014372` Analyze architecture compatibility: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014373` Verify target quantization: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014374` Verify target compilation or delegate preparation: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014375` Verify host functional execution: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014376` Verify physical hardware execution: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014377` Verify hardware performance: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014378` Complete production qualification: GAIL on TensorRT
+- [ ] `MS-ARCH-TGT-014379` Analyze architecture compatibility: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014380` Verify target quantization: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014381` Verify target compilation or delegate preparation: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014382` Verify host functional execution: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014383` Verify physical hardware execution: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014384` Verify hardware performance: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014385` Complete production qualification: GAIL on Hailo
+- [ ] `MS-ARCH-TGT-014386` Analyze architecture compatibility: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014387` Verify target quantization: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014388` Verify target compilation or delegate preparation: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014389` Verify host functional execution: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014390` Verify physical hardware execution: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014391` Verify hardware performance: GAIL on Modalix
+- [ ] `MS-ARCH-TGT-014392` Complete production qualification: GAIL on Modalix
+
+## CQL (`ms.arch.21.cql`)
+
+Suggested source: d3rlpy · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012851` Resolve and pin the upstream implementation: CQL
+- [ ] `MS-ARCH-REG-012852` Verify implementation code license: CQL
+- [ ] `MS-ARCH-REG-012853` Curate a license-compliant reference source snapshot: CQL
+- [ ] `MS-ARCH-REG-012854` Verify pretrained-weight terms separately: CQL
+- [ ] `MS-ARCH-REG-012855` Resolve the research paper and rights record: CQL
+- [ ] `MS-ARCH-REG-012856` Inspect implementation, dependencies, and mathematical operations: CQL
+- [ ] `MS-ARCH-REG-012857` Lock isolated architecture dependencies: CQL
+- [ ] `MS-ARCH-REG-012858` Specify input, output, and shape contracts: CQL
+- [ ] `MS-ARCH-REG-012859` Define supported variants and configuration schema: CQL
+- [ ] `MS-ARCH-REG-012860` Verify config validation and model construction: CQL
+- [ ] `MS-ARCH-REG-012861` Validate shape, parameter, compute, and memory estimates: CQL
+- [ ] `MS-ARCH-REG-012862` Specify modality, dataset, preprocessing, and postprocessing: CQL
+- [ ] `MS-ARCH-REG-012863` Build a deterministic architecture data fixture: CQL
+- [ ] `MS-ARCH-REG-012864` Specify training, losses, metrics, and reproducibility: CQL
+- [ ] `MS-ARCH-REG-012865` Run a minimal training and evaluation workflow: CQL
+- [ ] `MS-ARCH-REG-012866` Specify pretrained loading and checkpoint conversion: CQL
+- [ ] `MS-ARCH-REG-012867` Verify checkpoint round-trip and training resume: CQL
+- [ ] `MS-ARCH-REG-012868` Specify surgery and pruning support: CQL
+- [ ] `MS-ARCH-REG-012869` Specify quantization and distillation support: CQL
+- [ ] `MS-ARCH-REG-012870` Specify architecture search dimensions and constraints: CQL
+- [ ] `MS-ARCH-REG-012871` Verify portable export and runtime parity: CQL
+- [ ] `MS-ARCH-REG-012872` Package architecture-specific deployment metadata: CQL
+- [ ] `MS-ARCH-REG-012873` Analyze accelerator target compatibility: CQL
+- [ ] `MS-ARCH-REG-012874` Verify numerical and gradient behavior: CQL
+- [ ] `MS-ARCH-REG-012875` Specify model-family qualification policy: CQL
+- [ ] `MS-ARCH-TGT-014393` Analyze architecture compatibility: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014394` Verify target quantization: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014395` Verify target compilation or delegate preparation: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014396` Verify host functional execution: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014397` Verify physical hardware execution: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014398` Verify hardware performance: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014399` Complete production qualification: CQL on LiteRT
+- [ ] `MS-ARCH-TGT-014400` Analyze architecture compatibility: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014401` Verify target quantization: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014402` Verify target compilation or delegate preparation: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014403` Verify host functional execution: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014404` Verify physical hardware execution: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014405` Verify hardware performance: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014406` Complete production qualification: CQL on TensorRT
+- [ ] `MS-ARCH-TGT-014407` Analyze architecture compatibility: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014408` Verify target quantization: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014409` Verify target compilation or delegate preparation: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014410` Verify host functional execution: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014411` Verify physical hardware execution: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014412` Verify hardware performance: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014413` Complete production qualification: CQL on Hailo
+- [ ] `MS-ARCH-TGT-014414` Analyze architecture compatibility: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014415` Verify target quantization: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014416` Verify target compilation or delegate preparation: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014417` Verify host functional execution: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014418` Verify physical hardware execution: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014419` Verify hardware performance: CQL on Modalix
+- [ ] `MS-ARCH-TGT-014420` Complete production qualification: CQL on Modalix
+
+## IQL (`ms.arch.21.iql`)
+
+Suggested source: d3rlpy · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012876` Resolve and pin the upstream implementation: IQL
+- [ ] `MS-ARCH-REG-012877` Verify implementation code license: IQL
+- [ ] `MS-ARCH-REG-012878` Curate a license-compliant reference source snapshot: IQL
+- [ ] `MS-ARCH-REG-012879` Verify pretrained-weight terms separately: IQL
+- [ ] `MS-ARCH-REG-012880` Resolve the research paper and rights record: IQL
+- [ ] `MS-ARCH-REG-012881` Inspect implementation, dependencies, and mathematical operations: IQL
+- [ ] `MS-ARCH-REG-012882` Lock isolated architecture dependencies: IQL
+- [ ] `MS-ARCH-REG-012883` Specify input, output, and shape contracts: IQL
+- [ ] `MS-ARCH-REG-012884` Define supported variants and configuration schema: IQL
+- [ ] `MS-ARCH-REG-012885` Verify config validation and model construction: IQL
+- [ ] `MS-ARCH-REG-012886` Validate shape, parameter, compute, and memory estimates: IQL
+- [ ] `MS-ARCH-REG-012887` Specify modality, dataset, preprocessing, and postprocessing: IQL
+- [ ] `MS-ARCH-REG-012888` Build a deterministic architecture data fixture: IQL
+- [ ] `MS-ARCH-REG-012889` Specify training, losses, metrics, and reproducibility: IQL
+- [ ] `MS-ARCH-REG-012890` Run a minimal training and evaluation workflow: IQL
+- [ ] `MS-ARCH-REG-012891` Specify pretrained loading and checkpoint conversion: IQL
+- [ ] `MS-ARCH-REG-012892` Verify checkpoint round-trip and training resume: IQL
+- [ ] `MS-ARCH-REG-012893` Specify surgery and pruning support: IQL
+- [ ] `MS-ARCH-REG-012894` Specify quantization and distillation support: IQL
+- [ ] `MS-ARCH-REG-012895` Specify architecture search dimensions and constraints: IQL
+- [ ] `MS-ARCH-REG-012896` Verify portable export and runtime parity: IQL
+- [ ] `MS-ARCH-REG-012897` Package architecture-specific deployment metadata: IQL
+- [ ] `MS-ARCH-REG-012898` Analyze accelerator target compatibility: IQL
+- [ ] `MS-ARCH-REG-012899` Verify numerical and gradient behavior: IQL
+- [ ] `MS-ARCH-REG-012900` Specify model-family qualification policy: IQL
+- [ ] `MS-ARCH-TGT-014421` Analyze architecture compatibility: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014422` Verify target quantization: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014423` Verify target compilation or delegate preparation: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014424` Verify host functional execution: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014425` Verify physical hardware execution: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014426` Verify hardware performance: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014427` Complete production qualification: IQL on LiteRT
+- [ ] `MS-ARCH-TGT-014428` Analyze architecture compatibility: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014429` Verify target quantization: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014430` Verify target compilation or delegate preparation: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014431` Verify host functional execution: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014432` Verify physical hardware execution: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014433` Verify hardware performance: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014434` Complete production qualification: IQL on TensorRT
+- [ ] `MS-ARCH-TGT-014435` Analyze architecture compatibility: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014436` Verify target quantization: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014437` Verify target compilation or delegate preparation: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014438` Verify host functional execution: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014439` Verify physical hardware execution: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014440` Verify hardware performance: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014441` Complete production qualification: IQL on Hailo
+- [ ] `MS-ARCH-TGT-014442` Analyze architecture compatibility: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014443` Verify target quantization: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014444` Verify target compilation or delegate preparation: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014445` Verify host functional execution: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014446` Verify physical hardware execution: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014447` Verify hardware performance: IQL on Modalix
+- [ ] `MS-ARCH-TGT-014448` Complete production qualification: IQL on Modalix
+
+## Diffusion Policy (`ms.arch.21.diffusion-policy`)
+
+Suggested source: Official Diffusion Policy · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012901` Resolve and pin the upstream implementation: Diffusion Policy
+- [ ] `MS-ARCH-REG-012902` Verify implementation code license: Diffusion Policy
+- [ ] `MS-ARCH-REG-012903` Curate a license-compliant reference source snapshot: Diffusion Policy
+- [ ] `MS-ARCH-REG-012904` Verify pretrained-weight terms separately: Diffusion Policy
+- [ ] `MS-ARCH-REG-012905` Resolve the research paper and rights record: Diffusion Policy
+- [ ] `MS-ARCH-REG-012906` Inspect implementation, dependencies, and mathematical operations: Diffusion Policy
+- [ ] `MS-ARCH-REG-012907` Lock isolated architecture dependencies: Diffusion Policy
+- [ ] `MS-ARCH-REG-012908` Specify input, output, and shape contracts: Diffusion Policy
+- [ ] `MS-ARCH-REG-012909` Define supported variants and configuration schema: Diffusion Policy
+- [ ] `MS-ARCH-REG-012910` Verify config validation and model construction: Diffusion Policy
+- [ ] `MS-ARCH-REG-012911` Validate shape, parameter, compute, and memory estimates: Diffusion Policy
+- [ ] `MS-ARCH-REG-012912` Specify modality, dataset, preprocessing, and postprocessing: Diffusion Policy
+- [ ] `MS-ARCH-REG-012913` Build a deterministic architecture data fixture: Diffusion Policy
+- [ ] `MS-ARCH-REG-012914` Specify training, losses, metrics, and reproducibility: Diffusion Policy
+- [ ] `MS-ARCH-REG-012915` Run a minimal training and evaluation workflow: Diffusion Policy
+- [ ] `MS-ARCH-REG-012916` Specify pretrained loading and checkpoint conversion: Diffusion Policy
+- [ ] `MS-ARCH-REG-012917` Verify checkpoint round-trip and training resume: Diffusion Policy
+- [ ] `MS-ARCH-REG-012918` Specify surgery and pruning support: Diffusion Policy
+- [ ] `MS-ARCH-REG-012919` Specify quantization and distillation support: Diffusion Policy
+- [ ] `MS-ARCH-REG-012920` Specify architecture search dimensions and constraints: Diffusion Policy
+- [ ] `MS-ARCH-REG-012921` Verify portable export and runtime parity: Diffusion Policy
+- [ ] `MS-ARCH-REG-012922` Package architecture-specific deployment metadata: Diffusion Policy
+- [ ] `MS-ARCH-REG-012923` Analyze accelerator target compatibility: Diffusion Policy
+- [ ] `MS-ARCH-REG-012924` Verify numerical and gradient behavior: Diffusion Policy
+- [ ] `MS-ARCH-REG-012925` Specify model-family qualification policy: Diffusion Policy
+- [ ] `MS-ARCH-TGT-014449` Analyze architecture compatibility: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014450` Verify target quantization: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014451` Verify target compilation or delegate preparation: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014452` Verify host functional execution: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014453` Verify physical hardware execution: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014454` Verify hardware performance: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014455` Complete production qualification: Diffusion Policy on LiteRT
+- [ ] `MS-ARCH-TGT-014456` Analyze architecture compatibility: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014457` Verify target quantization: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014458` Verify target compilation or delegate preparation: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014459` Verify host functional execution: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014460` Verify physical hardware execution: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014461` Verify hardware performance: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014462` Complete production qualification: Diffusion Policy on TensorRT
+- [ ] `MS-ARCH-TGT-014463` Analyze architecture compatibility: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014464` Verify target quantization: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014465` Verify target compilation or delegate preparation: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014466` Verify host functional execution: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014467` Verify physical hardware execution: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014468` Verify hardware performance: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014469` Complete production qualification: Diffusion Policy on Hailo
+- [ ] `MS-ARCH-TGT-014470` Analyze architecture compatibility: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014471` Verify target quantization: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014472` Verify target compilation or delegate preparation: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014473` Verify host functional execution: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014474` Verify physical hardware execution: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014475` Verify hardware performance: Diffusion Policy on Modalix
+- [ ] `MS-ARCH-TGT-014476` Complete production qualification: Diffusion Policy on Modalix
+
+## Action Chunking Transformer (`ms.arch.21.action-chunking-transformer`)
+
+Suggested source: LeRobot · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-012926` Resolve and pin the upstream implementation: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012927` Verify implementation code license: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012928` Curate a license-compliant reference source snapshot: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012929` Verify pretrained-weight terms separately: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012930` Resolve the research paper and rights record: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012931` Inspect implementation, dependencies, and mathematical operations: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012932` Lock isolated architecture dependencies: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012933` Specify input, output, and shape contracts: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012934` Define supported variants and configuration schema: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012935` Verify config validation and model construction: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012936` Validate shape, parameter, compute, and memory estimates: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012937` Specify modality, dataset, preprocessing, and postprocessing: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012938` Build a deterministic architecture data fixture: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012939` Specify training, losses, metrics, and reproducibility: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012940` Run a minimal training and evaluation workflow: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012941` Specify pretrained loading and checkpoint conversion: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012942` Verify checkpoint round-trip and training resume: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012943` Specify surgery and pruning support: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012944` Specify quantization and distillation support: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012945` Specify architecture search dimensions and constraints: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012946` Verify portable export and runtime parity: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012947` Package architecture-specific deployment metadata: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012948` Analyze accelerator target compatibility: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012949` Verify numerical and gradient behavior: Action Chunking Transformer
+- [ ] `MS-ARCH-REG-012950` Specify model-family qualification policy: Action Chunking Transformer
+- [ ] `MS-ARCH-TGT-014477` Analyze architecture compatibility: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014478` Verify target quantization: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014479` Verify target compilation or delegate preparation: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014480` Verify host functional execution: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014481` Verify physical hardware execution: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014482` Verify hardware performance: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014483` Complete production qualification: Action Chunking Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-014484` Analyze architecture compatibility: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014485` Verify target quantization: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014486` Verify target compilation or delegate preparation: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014487` Verify host functional execution: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014488` Verify physical hardware execution: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014489` Verify hardware performance: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014490` Complete production qualification: Action Chunking Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-014491` Analyze architecture compatibility: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014492` Verify target quantization: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014493` Verify target compilation or delegate preparation: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014494` Verify host functional execution: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014495` Verify physical hardware execution: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014496` Verify hardware performance: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014497` Complete production qualification: Action Chunking Transformer on Hailo
+- [ ] `MS-ARCH-TGT-014498` Analyze architecture compatibility: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014499` Verify target quantization: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014500` Verify target compilation or delegate preparation: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014501` Verify host functional execution: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014502` Verify physical hardware execution: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014503` Verify hardware performance: Action Chunking Transformer on Modalix
+- [ ] `MS-ARCH-TGT-014504` Complete production qualification: Action Chunking Transformer on Modalix
+
+## VQ-BeT (`ms.arch.21.vq-bet`)
+
+Suggested source: Official VQ-BeT · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012951` Resolve and pin the upstream implementation: VQ-BeT
+- [ ] `MS-ARCH-REG-012952` Verify implementation code license: VQ-BeT
+- [ ] `MS-ARCH-REG-012953` Curate a license-compliant reference source snapshot: VQ-BeT
+- [ ] `MS-ARCH-REG-012954` Verify pretrained-weight terms separately: VQ-BeT
+- [ ] `MS-ARCH-REG-012955` Resolve the research paper and rights record: VQ-BeT
+- [ ] `MS-ARCH-REG-012956` Inspect implementation, dependencies, and mathematical operations: VQ-BeT
+- [ ] `MS-ARCH-REG-012957` Lock isolated architecture dependencies: VQ-BeT
+- [ ] `MS-ARCH-REG-012958` Specify input, output, and shape contracts: VQ-BeT
+- [ ] `MS-ARCH-REG-012959` Define supported variants and configuration schema: VQ-BeT
+- [ ] `MS-ARCH-REG-012960` Verify config validation and model construction: VQ-BeT
+- [ ] `MS-ARCH-REG-012961` Validate shape, parameter, compute, and memory estimates: VQ-BeT
+- [ ] `MS-ARCH-REG-012962` Specify modality, dataset, preprocessing, and postprocessing: VQ-BeT
+- [ ] `MS-ARCH-REG-012963` Build a deterministic architecture data fixture: VQ-BeT
+- [ ] `MS-ARCH-REG-012964` Specify training, losses, metrics, and reproducibility: VQ-BeT
+- [ ] `MS-ARCH-REG-012965` Run a minimal training and evaluation workflow: VQ-BeT
+- [ ] `MS-ARCH-REG-012966` Specify pretrained loading and checkpoint conversion: VQ-BeT
+- [ ] `MS-ARCH-REG-012967` Verify checkpoint round-trip and training resume: VQ-BeT
+- [ ] `MS-ARCH-REG-012968` Specify surgery and pruning support: VQ-BeT
+- [ ] `MS-ARCH-REG-012969` Specify quantization and distillation support: VQ-BeT
+- [ ] `MS-ARCH-REG-012970` Specify architecture search dimensions and constraints: VQ-BeT
+- [ ] `MS-ARCH-REG-012971` Verify portable export and runtime parity: VQ-BeT
+- [ ] `MS-ARCH-REG-012972` Package architecture-specific deployment metadata: VQ-BeT
+- [ ] `MS-ARCH-REG-012973` Analyze accelerator target compatibility: VQ-BeT
+- [ ] `MS-ARCH-REG-012974` Verify numerical and gradient behavior: VQ-BeT
+- [ ] `MS-ARCH-REG-012975` Specify model-family qualification policy: VQ-BeT
+- [ ] `MS-ARCH-TGT-014505` Analyze architecture compatibility: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014506` Verify target quantization: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014507` Verify target compilation or delegate preparation: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014508` Verify host functional execution: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014509` Verify physical hardware execution: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014510` Verify hardware performance: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014511` Complete production qualification: VQ-BeT on LiteRT
+- [ ] `MS-ARCH-TGT-014512` Analyze architecture compatibility: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014513` Verify target quantization: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014514` Verify target compilation or delegate preparation: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014515` Verify host functional execution: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014516` Verify physical hardware execution: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014517` Verify hardware performance: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014518` Complete production qualification: VQ-BeT on TensorRT
+- [ ] `MS-ARCH-TGT-014519` Analyze architecture compatibility: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014520` Verify target quantization: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014521` Verify target compilation or delegate preparation: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014522` Verify host functional execution: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014523` Verify physical hardware execution: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014524` Verify hardware performance: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014525` Complete production qualification: VQ-BeT on Hailo
+- [ ] `MS-ARCH-TGT-014526` Analyze architecture compatibility: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014527` Verify target quantization: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014528` Verify target compilation or delegate preparation: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014529` Verify host functional execution: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014530` Verify physical hardware execution: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014531` Verify hardware performance: VQ-BeT on Modalix
+- [ ] `MS-ARCH-TGT-014532` Complete production qualification: VQ-BeT on Modalix
+
+## OpenVLA (`ms.arch.21.openvla`)
+
+Suggested source: Official OpenVLA · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-012976` Resolve and pin the upstream implementation: OpenVLA
+- [ ] `MS-ARCH-REG-012977` Verify implementation code license: OpenVLA
+- [ ] `MS-ARCH-REG-012978` Curate a license-compliant reference source snapshot: OpenVLA
+- [ ] `MS-ARCH-REG-012979` Verify pretrained-weight terms separately: OpenVLA
+- [ ] `MS-ARCH-REG-012980` Resolve the research paper and rights record: OpenVLA
+- [ ] `MS-ARCH-REG-012981` Inspect implementation, dependencies, and mathematical operations: OpenVLA
+- [ ] `MS-ARCH-REG-012982` Lock isolated architecture dependencies: OpenVLA
+- [ ] `MS-ARCH-REG-012983` Specify input, output, and shape contracts: OpenVLA
+- [ ] `MS-ARCH-REG-012984` Define supported variants and configuration schema: OpenVLA
+- [ ] `MS-ARCH-REG-012985` Verify config validation and model construction: OpenVLA
+- [ ] `MS-ARCH-REG-012986` Validate shape, parameter, compute, and memory estimates: OpenVLA
+- [ ] `MS-ARCH-REG-012987` Specify modality, dataset, preprocessing, and postprocessing: OpenVLA
+- [ ] `MS-ARCH-REG-012988` Build a deterministic architecture data fixture: OpenVLA
+- [ ] `MS-ARCH-REG-012989` Specify training, losses, metrics, and reproducibility: OpenVLA
+- [ ] `MS-ARCH-REG-012990` Run a minimal training and evaluation workflow: OpenVLA
+- [ ] `MS-ARCH-REG-012991` Specify pretrained loading and checkpoint conversion: OpenVLA
+- [ ] `MS-ARCH-REG-012992` Verify checkpoint round-trip and training resume: OpenVLA
+- [ ] `MS-ARCH-REG-012993` Specify surgery and pruning support: OpenVLA
+- [ ] `MS-ARCH-REG-012994` Specify quantization and distillation support: OpenVLA
+- [ ] `MS-ARCH-REG-012995` Specify architecture search dimensions and constraints: OpenVLA
+- [ ] `MS-ARCH-REG-012996` Verify portable export and runtime parity: OpenVLA
+- [ ] `MS-ARCH-REG-012997` Package architecture-specific deployment metadata: OpenVLA
+- [ ] `MS-ARCH-REG-012998` Analyze accelerator target compatibility: OpenVLA
+- [ ] `MS-ARCH-REG-012999` Verify numerical and gradient behavior: OpenVLA
+- [ ] `MS-ARCH-REG-013000` Specify model-family qualification policy: OpenVLA
+- [ ] `MS-ARCH-TGT-014533` Analyze architecture compatibility: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014534` Verify target quantization: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014535` Verify target compilation or delegate preparation: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014536` Verify host functional execution: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014537` Verify physical hardware execution: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014538` Verify hardware performance: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014539` Complete production qualification: OpenVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014540` Analyze architecture compatibility: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014541` Verify target quantization: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014542` Verify target compilation or delegate preparation: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014543` Verify host functional execution: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014544` Verify physical hardware execution: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014545` Verify hardware performance: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014546` Complete production qualification: OpenVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014547` Analyze architecture compatibility: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014548` Verify target quantization: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014549` Verify target compilation or delegate preparation: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014550` Verify host functional execution: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014551` Verify physical hardware execution: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014552` Verify hardware performance: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014553` Complete production qualification: OpenVLA on Hailo
+- [ ] `MS-ARCH-TGT-014554` Analyze architecture compatibility: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014555` Verify target quantization: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014556` Verify target compilation or delegate preparation: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014557` Verify host functional execution: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014558` Verify physical hardware execution: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014559` Verify hardware performance: OpenVLA on Modalix
+- [ ] `MS-ARCH-TGT-014560` Complete production qualification: OpenVLA on Modalix
+
+## Pi0/Pi0.5 (`ms.arch.21.pi0-pi0-5`)
+
+Suggested source: LeRobot · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-013001` Resolve and pin the upstream implementation: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013002` Verify implementation code license: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013003` Curate a license-compliant reference source snapshot: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013004` Verify pretrained-weight terms separately: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013005` Resolve the research paper and rights record: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013006` Inspect implementation, dependencies, and mathematical operations: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013007` Lock isolated architecture dependencies: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013008` Specify input, output, and shape contracts: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013009` Define supported variants and configuration schema: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013010` Verify config validation and model construction: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013011` Validate shape, parameter, compute, and memory estimates: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013012` Specify modality, dataset, preprocessing, and postprocessing: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013013` Build a deterministic architecture data fixture: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013014` Specify training, losses, metrics, and reproducibility: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013015` Run a minimal training and evaluation workflow: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013016` Specify pretrained loading and checkpoint conversion: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013017` Verify checkpoint round-trip and training resume: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013018` Specify surgery and pruning support: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013019` Specify quantization and distillation support: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013020` Specify architecture search dimensions and constraints: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013021` Verify portable export and runtime parity: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013022` Package architecture-specific deployment metadata: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013023` Analyze accelerator target compatibility: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013024` Verify numerical and gradient behavior: Pi0/Pi0.5
+- [ ] `MS-ARCH-REG-013025` Specify model-family qualification policy: Pi0/Pi0.5
+- [ ] `MS-ARCH-TGT-014561` Analyze architecture compatibility: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014562` Verify target quantization: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014563` Verify target compilation or delegate preparation: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014564` Verify host functional execution: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014565` Verify physical hardware execution: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014566` Verify hardware performance: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014567` Complete production qualification: Pi0/Pi0.5 on LiteRT
+- [ ] `MS-ARCH-TGT-014568` Analyze architecture compatibility: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014569` Verify target quantization: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014570` Verify target compilation or delegate preparation: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014571` Verify host functional execution: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014572` Verify physical hardware execution: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014573` Verify hardware performance: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014574` Complete production qualification: Pi0/Pi0.5 on TensorRT
+- [ ] `MS-ARCH-TGT-014575` Analyze architecture compatibility: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014576` Verify target quantization: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014577` Verify target compilation or delegate preparation: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014578` Verify host functional execution: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014579` Verify physical hardware execution: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014580` Verify hardware performance: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014581` Complete production qualification: Pi0/Pi0.5 on Hailo
+- [ ] `MS-ARCH-TGT-014582` Analyze architecture compatibility: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014583` Verify target quantization: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014584` Verify target compilation or delegate preparation: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014585` Verify host functional execution: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014586` Verify physical hardware execution: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014587` Verify hardware performance: Pi0/Pi0.5 on Modalix
+- [ ] `MS-ARCH-TGT-014588` Complete production qualification: Pi0/Pi0.5 on Modalix
+
+## SmolVLA (`ms.arch.21.smolvla`)
+
+Suggested source: LeRobot · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-013026` Resolve and pin the upstream implementation: SmolVLA
+- [ ] `MS-ARCH-REG-013027` Verify implementation code license: SmolVLA
+- [ ] `MS-ARCH-REG-013028` Curate a license-compliant reference source snapshot: SmolVLA
+- [ ] `MS-ARCH-REG-013029` Verify pretrained-weight terms separately: SmolVLA
+- [ ] `MS-ARCH-REG-013030` Resolve the research paper and rights record: SmolVLA
+- [ ] `MS-ARCH-REG-013031` Inspect implementation, dependencies, and mathematical operations: SmolVLA
+- [ ] `MS-ARCH-REG-013032` Lock isolated architecture dependencies: SmolVLA
+- [ ] `MS-ARCH-REG-013033` Specify input, output, and shape contracts: SmolVLA
+- [ ] `MS-ARCH-REG-013034` Define supported variants and configuration schema: SmolVLA
+- [ ] `MS-ARCH-REG-013035` Verify config validation and model construction: SmolVLA
+- [ ] `MS-ARCH-REG-013036` Validate shape, parameter, compute, and memory estimates: SmolVLA
+- [ ] `MS-ARCH-REG-013037` Specify modality, dataset, preprocessing, and postprocessing: SmolVLA
+- [ ] `MS-ARCH-REG-013038` Build a deterministic architecture data fixture: SmolVLA
+- [ ] `MS-ARCH-REG-013039` Specify training, losses, metrics, and reproducibility: SmolVLA
+- [ ] `MS-ARCH-REG-013040` Run a minimal training and evaluation workflow: SmolVLA
+- [ ] `MS-ARCH-REG-013041` Specify pretrained loading and checkpoint conversion: SmolVLA
+- [ ] `MS-ARCH-REG-013042` Verify checkpoint round-trip and training resume: SmolVLA
+- [ ] `MS-ARCH-REG-013043` Specify surgery and pruning support: SmolVLA
+- [ ] `MS-ARCH-REG-013044` Specify quantization and distillation support: SmolVLA
+- [ ] `MS-ARCH-REG-013045` Specify architecture search dimensions and constraints: SmolVLA
+- [ ] `MS-ARCH-REG-013046` Verify portable export and runtime parity: SmolVLA
+- [ ] `MS-ARCH-REG-013047` Package architecture-specific deployment metadata: SmolVLA
+- [ ] `MS-ARCH-REG-013048` Analyze accelerator target compatibility: SmolVLA
+- [ ] `MS-ARCH-REG-013049` Verify numerical and gradient behavior: SmolVLA
+- [ ] `MS-ARCH-REG-013050` Specify model-family qualification policy: SmolVLA
+- [ ] `MS-ARCH-TGT-014589` Analyze architecture compatibility: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014590` Verify target quantization: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014591` Verify target compilation or delegate preparation: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014592` Verify host functional execution: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014593` Verify physical hardware execution: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014594` Verify hardware performance: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014595` Complete production qualification: SmolVLA on LiteRT
+- [ ] `MS-ARCH-TGT-014596` Analyze architecture compatibility: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014597` Verify target quantization: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014598` Verify target compilation or delegate preparation: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014599` Verify host functional execution: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014600` Verify physical hardware execution: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014601` Verify hardware performance: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014602` Complete production qualification: SmolVLA on TensorRT
+- [ ] `MS-ARCH-TGT-014603` Analyze architecture compatibility: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014604` Verify target quantization: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014605` Verify target compilation or delegate preparation: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014606` Verify host functional execution: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014607` Verify physical hardware execution: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014608` Verify hardware performance: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014609` Complete production qualification: SmolVLA on Hailo
+- [ ] `MS-ARCH-TGT-014610` Analyze architecture compatibility: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014611` Verify target quantization: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014612` Verify target compilation or delegate preparation: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014613` Verify host functional execution: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014614` Verify physical hardware execution: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014615` Verify hardware performance: SmolVLA on Modalix
+- [ ] `MS-ARCH-TGT-014616` Complete production qualification: SmolVLA on Modalix

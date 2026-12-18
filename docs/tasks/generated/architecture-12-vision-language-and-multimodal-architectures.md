@@ -1,0 +1,1047 @@
+# Vision-language and multimodal architectures architecture evidence checklist
+
+Generated from `registry/architectures.json` source inventory and canonical task records. Check a task only after attaching evidence.
+
+## CLIP (`ms.arch.12.clip`)
+
+Suggested source: OpenCLIP · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-007626` Resolve and pin the upstream implementation: CLIP
+- [ ] `MS-ARCH-REG-007627` Verify implementation code license: CLIP
+- [ ] `MS-ARCH-REG-007628` Curate a license-compliant reference source snapshot: CLIP
+- [ ] `MS-ARCH-REG-007629` Verify pretrained-weight terms separately: CLIP
+- [ ] `MS-ARCH-REG-007630` Resolve the research paper and rights record: CLIP
+- [ ] `MS-ARCH-REG-007631` Inspect implementation, dependencies, and mathematical operations: CLIP
+- [ ] `MS-ARCH-REG-007632` Lock isolated architecture dependencies: CLIP
+- [ ] `MS-ARCH-REG-007633` Specify input, output, and shape contracts: CLIP
+- [ ] `MS-ARCH-REG-007634` Define supported variants and configuration schema: CLIP
+- [ ] `MS-ARCH-REG-007635` Verify config validation and model construction: CLIP
+- [ ] `MS-ARCH-REG-007636` Validate shape, parameter, compute, and memory estimates: CLIP
+- [ ] `MS-ARCH-REG-007637` Specify modality, dataset, preprocessing, and postprocessing: CLIP
+- [ ] `MS-ARCH-REG-007638` Build a deterministic architecture data fixture: CLIP
+- [ ] `MS-ARCH-REG-007639` Specify training, losses, metrics, and reproducibility: CLIP
+- [ ] `MS-ARCH-REG-007640` Run a minimal training and evaluation workflow: CLIP
+- [ ] `MS-ARCH-REG-007641` Specify pretrained loading and checkpoint conversion: CLIP
+- [ ] `MS-ARCH-REG-007642` Verify checkpoint round-trip and training resume: CLIP
+- [ ] `MS-ARCH-REG-007643` Specify surgery and pruning support: CLIP
+- [ ] `MS-ARCH-REG-007644` Specify quantization and distillation support: CLIP
+- [ ] `MS-ARCH-REG-007645` Specify architecture search dimensions and constraints: CLIP
+- [ ] `MS-ARCH-REG-007646` Verify portable export and runtime parity: CLIP
+- [ ] `MS-ARCH-REG-007647` Package architecture-specific deployment metadata: CLIP
+- [ ] `MS-ARCH-REG-007648` Analyze accelerator target compatibility: CLIP
+- [ ] `MS-ARCH-REG-007649` Verify numerical and gradient behavior: CLIP
+- [ ] `MS-ARCH-REG-007650` Specify model-family qualification policy: CLIP
+- [ ] `MS-ARCH-TGT-008541` Analyze architecture compatibility: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008542` Verify target quantization: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008543` Verify target compilation or delegate preparation: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008544` Verify host functional execution: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008545` Verify physical hardware execution: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008546` Verify hardware performance: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008547` Complete production qualification: CLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008548` Analyze architecture compatibility: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008549` Verify target quantization: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008550` Verify target compilation or delegate preparation: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008551` Verify host functional execution: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008552` Verify physical hardware execution: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008553` Verify hardware performance: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008554` Complete production qualification: CLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008555` Analyze architecture compatibility: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008556` Verify target quantization: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008557` Verify target compilation or delegate preparation: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008558` Verify host functional execution: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008559` Verify physical hardware execution: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008560` Verify hardware performance: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008561` Complete production qualification: CLIP on Hailo
+- [ ] `MS-ARCH-TGT-008562` Analyze architecture compatibility: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008563` Verify target quantization: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008564` Verify target compilation or delegate preparation: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008565` Verify host functional execution: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008566` Verify physical hardware execution: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008567` Verify hardware performance: CLIP on Modalix
+- [ ] `MS-ARCH-TGT-008568` Complete production qualification: CLIP on Modalix
+
+## SigLIP (`ms.arch.12.siglip`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007651` Resolve and pin the upstream implementation: SigLIP
+- [ ] `MS-ARCH-REG-007652` Verify implementation code license: SigLIP
+- [ ] `MS-ARCH-REG-007653` Curate a license-compliant reference source snapshot: SigLIP
+- [ ] `MS-ARCH-REG-007654` Verify pretrained-weight terms separately: SigLIP
+- [ ] `MS-ARCH-REG-007655` Resolve the research paper and rights record: SigLIP
+- [ ] `MS-ARCH-REG-007656` Inspect implementation, dependencies, and mathematical operations: SigLIP
+- [ ] `MS-ARCH-REG-007657` Lock isolated architecture dependencies: SigLIP
+- [ ] `MS-ARCH-REG-007658` Specify input, output, and shape contracts: SigLIP
+- [ ] `MS-ARCH-REG-007659` Define supported variants and configuration schema: SigLIP
+- [ ] `MS-ARCH-REG-007660` Verify config validation and model construction: SigLIP
+- [ ] `MS-ARCH-REG-007661` Validate shape, parameter, compute, and memory estimates: SigLIP
+- [ ] `MS-ARCH-REG-007662` Specify modality, dataset, preprocessing, and postprocessing: SigLIP
+- [ ] `MS-ARCH-REG-007663` Build a deterministic architecture data fixture: SigLIP
+- [ ] `MS-ARCH-REG-007664` Specify training, losses, metrics, and reproducibility: SigLIP
+- [ ] `MS-ARCH-REG-007665` Run a minimal training and evaluation workflow: SigLIP
+- [ ] `MS-ARCH-REG-007666` Specify pretrained loading and checkpoint conversion: SigLIP
+- [ ] `MS-ARCH-REG-007667` Verify checkpoint round-trip and training resume: SigLIP
+- [ ] `MS-ARCH-REG-007668` Specify surgery and pruning support: SigLIP
+- [ ] `MS-ARCH-REG-007669` Specify quantization and distillation support: SigLIP
+- [ ] `MS-ARCH-REG-007670` Specify architecture search dimensions and constraints: SigLIP
+- [ ] `MS-ARCH-REG-007671` Verify portable export and runtime parity: SigLIP
+- [ ] `MS-ARCH-REG-007672` Package architecture-specific deployment metadata: SigLIP
+- [ ] `MS-ARCH-REG-007673` Analyze accelerator target compatibility: SigLIP
+- [ ] `MS-ARCH-REG-007674` Verify numerical and gradient behavior: SigLIP
+- [ ] `MS-ARCH-REG-007675` Specify model-family qualification policy: SigLIP
+- [ ] `MS-ARCH-TGT-008569` Analyze architecture compatibility: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008570` Verify target quantization: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008571` Verify target compilation or delegate preparation: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008572` Verify host functional execution: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008573` Verify physical hardware execution: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008574` Verify hardware performance: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008575` Complete production qualification: SigLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008576` Analyze architecture compatibility: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008577` Verify target quantization: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008578` Verify target compilation or delegate preparation: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008579` Verify host functional execution: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008580` Verify physical hardware execution: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008581` Verify hardware performance: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008582` Complete production qualification: SigLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008583` Analyze architecture compatibility: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008584` Verify target quantization: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008585` Verify target compilation or delegate preparation: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008586` Verify host functional execution: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008587` Verify physical hardware execution: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008588` Verify hardware performance: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008589` Complete production qualification: SigLIP on Hailo
+- [ ] `MS-ARCH-TGT-008590` Analyze architecture compatibility: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008591` Verify target quantization: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008592` Verify target compilation or delegate preparation: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008593` Verify host functional execution: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008594` Verify physical hardware execution: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008595` Verify hardware performance: SigLIP on Modalix
+- [ ] `MS-ARCH-TGT-008596` Complete production qualification: SigLIP on Modalix
+
+## BLIP (`ms.arch.12.blip`)
+
+Suggested source: Salesforce LAVIS · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007676` Resolve and pin the upstream implementation: BLIP
+- [ ] `MS-ARCH-REG-007677` Verify implementation code license: BLIP
+- [ ] `MS-ARCH-REG-007678` Curate a license-compliant reference source snapshot: BLIP
+- [ ] `MS-ARCH-REG-007679` Verify pretrained-weight terms separately: BLIP
+- [ ] `MS-ARCH-REG-007680` Resolve the research paper and rights record: BLIP
+- [ ] `MS-ARCH-REG-007681` Inspect implementation, dependencies, and mathematical operations: BLIP
+- [ ] `MS-ARCH-REG-007682` Lock isolated architecture dependencies: BLIP
+- [ ] `MS-ARCH-REG-007683` Specify input, output, and shape contracts: BLIP
+- [ ] `MS-ARCH-REG-007684` Define supported variants and configuration schema: BLIP
+- [ ] `MS-ARCH-REG-007685` Verify config validation and model construction: BLIP
+- [ ] `MS-ARCH-REG-007686` Validate shape, parameter, compute, and memory estimates: BLIP
+- [ ] `MS-ARCH-REG-007687` Specify modality, dataset, preprocessing, and postprocessing: BLIP
+- [ ] `MS-ARCH-REG-007688` Build a deterministic architecture data fixture: BLIP
+- [ ] `MS-ARCH-REG-007689` Specify training, losses, metrics, and reproducibility: BLIP
+- [ ] `MS-ARCH-REG-007690` Run a minimal training and evaluation workflow: BLIP
+- [ ] `MS-ARCH-REG-007691` Specify pretrained loading and checkpoint conversion: BLIP
+- [ ] `MS-ARCH-REG-007692` Verify checkpoint round-trip and training resume: BLIP
+- [ ] `MS-ARCH-REG-007693` Specify surgery and pruning support: BLIP
+- [ ] `MS-ARCH-REG-007694` Specify quantization and distillation support: BLIP
+- [ ] `MS-ARCH-REG-007695` Specify architecture search dimensions and constraints: BLIP
+- [ ] `MS-ARCH-REG-007696` Verify portable export and runtime parity: BLIP
+- [ ] `MS-ARCH-REG-007697` Package architecture-specific deployment metadata: BLIP
+- [ ] `MS-ARCH-REG-007698` Analyze accelerator target compatibility: BLIP
+- [ ] `MS-ARCH-REG-007699` Verify numerical and gradient behavior: BLIP
+- [ ] `MS-ARCH-REG-007700` Specify model-family qualification policy: BLIP
+- [ ] `MS-ARCH-TGT-008597` Analyze architecture compatibility: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008598` Verify target quantization: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008599` Verify target compilation or delegate preparation: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008600` Verify host functional execution: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008601` Verify physical hardware execution: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008602` Verify hardware performance: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008603` Complete production qualification: BLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008604` Analyze architecture compatibility: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008605` Verify target quantization: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008606` Verify target compilation or delegate preparation: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008607` Verify host functional execution: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008608` Verify physical hardware execution: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008609` Verify hardware performance: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008610` Complete production qualification: BLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008611` Analyze architecture compatibility: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008612` Verify target quantization: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008613` Verify target compilation or delegate preparation: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008614` Verify host functional execution: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008615` Verify physical hardware execution: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008616` Verify hardware performance: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008617` Complete production qualification: BLIP on Hailo
+- [ ] `MS-ARCH-TGT-008618` Analyze architecture compatibility: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008619` Verify target quantization: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008620` Verify target compilation or delegate preparation: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008621` Verify host functional execution: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008622` Verify physical hardware execution: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008623` Verify hardware performance: BLIP on Modalix
+- [ ] `MS-ARCH-TGT-008624` Complete production qualification: BLIP on Modalix
+
+## BLIP-2 (`ms.arch.12.blip-2`)
+
+Suggested source: Salesforce LAVIS · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007701` Resolve and pin the upstream implementation: BLIP-2
+- [ ] `MS-ARCH-REG-007702` Verify implementation code license: BLIP-2
+- [ ] `MS-ARCH-REG-007703` Curate a license-compliant reference source snapshot: BLIP-2
+- [ ] `MS-ARCH-REG-007704` Verify pretrained-weight terms separately: BLIP-2
+- [ ] `MS-ARCH-REG-007705` Resolve the research paper and rights record: BLIP-2
+- [ ] `MS-ARCH-REG-007706` Inspect implementation, dependencies, and mathematical operations: BLIP-2
+- [ ] `MS-ARCH-REG-007707` Lock isolated architecture dependencies: BLIP-2
+- [ ] `MS-ARCH-REG-007708` Specify input, output, and shape contracts: BLIP-2
+- [ ] `MS-ARCH-REG-007709` Define supported variants and configuration schema: BLIP-2
+- [ ] `MS-ARCH-REG-007710` Verify config validation and model construction: BLIP-2
+- [ ] `MS-ARCH-REG-007711` Validate shape, parameter, compute, and memory estimates: BLIP-2
+- [ ] `MS-ARCH-REG-007712` Specify modality, dataset, preprocessing, and postprocessing: BLIP-2
+- [ ] `MS-ARCH-REG-007713` Build a deterministic architecture data fixture: BLIP-2
+- [ ] `MS-ARCH-REG-007714` Specify training, losses, metrics, and reproducibility: BLIP-2
+- [ ] `MS-ARCH-REG-007715` Run a minimal training and evaluation workflow: BLIP-2
+- [ ] `MS-ARCH-REG-007716` Specify pretrained loading and checkpoint conversion: BLIP-2
+- [ ] `MS-ARCH-REG-007717` Verify checkpoint round-trip and training resume: BLIP-2
+- [ ] `MS-ARCH-REG-007718` Specify surgery and pruning support: BLIP-2
+- [ ] `MS-ARCH-REG-007719` Specify quantization and distillation support: BLIP-2
+- [ ] `MS-ARCH-REG-007720` Specify architecture search dimensions and constraints: BLIP-2
+- [ ] `MS-ARCH-REG-007721` Verify portable export and runtime parity: BLIP-2
+- [ ] `MS-ARCH-REG-007722` Package architecture-specific deployment metadata: BLIP-2
+- [ ] `MS-ARCH-REG-007723` Analyze accelerator target compatibility: BLIP-2
+- [ ] `MS-ARCH-REG-007724` Verify numerical and gradient behavior: BLIP-2
+- [ ] `MS-ARCH-REG-007725` Specify model-family qualification policy: BLIP-2
+- [ ] `MS-ARCH-TGT-008625` Analyze architecture compatibility: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008626` Verify target quantization: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008627` Verify target compilation or delegate preparation: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008628` Verify host functional execution: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008629` Verify physical hardware execution: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008630` Verify hardware performance: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008631` Complete production qualification: BLIP-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008632` Analyze architecture compatibility: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008633` Verify target quantization: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008634` Verify target compilation or delegate preparation: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008635` Verify host functional execution: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008636` Verify physical hardware execution: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008637` Verify hardware performance: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008638` Complete production qualification: BLIP-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008639` Analyze architecture compatibility: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008640` Verify target quantization: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008641` Verify target compilation or delegate preparation: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008642` Verify host functional execution: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008643` Verify physical hardware execution: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008644` Verify hardware performance: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008645` Complete production qualification: BLIP-2 on Hailo
+- [ ] `MS-ARCH-TGT-008646` Analyze architecture compatibility: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008647` Verify target quantization: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008648` Verify target compilation or delegate preparation: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008649` Verify host functional execution: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008650` Verify physical hardware execution: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008651` Verify hardware performance: BLIP-2 on Modalix
+- [ ] `MS-ARCH-TGT-008652` Complete production qualification: BLIP-2 on Modalix
+
+## InstructBLIP (`ms.arch.12.instructblip`)
+
+Suggested source: Salesforce LAVIS · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007726` Resolve and pin the upstream implementation: InstructBLIP
+- [ ] `MS-ARCH-REG-007727` Verify implementation code license: InstructBLIP
+- [ ] `MS-ARCH-REG-007728` Curate a license-compliant reference source snapshot: InstructBLIP
+- [ ] `MS-ARCH-REG-007729` Verify pretrained-weight terms separately: InstructBLIP
+- [ ] `MS-ARCH-REG-007730` Resolve the research paper and rights record: InstructBLIP
+- [ ] `MS-ARCH-REG-007731` Inspect implementation, dependencies, and mathematical operations: InstructBLIP
+- [ ] `MS-ARCH-REG-007732` Lock isolated architecture dependencies: InstructBLIP
+- [ ] `MS-ARCH-REG-007733` Specify input, output, and shape contracts: InstructBLIP
+- [ ] `MS-ARCH-REG-007734` Define supported variants and configuration schema: InstructBLIP
+- [ ] `MS-ARCH-REG-007735` Verify config validation and model construction: InstructBLIP
+- [ ] `MS-ARCH-REG-007736` Validate shape, parameter, compute, and memory estimates: InstructBLIP
+- [ ] `MS-ARCH-REG-007737` Specify modality, dataset, preprocessing, and postprocessing: InstructBLIP
+- [ ] `MS-ARCH-REG-007738` Build a deterministic architecture data fixture: InstructBLIP
+- [ ] `MS-ARCH-REG-007739` Specify training, losses, metrics, and reproducibility: InstructBLIP
+- [ ] `MS-ARCH-REG-007740` Run a minimal training and evaluation workflow: InstructBLIP
+- [ ] `MS-ARCH-REG-007741` Specify pretrained loading and checkpoint conversion: InstructBLIP
+- [ ] `MS-ARCH-REG-007742` Verify checkpoint round-trip and training resume: InstructBLIP
+- [ ] `MS-ARCH-REG-007743` Specify surgery and pruning support: InstructBLIP
+- [ ] `MS-ARCH-REG-007744` Specify quantization and distillation support: InstructBLIP
+- [ ] `MS-ARCH-REG-007745` Specify architecture search dimensions and constraints: InstructBLIP
+- [ ] `MS-ARCH-REG-007746` Verify portable export and runtime parity: InstructBLIP
+- [ ] `MS-ARCH-REG-007747` Package architecture-specific deployment metadata: InstructBLIP
+- [ ] `MS-ARCH-REG-007748` Analyze accelerator target compatibility: InstructBLIP
+- [ ] `MS-ARCH-REG-007749` Verify numerical and gradient behavior: InstructBLIP
+- [ ] `MS-ARCH-REG-007750` Specify model-family qualification policy: InstructBLIP
+- [ ] `MS-ARCH-TGT-008653` Analyze architecture compatibility: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008654` Verify target quantization: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008655` Verify target compilation or delegate preparation: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008656` Verify host functional execution: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008657` Verify physical hardware execution: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008658` Verify hardware performance: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008659` Complete production qualification: InstructBLIP on LiteRT
+- [ ] `MS-ARCH-TGT-008660` Analyze architecture compatibility: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008661` Verify target quantization: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008662` Verify target compilation or delegate preparation: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008663` Verify host functional execution: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008664` Verify physical hardware execution: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008665` Verify hardware performance: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008666` Complete production qualification: InstructBLIP on TensorRT
+- [ ] `MS-ARCH-TGT-008667` Analyze architecture compatibility: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008668` Verify target quantization: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008669` Verify target compilation or delegate preparation: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008670` Verify host functional execution: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008671` Verify physical hardware execution: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008672` Verify hardware performance: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008673` Complete production qualification: InstructBLIP on Hailo
+- [ ] `MS-ARCH-TGT-008674` Analyze architecture compatibility: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008675` Verify target quantization: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008676` Verify target compilation or delegate preparation: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008677` Verify host functional execution: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008678` Verify physical hardware execution: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008679` Verify hardware performance: InstructBLIP on Modalix
+- [ ] `MS-ARCH-TGT-008680` Complete production qualification: InstructBLIP on Modalix
+
+## LLaVA (`ms.arch.12.llava`)
+
+Suggested source: Official LLaVA · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007751` Resolve and pin the upstream implementation: LLaVA
+- [ ] `MS-ARCH-REG-007752` Verify implementation code license: LLaVA
+- [ ] `MS-ARCH-REG-007753` Curate a license-compliant reference source snapshot: LLaVA
+- [ ] `MS-ARCH-REG-007754` Verify pretrained-weight terms separately: LLaVA
+- [ ] `MS-ARCH-REG-007755` Resolve the research paper and rights record: LLaVA
+- [ ] `MS-ARCH-REG-007756` Inspect implementation, dependencies, and mathematical operations: LLaVA
+- [ ] `MS-ARCH-REG-007757` Lock isolated architecture dependencies: LLaVA
+- [ ] `MS-ARCH-REG-007758` Specify input, output, and shape contracts: LLaVA
+- [ ] `MS-ARCH-REG-007759` Define supported variants and configuration schema: LLaVA
+- [ ] `MS-ARCH-REG-007760` Verify config validation and model construction: LLaVA
+- [ ] `MS-ARCH-REG-007761` Validate shape, parameter, compute, and memory estimates: LLaVA
+- [ ] `MS-ARCH-REG-007762` Specify modality, dataset, preprocessing, and postprocessing: LLaVA
+- [ ] `MS-ARCH-REG-007763` Build a deterministic architecture data fixture: LLaVA
+- [ ] `MS-ARCH-REG-007764` Specify training, losses, metrics, and reproducibility: LLaVA
+- [ ] `MS-ARCH-REG-007765` Run a minimal training and evaluation workflow: LLaVA
+- [ ] `MS-ARCH-REG-007766` Specify pretrained loading and checkpoint conversion: LLaVA
+- [ ] `MS-ARCH-REG-007767` Verify checkpoint round-trip and training resume: LLaVA
+- [ ] `MS-ARCH-REG-007768` Specify surgery and pruning support: LLaVA
+- [ ] `MS-ARCH-REG-007769` Specify quantization and distillation support: LLaVA
+- [ ] `MS-ARCH-REG-007770` Specify architecture search dimensions and constraints: LLaVA
+- [ ] `MS-ARCH-REG-007771` Verify portable export and runtime parity: LLaVA
+- [ ] `MS-ARCH-REG-007772` Package architecture-specific deployment metadata: LLaVA
+- [ ] `MS-ARCH-REG-007773` Analyze accelerator target compatibility: LLaVA
+- [ ] `MS-ARCH-REG-007774` Verify numerical and gradient behavior: LLaVA
+- [ ] `MS-ARCH-REG-007775` Specify model-family qualification policy: LLaVA
+- [ ] `MS-ARCH-TGT-008681` Analyze architecture compatibility: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008682` Verify target quantization: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008683` Verify target compilation or delegate preparation: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008684` Verify host functional execution: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008685` Verify physical hardware execution: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008686` Verify hardware performance: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008687` Complete production qualification: LLaVA on LiteRT
+- [ ] `MS-ARCH-TGT-008688` Analyze architecture compatibility: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008689` Verify target quantization: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008690` Verify target compilation or delegate preparation: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008691` Verify host functional execution: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008692` Verify physical hardware execution: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008693` Verify hardware performance: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008694` Complete production qualification: LLaVA on TensorRT
+- [ ] `MS-ARCH-TGT-008695` Analyze architecture compatibility: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008696` Verify target quantization: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008697` Verify target compilation or delegate preparation: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008698` Verify host functional execution: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008699` Verify physical hardware execution: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008700` Verify hardware performance: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008701` Complete production qualification: LLaVA on Hailo
+- [ ] `MS-ARCH-TGT-008702` Analyze architecture compatibility: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008703` Verify target quantization: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008704` Verify target compilation or delegate preparation: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008705` Verify host functional execution: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008706` Verify physical hardware execution: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008707` Verify hardware performance: LLaVA on Modalix
+- [ ] `MS-ARCH-TGT-008708` Complete production qualification: LLaVA on Modalix
+
+## Qwen-VL family (`ms.arch.12.qwen-vl-family`)
+
+Suggested source: Transformers · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-007776` Resolve and pin the upstream implementation: Qwen-VL family
+- [ ] `MS-ARCH-REG-007777` Verify implementation code license: Qwen-VL family
+- [ ] `MS-ARCH-REG-007778` Curate a license-compliant reference source snapshot: Qwen-VL family
+- [ ] `MS-ARCH-REG-007779` Verify pretrained-weight terms separately: Qwen-VL family
+- [ ] `MS-ARCH-REG-007780` Resolve the research paper and rights record: Qwen-VL family
+- [ ] `MS-ARCH-REG-007781` Inspect implementation, dependencies, and mathematical operations: Qwen-VL family
+- [ ] `MS-ARCH-REG-007782` Lock isolated architecture dependencies: Qwen-VL family
+- [ ] `MS-ARCH-REG-007783` Specify input, output, and shape contracts: Qwen-VL family
+- [ ] `MS-ARCH-REG-007784` Define supported variants and configuration schema: Qwen-VL family
+- [ ] `MS-ARCH-REG-007785` Verify config validation and model construction: Qwen-VL family
+- [ ] `MS-ARCH-REG-007786` Validate shape, parameter, compute, and memory estimates: Qwen-VL family
+- [ ] `MS-ARCH-REG-007787` Specify modality, dataset, preprocessing, and postprocessing: Qwen-VL family
+- [ ] `MS-ARCH-REG-007788` Build a deterministic architecture data fixture: Qwen-VL family
+- [ ] `MS-ARCH-REG-007789` Specify training, losses, metrics, and reproducibility: Qwen-VL family
+- [ ] `MS-ARCH-REG-007790` Run a minimal training and evaluation workflow: Qwen-VL family
+- [ ] `MS-ARCH-REG-007791` Specify pretrained loading and checkpoint conversion: Qwen-VL family
+- [ ] `MS-ARCH-REG-007792` Verify checkpoint round-trip and training resume: Qwen-VL family
+- [ ] `MS-ARCH-REG-007793` Specify surgery and pruning support: Qwen-VL family
+- [ ] `MS-ARCH-REG-007794` Specify quantization and distillation support: Qwen-VL family
+- [ ] `MS-ARCH-REG-007795` Specify architecture search dimensions and constraints: Qwen-VL family
+- [ ] `MS-ARCH-REG-007796` Verify portable export and runtime parity: Qwen-VL family
+- [ ] `MS-ARCH-REG-007797` Package architecture-specific deployment metadata: Qwen-VL family
+- [ ] `MS-ARCH-REG-007798` Analyze accelerator target compatibility: Qwen-VL family
+- [ ] `MS-ARCH-REG-007799` Verify numerical and gradient behavior: Qwen-VL family
+- [ ] `MS-ARCH-REG-007800` Specify model-family qualification policy: Qwen-VL family
+- [ ] `MS-ARCH-TGT-008709` Analyze architecture compatibility: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008710` Verify target quantization: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008711` Verify target compilation or delegate preparation: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008712` Verify host functional execution: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008713` Verify physical hardware execution: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008714` Verify hardware performance: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008715` Complete production qualification: Qwen-VL family on LiteRT
+- [ ] `MS-ARCH-TGT-008716` Analyze architecture compatibility: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008717` Verify target quantization: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008718` Verify target compilation or delegate preparation: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008719` Verify host functional execution: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008720` Verify physical hardware execution: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008721` Verify hardware performance: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008722` Complete production qualification: Qwen-VL family on TensorRT
+- [ ] `MS-ARCH-TGT-008723` Analyze architecture compatibility: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008724` Verify target quantization: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008725` Verify target compilation or delegate preparation: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008726` Verify host functional execution: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008727` Verify physical hardware execution: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008728` Verify hardware performance: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008729` Complete production qualification: Qwen-VL family on Hailo
+- [ ] `MS-ARCH-TGT-008730` Analyze architecture compatibility: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008731` Verify target quantization: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008732` Verify target compilation or delegate preparation: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008733` Verify host functional execution: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008734` Verify physical hardware execution: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008735` Verify hardware performance: Qwen-VL family on Modalix
+- [ ] `MS-ARCH-TGT-008736` Complete production qualification: Qwen-VL family on Modalix
+
+## InternVL (`ms.arch.12.internvl`)
+
+Suggested source: Official InternVL · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007801` Resolve and pin the upstream implementation: InternVL
+- [ ] `MS-ARCH-REG-007802` Verify implementation code license: InternVL
+- [ ] `MS-ARCH-REG-007803` Curate a license-compliant reference source snapshot: InternVL
+- [ ] `MS-ARCH-REG-007804` Verify pretrained-weight terms separately: InternVL
+- [ ] `MS-ARCH-REG-007805` Resolve the research paper and rights record: InternVL
+- [ ] `MS-ARCH-REG-007806` Inspect implementation, dependencies, and mathematical operations: InternVL
+- [ ] `MS-ARCH-REG-007807` Lock isolated architecture dependencies: InternVL
+- [ ] `MS-ARCH-REG-007808` Specify input, output, and shape contracts: InternVL
+- [ ] `MS-ARCH-REG-007809` Define supported variants and configuration schema: InternVL
+- [ ] `MS-ARCH-REG-007810` Verify config validation and model construction: InternVL
+- [ ] `MS-ARCH-REG-007811` Validate shape, parameter, compute, and memory estimates: InternVL
+- [ ] `MS-ARCH-REG-007812` Specify modality, dataset, preprocessing, and postprocessing: InternVL
+- [ ] `MS-ARCH-REG-007813` Build a deterministic architecture data fixture: InternVL
+- [ ] `MS-ARCH-REG-007814` Specify training, losses, metrics, and reproducibility: InternVL
+- [ ] `MS-ARCH-REG-007815` Run a minimal training and evaluation workflow: InternVL
+- [ ] `MS-ARCH-REG-007816` Specify pretrained loading and checkpoint conversion: InternVL
+- [ ] `MS-ARCH-REG-007817` Verify checkpoint round-trip and training resume: InternVL
+- [ ] `MS-ARCH-REG-007818` Specify surgery and pruning support: InternVL
+- [ ] `MS-ARCH-REG-007819` Specify quantization and distillation support: InternVL
+- [ ] `MS-ARCH-REG-007820` Specify architecture search dimensions and constraints: InternVL
+- [ ] `MS-ARCH-REG-007821` Verify portable export and runtime parity: InternVL
+- [ ] `MS-ARCH-REG-007822` Package architecture-specific deployment metadata: InternVL
+- [ ] `MS-ARCH-REG-007823` Analyze accelerator target compatibility: InternVL
+- [ ] `MS-ARCH-REG-007824` Verify numerical and gradient behavior: InternVL
+- [ ] `MS-ARCH-REG-007825` Specify model-family qualification policy: InternVL
+- [ ] `MS-ARCH-TGT-008737` Analyze architecture compatibility: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008738` Verify target quantization: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008739` Verify target compilation or delegate preparation: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008740` Verify host functional execution: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008741` Verify physical hardware execution: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008742` Verify hardware performance: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008743` Complete production qualification: InternVL on LiteRT
+- [ ] `MS-ARCH-TGT-008744` Analyze architecture compatibility: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008745` Verify target quantization: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008746` Verify target compilation or delegate preparation: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008747` Verify host functional execution: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008748` Verify physical hardware execution: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008749` Verify hardware performance: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008750` Complete production qualification: InternVL on TensorRT
+- [ ] `MS-ARCH-TGT-008751` Analyze architecture compatibility: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008752` Verify target quantization: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008753` Verify target compilation or delegate preparation: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008754` Verify host functional execution: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008755` Verify physical hardware execution: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008756` Verify hardware performance: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008757` Complete production qualification: InternVL on Hailo
+- [ ] `MS-ARCH-TGT-008758` Analyze architecture compatibility: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008759` Verify target quantization: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008760` Verify target compilation or delegate preparation: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008761` Verify host functional execution: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008762` Verify physical hardware execution: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008763` Verify hardware performance: InternVL on Modalix
+- [ ] `MS-ARCH-TGT-008764` Complete production qualification: InternVL on Modalix
+
+## Idefics (`ms.arch.12.idefics`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007826` Resolve and pin the upstream implementation: Idefics
+- [ ] `MS-ARCH-REG-007827` Verify implementation code license: Idefics
+- [ ] `MS-ARCH-REG-007828` Curate a license-compliant reference source snapshot: Idefics
+- [ ] `MS-ARCH-REG-007829` Verify pretrained-weight terms separately: Idefics
+- [ ] `MS-ARCH-REG-007830` Resolve the research paper and rights record: Idefics
+- [ ] `MS-ARCH-REG-007831` Inspect implementation, dependencies, and mathematical operations: Idefics
+- [ ] `MS-ARCH-REG-007832` Lock isolated architecture dependencies: Idefics
+- [ ] `MS-ARCH-REG-007833` Specify input, output, and shape contracts: Idefics
+- [ ] `MS-ARCH-REG-007834` Define supported variants and configuration schema: Idefics
+- [ ] `MS-ARCH-REG-007835` Verify config validation and model construction: Idefics
+- [ ] `MS-ARCH-REG-007836` Validate shape, parameter, compute, and memory estimates: Idefics
+- [ ] `MS-ARCH-REG-007837` Specify modality, dataset, preprocessing, and postprocessing: Idefics
+- [ ] `MS-ARCH-REG-007838` Build a deterministic architecture data fixture: Idefics
+- [ ] `MS-ARCH-REG-007839` Specify training, losses, metrics, and reproducibility: Idefics
+- [ ] `MS-ARCH-REG-007840` Run a minimal training and evaluation workflow: Idefics
+- [ ] `MS-ARCH-REG-007841` Specify pretrained loading and checkpoint conversion: Idefics
+- [ ] `MS-ARCH-REG-007842` Verify checkpoint round-trip and training resume: Idefics
+- [ ] `MS-ARCH-REG-007843` Specify surgery and pruning support: Idefics
+- [ ] `MS-ARCH-REG-007844` Specify quantization and distillation support: Idefics
+- [ ] `MS-ARCH-REG-007845` Specify architecture search dimensions and constraints: Idefics
+- [ ] `MS-ARCH-REG-007846` Verify portable export and runtime parity: Idefics
+- [ ] `MS-ARCH-REG-007847` Package architecture-specific deployment metadata: Idefics
+- [ ] `MS-ARCH-REG-007848` Analyze accelerator target compatibility: Idefics
+- [ ] `MS-ARCH-REG-007849` Verify numerical and gradient behavior: Idefics
+- [ ] `MS-ARCH-REG-007850` Specify model-family qualification policy: Idefics
+- [ ] `MS-ARCH-TGT-008765` Analyze architecture compatibility: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008766` Verify target quantization: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008767` Verify target compilation or delegate preparation: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008768` Verify host functional execution: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008769` Verify physical hardware execution: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008770` Verify hardware performance: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008771` Complete production qualification: Idefics on LiteRT
+- [ ] `MS-ARCH-TGT-008772` Analyze architecture compatibility: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008773` Verify target quantization: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008774` Verify target compilation or delegate preparation: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008775` Verify host functional execution: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008776` Verify physical hardware execution: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008777` Verify hardware performance: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008778` Complete production qualification: Idefics on TensorRT
+- [ ] `MS-ARCH-TGT-008779` Analyze architecture compatibility: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008780` Verify target quantization: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008781` Verify target compilation or delegate preparation: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008782` Verify host functional execution: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008783` Verify physical hardware execution: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008784` Verify hardware performance: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008785` Complete production qualification: Idefics on Hailo
+- [ ] `MS-ARCH-TGT-008786` Analyze architecture compatibility: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008787` Verify target quantization: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008788` Verify target compilation or delegate preparation: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008789` Verify host functional execution: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008790` Verify physical hardware execution: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008791` Verify hardware performance: Idefics on Modalix
+- [ ] `MS-ARCH-TGT-008792` Complete production qualification: Idefics on Modalix
+
+## PaliGemma (`ms.arch.12.paligemma`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007851` Resolve and pin the upstream implementation: PaliGemma
+- [ ] `MS-ARCH-REG-007852` Verify implementation code license: PaliGemma
+- [ ] `MS-ARCH-REG-007853` Curate a license-compliant reference source snapshot: PaliGemma
+- [ ] `MS-ARCH-REG-007854` Verify pretrained-weight terms separately: PaliGemma
+- [ ] `MS-ARCH-REG-007855` Resolve the research paper and rights record: PaliGemma
+- [ ] `MS-ARCH-REG-007856` Inspect implementation, dependencies, and mathematical operations: PaliGemma
+- [ ] `MS-ARCH-REG-007857` Lock isolated architecture dependencies: PaliGemma
+- [ ] `MS-ARCH-REG-007858` Specify input, output, and shape contracts: PaliGemma
+- [ ] `MS-ARCH-REG-007859` Define supported variants and configuration schema: PaliGemma
+- [ ] `MS-ARCH-REG-007860` Verify config validation and model construction: PaliGemma
+- [ ] `MS-ARCH-REG-007861` Validate shape, parameter, compute, and memory estimates: PaliGemma
+- [ ] `MS-ARCH-REG-007862` Specify modality, dataset, preprocessing, and postprocessing: PaliGemma
+- [ ] `MS-ARCH-REG-007863` Build a deterministic architecture data fixture: PaliGemma
+- [ ] `MS-ARCH-REG-007864` Specify training, losses, metrics, and reproducibility: PaliGemma
+- [ ] `MS-ARCH-REG-007865` Run a minimal training and evaluation workflow: PaliGemma
+- [ ] `MS-ARCH-REG-007866` Specify pretrained loading and checkpoint conversion: PaliGemma
+- [ ] `MS-ARCH-REG-007867` Verify checkpoint round-trip and training resume: PaliGemma
+- [ ] `MS-ARCH-REG-007868` Specify surgery and pruning support: PaliGemma
+- [ ] `MS-ARCH-REG-007869` Specify quantization and distillation support: PaliGemma
+- [ ] `MS-ARCH-REG-007870` Specify architecture search dimensions and constraints: PaliGemma
+- [ ] `MS-ARCH-REG-007871` Verify portable export and runtime parity: PaliGemma
+- [ ] `MS-ARCH-REG-007872` Package architecture-specific deployment metadata: PaliGemma
+- [ ] `MS-ARCH-REG-007873` Analyze accelerator target compatibility: PaliGemma
+- [ ] `MS-ARCH-REG-007874` Verify numerical and gradient behavior: PaliGemma
+- [ ] `MS-ARCH-REG-007875` Specify model-family qualification policy: PaliGemma
+- [ ] `MS-ARCH-TGT-008793` Analyze architecture compatibility: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008794` Verify target quantization: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008795` Verify target compilation or delegate preparation: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008796` Verify host functional execution: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008797` Verify physical hardware execution: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008798` Verify hardware performance: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008799` Complete production qualification: PaliGemma on LiteRT
+- [ ] `MS-ARCH-TGT-008800` Analyze architecture compatibility: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008801` Verify target quantization: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008802` Verify target compilation or delegate preparation: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008803` Verify host functional execution: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008804` Verify physical hardware execution: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008805` Verify hardware performance: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008806` Complete production qualification: PaliGemma on TensorRT
+- [ ] `MS-ARCH-TGT-008807` Analyze architecture compatibility: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008808` Verify target quantization: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008809` Verify target compilation or delegate preparation: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008810` Verify host functional execution: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008811` Verify physical hardware execution: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008812` Verify hardware performance: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008813` Complete production qualification: PaliGemma on Hailo
+- [ ] `MS-ARCH-TGT-008814` Analyze architecture compatibility: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008815` Verify target quantization: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008816` Verify target compilation or delegate preparation: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008817` Verify host functional execution: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008818` Verify physical hardware execution: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008819` Verify hardware performance: PaliGemma on Modalix
+- [ ] `MS-ARCH-TGT-008820` Complete production qualification: PaliGemma on Modalix
+
+## Florence-2 (`ms.arch.12.florence-2`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007876` Resolve and pin the upstream implementation: Florence-2
+- [ ] `MS-ARCH-REG-007877` Verify implementation code license: Florence-2
+- [ ] `MS-ARCH-REG-007878` Curate a license-compliant reference source snapshot: Florence-2
+- [ ] `MS-ARCH-REG-007879` Verify pretrained-weight terms separately: Florence-2
+- [ ] `MS-ARCH-REG-007880` Resolve the research paper and rights record: Florence-2
+- [ ] `MS-ARCH-REG-007881` Inspect implementation, dependencies, and mathematical operations: Florence-2
+- [ ] `MS-ARCH-REG-007882` Lock isolated architecture dependencies: Florence-2
+- [ ] `MS-ARCH-REG-007883` Specify input, output, and shape contracts: Florence-2
+- [ ] `MS-ARCH-REG-007884` Define supported variants and configuration schema: Florence-2
+- [ ] `MS-ARCH-REG-007885` Verify config validation and model construction: Florence-2
+- [ ] `MS-ARCH-REG-007886` Validate shape, parameter, compute, and memory estimates: Florence-2
+- [ ] `MS-ARCH-REG-007887` Specify modality, dataset, preprocessing, and postprocessing: Florence-2
+- [ ] `MS-ARCH-REG-007888` Build a deterministic architecture data fixture: Florence-2
+- [ ] `MS-ARCH-REG-007889` Specify training, losses, metrics, and reproducibility: Florence-2
+- [ ] `MS-ARCH-REG-007890` Run a minimal training and evaluation workflow: Florence-2
+- [ ] `MS-ARCH-REG-007891` Specify pretrained loading and checkpoint conversion: Florence-2
+- [ ] `MS-ARCH-REG-007892` Verify checkpoint round-trip and training resume: Florence-2
+- [ ] `MS-ARCH-REG-007893` Specify surgery and pruning support: Florence-2
+- [ ] `MS-ARCH-REG-007894` Specify quantization and distillation support: Florence-2
+- [ ] `MS-ARCH-REG-007895` Specify architecture search dimensions and constraints: Florence-2
+- [ ] `MS-ARCH-REG-007896` Verify portable export and runtime parity: Florence-2
+- [ ] `MS-ARCH-REG-007897` Package architecture-specific deployment metadata: Florence-2
+- [ ] `MS-ARCH-REG-007898` Analyze accelerator target compatibility: Florence-2
+- [ ] `MS-ARCH-REG-007899` Verify numerical and gradient behavior: Florence-2
+- [ ] `MS-ARCH-REG-007900` Specify model-family qualification policy: Florence-2
+- [ ] `MS-ARCH-TGT-008821` Analyze architecture compatibility: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008822` Verify target quantization: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008823` Verify target compilation or delegate preparation: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008824` Verify host functional execution: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008825` Verify physical hardware execution: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008826` Verify hardware performance: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008827` Complete production qualification: Florence-2 on LiteRT
+- [ ] `MS-ARCH-TGT-008828` Analyze architecture compatibility: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008829` Verify target quantization: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008830` Verify target compilation or delegate preparation: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008831` Verify host functional execution: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008832` Verify physical hardware execution: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008833` Verify hardware performance: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008834` Complete production qualification: Florence-2 on TensorRT
+- [ ] `MS-ARCH-TGT-008835` Analyze architecture compatibility: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008836` Verify target quantization: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008837` Verify target compilation or delegate preparation: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008838` Verify host functional execution: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008839` Verify physical hardware execution: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008840` Verify hardware performance: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008841` Complete production qualification: Florence-2 on Hailo
+- [ ] `MS-ARCH-TGT-008842` Analyze architecture compatibility: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008843` Verify target quantization: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008844` Verify target compilation or delegate preparation: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008845` Verify host functional execution: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008846` Verify physical hardware execution: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008847` Verify hardware performance: Florence-2 on Modalix
+- [ ] `MS-ARCH-TGT-008848` Complete production qualification: Florence-2 on Modalix
+
+## SmolVLM (`ms.arch.12.smolvlm`)
+
+Suggested source: Transformers · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-007901` Resolve and pin the upstream implementation: SmolVLM
+- [ ] `MS-ARCH-REG-007902` Verify implementation code license: SmolVLM
+- [ ] `MS-ARCH-REG-007903` Curate a license-compliant reference source snapshot: SmolVLM
+- [ ] `MS-ARCH-REG-007904` Verify pretrained-weight terms separately: SmolVLM
+- [ ] `MS-ARCH-REG-007905` Resolve the research paper and rights record: SmolVLM
+- [ ] `MS-ARCH-REG-007906` Inspect implementation, dependencies, and mathematical operations: SmolVLM
+- [ ] `MS-ARCH-REG-007907` Lock isolated architecture dependencies: SmolVLM
+- [ ] `MS-ARCH-REG-007908` Specify input, output, and shape contracts: SmolVLM
+- [ ] `MS-ARCH-REG-007909` Define supported variants and configuration schema: SmolVLM
+- [ ] `MS-ARCH-REG-007910` Verify config validation and model construction: SmolVLM
+- [ ] `MS-ARCH-REG-007911` Validate shape, parameter, compute, and memory estimates: SmolVLM
+- [ ] `MS-ARCH-REG-007912` Specify modality, dataset, preprocessing, and postprocessing: SmolVLM
+- [ ] `MS-ARCH-REG-007913` Build a deterministic architecture data fixture: SmolVLM
+- [ ] `MS-ARCH-REG-007914` Specify training, losses, metrics, and reproducibility: SmolVLM
+- [ ] `MS-ARCH-REG-007915` Run a minimal training and evaluation workflow: SmolVLM
+- [ ] `MS-ARCH-REG-007916` Specify pretrained loading and checkpoint conversion: SmolVLM
+- [ ] `MS-ARCH-REG-007917` Verify checkpoint round-trip and training resume: SmolVLM
+- [ ] `MS-ARCH-REG-007918` Specify surgery and pruning support: SmolVLM
+- [ ] `MS-ARCH-REG-007919` Specify quantization and distillation support: SmolVLM
+- [ ] `MS-ARCH-REG-007920` Specify architecture search dimensions and constraints: SmolVLM
+- [ ] `MS-ARCH-REG-007921` Verify portable export and runtime parity: SmolVLM
+- [ ] `MS-ARCH-REG-007922` Package architecture-specific deployment metadata: SmolVLM
+- [ ] `MS-ARCH-REG-007923` Analyze accelerator target compatibility: SmolVLM
+- [ ] `MS-ARCH-REG-007924` Verify numerical and gradient behavior: SmolVLM
+- [ ] `MS-ARCH-REG-007925` Specify model-family qualification policy: SmolVLM
+- [ ] `MS-ARCH-TGT-008849` Analyze architecture compatibility: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008850` Verify target quantization: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008851` Verify target compilation or delegate preparation: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008852` Verify host functional execution: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008853` Verify physical hardware execution: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008854` Verify hardware performance: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008855` Complete production qualification: SmolVLM on LiteRT
+- [ ] `MS-ARCH-TGT-008856` Analyze architecture compatibility: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008857` Verify target quantization: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008858` Verify target compilation or delegate preparation: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008859` Verify host functional execution: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008860` Verify physical hardware execution: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008861` Verify hardware performance: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008862` Complete production qualification: SmolVLM on TensorRT
+- [ ] `MS-ARCH-TGT-008863` Analyze architecture compatibility: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008864` Verify target quantization: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008865` Verify target compilation or delegate preparation: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008866` Verify host functional execution: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008867` Verify physical hardware execution: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008868` Verify hardware performance: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008869` Complete production qualification: SmolVLM on Hailo
+- [ ] `MS-ARCH-TGT-008870` Analyze architecture compatibility: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008871` Verify target quantization: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008872` Verify target compilation or delegate preparation: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008873` Verify host functional execution: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008874` Verify physical hardware execution: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008875` Verify hardware performance: SmolVLM on Modalix
+- [ ] `MS-ARCH-TGT-008876` Complete production qualification: SmolVLM on Modalix
+
+## MiniCPM-V (`ms.arch.12.minicpm-v`)
+
+Suggested source: Official MiniCPM-V · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007926` Resolve and pin the upstream implementation: MiniCPM-V
+- [ ] `MS-ARCH-REG-007927` Verify implementation code license: MiniCPM-V
+- [ ] `MS-ARCH-REG-007928` Curate a license-compliant reference source snapshot: MiniCPM-V
+- [ ] `MS-ARCH-REG-007929` Verify pretrained-weight terms separately: MiniCPM-V
+- [ ] `MS-ARCH-REG-007930` Resolve the research paper and rights record: MiniCPM-V
+- [ ] `MS-ARCH-REG-007931` Inspect implementation, dependencies, and mathematical operations: MiniCPM-V
+- [ ] `MS-ARCH-REG-007932` Lock isolated architecture dependencies: MiniCPM-V
+- [ ] `MS-ARCH-REG-007933` Specify input, output, and shape contracts: MiniCPM-V
+- [ ] `MS-ARCH-REG-007934` Define supported variants and configuration schema: MiniCPM-V
+- [ ] `MS-ARCH-REG-007935` Verify config validation and model construction: MiniCPM-V
+- [ ] `MS-ARCH-REG-007936` Validate shape, parameter, compute, and memory estimates: MiniCPM-V
+- [ ] `MS-ARCH-REG-007937` Specify modality, dataset, preprocessing, and postprocessing: MiniCPM-V
+- [ ] `MS-ARCH-REG-007938` Build a deterministic architecture data fixture: MiniCPM-V
+- [ ] `MS-ARCH-REG-007939` Specify training, losses, metrics, and reproducibility: MiniCPM-V
+- [ ] `MS-ARCH-REG-007940` Run a minimal training and evaluation workflow: MiniCPM-V
+- [ ] `MS-ARCH-REG-007941` Specify pretrained loading and checkpoint conversion: MiniCPM-V
+- [ ] `MS-ARCH-REG-007942` Verify checkpoint round-trip and training resume: MiniCPM-V
+- [ ] `MS-ARCH-REG-007943` Specify surgery and pruning support: MiniCPM-V
+- [ ] `MS-ARCH-REG-007944` Specify quantization and distillation support: MiniCPM-V
+- [ ] `MS-ARCH-REG-007945` Specify architecture search dimensions and constraints: MiniCPM-V
+- [ ] `MS-ARCH-REG-007946` Verify portable export and runtime parity: MiniCPM-V
+- [ ] `MS-ARCH-REG-007947` Package architecture-specific deployment metadata: MiniCPM-V
+- [ ] `MS-ARCH-REG-007948` Analyze accelerator target compatibility: MiniCPM-V
+- [ ] `MS-ARCH-REG-007949` Verify numerical and gradient behavior: MiniCPM-V
+- [ ] `MS-ARCH-REG-007950` Specify model-family qualification policy: MiniCPM-V
+- [ ] `MS-ARCH-TGT-008877` Analyze architecture compatibility: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008878` Verify target quantization: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008879` Verify target compilation or delegate preparation: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008880` Verify host functional execution: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008881` Verify physical hardware execution: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008882` Verify hardware performance: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008883` Complete production qualification: MiniCPM-V on LiteRT
+- [ ] `MS-ARCH-TGT-008884` Analyze architecture compatibility: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008885` Verify target quantization: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008886` Verify target compilation or delegate preparation: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008887` Verify host functional execution: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008888` Verify physical hardware execution: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008889` Verify hardware performance: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008890` Complete production qualification: MiniCPM-V on TensorRT
+- [ ] `MS-ARCH-TGT-008891` Analyze architecture compatibility: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008892` Verify target quantization: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008893` Verify target compilation or delegate preparation: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008894` Verify host functional execution: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008895` Verify physical hardware execution: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008896` Verify hardware performance: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008897` Complete production qualification: MiniCPM-V on Hailo
+- [ ] `MS-ARCH-TGT-008898` Analyze architecture compatibility: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008899` Verify target quantization: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008900` Verify target compilation or delegate preparation: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008901` Verify host functional execution: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008902` Verify physical hardware execution: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008903` Verify hardware performance: MiniCPM-V on Modalix
+- [ ] `MS-ARCH-TGT-008904` Complete production qualification: MiniCPM-V on Modalix
+
+## ImageBind (`ms.arch.12.imagebind`)
+
+Suggested source: Official ImageBind · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007951` Resolve and pin the upstream implementation: ImageBind
+- [ ] `MS-ARCH-REG-007952` Verify implementation code license: ImageBind
+- [ ] `MS-ARCH-REG-007953` Curate a license-compliant reference source snapshot: ImageBind
+- [ ] `MS-ARCH-REG-007954` Verify pretrained-weight terms separately: ImageBind
+- [ ] `MS-ARCH-REG-007955` Resolve the research paper and rights record: ImageBind
+- [ ] `MS-ARCH-REG-007956` Inspect implementation, dependencies, and mathematical operations: ImageBind
+- [ ] `MS-ARCH-REG-007957` Lock isolated architecture dependencies: ImageBind
+- [ ] `MS-ARCH-REG-007958` Specify input, output, and shape contracts: ImageBind
+- [ ] `MS-ARCH-REG-007959` Define supported variants and configuration schema: ImageBind
+- [ ] `MS-ARCH-REG-007960` Verify config validation and model construction: ImageBind
+- [ ] `MS-ARCH-REG-007961` Validate shape, parameter, compute, and memory estimates: ImageBind
+- [ ] `MS-ARCH-REG-007962` Specify modality, dataset, preprocessing, and postprocessing: ImageBind
+- [ ] `MS-ARCH-REG-007963` Build a deterministic architecture data fixture: ImageBind
+- [ ] `MS-ARCH-REG-007964` Specify training, losses, metrics, and reproducibility: ImageBind
+- [ ] `MS-ARCH-REG-007965` Run a minimal training and evaluation workflow: ImageBind
+- [ ] `MS-ARCH-REG-007966` Specify pretrained loading and checkpoint conversion: ImageBind
+- [ ] `MS-ARCH-REG-007967` Verify checkpoint round-trip and training resume: ImageBind
+- [ ] `MS-ARCH-REG-007968` Specify surgery and pruning support: ImageBind
+- [ ] `MS-ARCH-REG-007969` Specify quantization and distillation support: ImageBind
+- [ ] `MS-ARCH-REG-007970` Specify architecture search dimensions and constraints: ImageBind
+- [ ] `MS-ARCH-REG-007971` Verify portable export and runtime parity: ImageBind
+- [ ] `MS-ARCH-REG-007972` Package architecture-specific deployment metadata: ImageBind
+- [ ] `MS-ARCH-REG-007973` Analyze accelerator target compatibility: ImageBind
+- [ ] `MS-ARCH-REG-007974` Verify numerical and gradient behavior: ImageBind
+- [ ] `MS-ARCH-REG-007975` Specify model-family qualification policy: ImageBind
+- [ ] `MS-ARCH-TGT-008905` Analyze architecture compatibility: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008906` Verify target quantization: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008907` Verify target compilation or delegate preparation: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008908` Verify host functional execution: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008909` Verify physical hardware execution: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008910` Verify hardware performance: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008911` Complete production qualification: ImageBind on LiteRT
+- [ ] `MS-ARCH-TGT-008912` Analyze architecture compatibility: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008913` Verify target quantization: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008914` Verify target compilation or delegate preparation: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008915` Verify host functional execution: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008916` Verify physical hardware execution: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008917` Verify hardware performance: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008918` Complete production qualification: ImageBind on TensorRT
+- [ ] `MS-ARCH-TGT-008919` Analyze architecture compatibility: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008920` Verify target quantization: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008921` Verify target compilation or delegate preparation: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008922` Verify host functional execution: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008923` Verify physical hardware execution: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008924` Verify hardware performance: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008925` Complete production qualification: ImageBind on Hailo
+- [ ] `MS-ARCH-TGT-008926` Analyze architecture compatibility: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008927` Verify target quantization: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008928` Verify target compilation or delegate preparation: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008929` Verify host functional execution: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008930` Verify physical hardware execution: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008931` Verify hardware performance: ImageBind on Modalix
+- [ ] `MS-ARCH-TGT-008932` Complete production qualification: ImageBind on Modalix
+
+## Perceiver (`ms.arch.12.perceiver`)
+
+Suggested source: Transformers · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-007976` Resolve and pin the upstream implementation: Perceiver
+- [ ] `MS-ARCH-REG-007977` Verify implementation code license: Perceiver
+- [ ] `MS-ARCH-REG-007978` Curate a license-compliant reference source snapshot: Perceiver
+- [ ] `MS-ARCH-REG-007979` Verify pretrained-weight terms separately: Perceiver
+- [ ] `MS-ARCH-REG-007980` Resolve the research paper and rights record: Perceiver
+- [ ] `MS-ARCH-REG-007981` Inspect implementation, dependencies, and mathematical operations: Perceiver
+- [ ] `MS-ARCH-REG-007982` Lock isolated architecture dependencies: Perceiver
+- [ ] `MS-ARCH-REG-007983` Specify input, output, and shape contracts: Perceiver
+- [ ] `MS-ARCH-REG-007984` Define supported variants and configuration schema: Perceiver
+- [ ] `MS-ARCH-REG-007985` Verify config validation and model construction: Perceiver
+- [ ] `MS-ARCH-REG-007986` Validate shape, parameter, compute, and memory estimates: Perceiver
+- [ ] `MS-ARCH-REG-007987` Specify modality, dataset, preprocessing, and postprocessing: Perceiver
+- [ ] `MS-ARCH-REG-007988` Build a deterministic architecture data fixture: Perceiver
+- [ ] `MS-ARCH-REG-007989` Specify training, losses, metrics, and reproducibility: Perceiver
+- [ ] `MS-ARCH-REG-007990` Run a minimal training and evaluation workflow: Perceiver
+- [ ] `MS-ARCH-REG-007991` Specify pretrained loading and checkpoint conversion: Perceiver
+- [ ] `MS-ARCH-REG-007992` Verify checkpoint round-trip and training resume: Perceiver
+- [ ] `MS-ARCH-REG-007993` Specify surgery and pruning support: Perceiver
+- [ ] `MS-ARCH-REG-007994` Specify quantization and distillation support: Perceiver
+- [ ] `MS-ARCH-REG-007995` Specify architecture search dimensions and constraints: Perceiver
+- [ ] `MS-ARCH-REG-007996` Verify portable export and runtime parity: Perceiver
+- [ ] `MS-ARCH-REG-007997` Package architecture-specific deployment metadata: Perceiver
+- [ ] `MS-ARCH-REG-007998` Analyze accelerator target compatibility: Perceiver
+- [ ] `MS-ARCH-REG-007999` Verify numerical and gradient behavior: Perceiver
+- [ ] `MS-ARCH-REG-008000` Specify model-family qualification policy: Perceiver
+- [ ] `MS-ARCH-TGT-008933` Analyze architecture compatibility: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008934` Verify target quantization: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008935` Verify target compilation or delegate preparation: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008936` Verify host functional execution: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008937` Verify physical hardware execution: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008938` Verify hardware performance: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008939` Complete production qualification: Perceiver on LiteRT
+- [ ] `MS-ARCH-TGT-008940` Analyze architecture compatibility: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008941` Verify target quantization: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008942` Verify target compilation or delegate preparation: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008943` Verify host functional execution: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008944` Verify physical hardware execution: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008945` Verify hardware performance: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008946` Complete production qualification: Perceiver on TensorRT
+- [ ] `MS-ARCH-TGT-008947` Analyze architecture compatibility: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008948` Verify target quantization: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008949` Verify target compilation or delegate preparation: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008950` Verify host functional execution: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008951` Verify physical hardware execution: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008952` Verify hardware performance: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008953` Complete production qualification: Perceiver on Hailo
+- [ ] `MS-ARCH-TGT-008954` Analyze architecture compatibility: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008955` Verify target quantization: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008956` Verify target compilation or delegate preparation: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008957` Verify host functional execution: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008958` Verify physical hardware execution: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008959` Verify hardware performance: Perceiver on Modalix
+- [ ] `MS-ARCH-TGT-008960` Complete production qualification: Perceiver on Modalix
+
+## Perceiver IO (`ms.arch.12.perceiver-io`)
+
+Suggested source: Perceiver PyTorch · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-008001` Resolve and pin the upstream implementation: Perceiver IO
+- [ ] `MS-ARCH-REG-008002` Verify implementation code license: Perceiver IO
+- [ ] `MS-ARCH-REG-008003` Curate a license-compliant reference source snapshot: Perceiver IO
+- [ ] `MS-ARCH-REG-008004` Verify pretrained-weight terms separately: Perceiver IO
+- [ ] `MS-ARCH-REG-008005` Resolve the research paper and rights record: Perceiver IO
+- [ ] `MS-ARCH-REG-008006` Inspect implementation, dependencies, and mathematical operations: Perceiver IO
+- [ ] `MS-ARCH-REG-008007` Lock isolated architecture dependencies: Perceiver IO
+- [ ] `MS-ARCH-REG-008008` Specify input, output, and shape contracts: Perceiver IO
+- [ ] `MS-ARCH-REG-008009` Define supported variants and configuration schema: Perceiver IO
+- [ ] `MS-ARCH-REG-008010` Verify config validation and model construction: Perceiver IO
+- [ ] `MS-ARCH-REG-008011` Validate shape, parameter, compute, and memory estimates: Perceiver IO
+- [ ] `MS-ARCH-REG-008012` Specify modality, dataset, preprocessing, and postprocessing: Perceiver IO
+- [ ] `MS-ARCH-REG-008013` Build a deterministic architecture data fixture: Perceiver IO
+- [ ] `MS-ARCH-REG-008014` Specify training, losses, metrics, and reproducibility: Perceiver IO
+- [ ] `MS-ARCH-REG-008015` Run a minimal training and evaluation workflow: Perceiver IO
+- [ ] `MS-ARCH-REG-008016` Specify pretrained loading and checkpoint conversion: Perceiver IO
+- [ ] `MS-ARCH-REG-008017` Verify checkpoint round-trip and training resume: Perceiver IO
+- [ ] `MS-ARCH-REG-008018` Specify surgery and pruning support: Perceiver IO
+- [ ] `MS-ARCH-REG-008019` Specify quantization and distillation support: Perceiver IO
+- [ ] `MS-ARCH-REG-008020` Specify architecture search dimensions and constraints: Perceiver IO
+- [ ] `MS-ARCH-REG-008021` Verify portable export and runtime parity: Perceiver IO
+- [ ] `MS-ARCH-REG-008022` Package architecture-specific deployment metadata: Perceiver IO
+- [ ] `MS-ARCH-REG-008023` Analyze accelerator target compatibility: Perceiver IO
+- [ ] `MS-ARCH-REG-008024` Verify numerical and gradient behavior: Perceiver IO
+- [ ] `MS-ARCH-REG-008025` Specify model-family qualification policy: Perceiver IO
+- [ ] `MS-ARCH-TGT-008961` Analyze architecture compatibility: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008962` Verify target quantization: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008963` Verify target compilation or delegate preparation: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008964` Verify host functional execution: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008965` Verify physical hardware execution: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008966` Verify hardware performance: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008967` Complete production qualification: Perceiver IO on LiteRT
+- [ ] `MS-ARCH-TGT-008968` Analyze architecture compatibility: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008969` Verify target quantization: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008970` Verify target compilation or delegate preparation: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008971` Verify host functional execution: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008972` Verify physical hardware execution: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008973` Verify hardware performance: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008974` Complete production qualification: Perceiver IO on TensorRT
+- [ ] `MS-ARCH-TGT-008975` Analyze architecture compatibility: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008976` Verify target quantization: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008977` Verify target compilation or delegate preparation: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008978` Verify host functional execution: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008979` Verify physical hardware execution: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008980` Verify hardware performance: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008981` Complete production qualification: Perceiver IO on Hailo
+- [ ] `MS-ARCH-TGT-008982` Analyze architecture compatibility: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008983` Verify target quantization: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008984` Verify target compilation or delegate preparation: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008985` Verify host functional execution: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008986` Verify physical hardware execution: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008987` Verify hardware performance: Perceiver IO on Modalix
+- [ ] `MS-ARCH-TGT-008988` Complete production qualification: Perceiver IO on Modalix
+
+## Flamingo-style architectures (`ms.arch.12.flamingo-style-architectures`)
+
+Suggested source: OpenFlamingo · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-008026` Resolve and pin the upstream implementation: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008027` Verify implementation code license: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008028` Curate a license-compliant reference source snapshot: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008029` Verify pretrained-weight terms separately: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008030` Resolve the research paper and rights record: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008031` Inspect implementation, dependencies, and mathematical operations: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008032` Lock isolated architecture dependencies: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008033` Specify input, output, and shape contracts: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008034` Define supported variants and configuration schema: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008035` Verify config validation and model construction: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008036` Validate shape, parameter, compute, and memory estimates: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008037` Specify modality, dataset, preprocessing, and postprocessing: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008038` Build a deterministic architecture data fixture: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008039` Specify training, losses, metrics, and reproducibility: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008040` Run a minimal training and evaluation workflow: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008041` Specify pretrained loading and checkpoint conversion: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008042` Verify checkpoint round-trip and training resume: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008043` Specify surgery and pruning support: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008044` Specify quantization and distillation support: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008045` Specify architecture search dimensions and constraints: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008046` Verify portable export and runtime parity: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008047` Package architecture-specific deployment metadata: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008048` Analyze accelerator target compatibility: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008049` Verify numerical and gradient behavior: Flamingo-style architectures
+- [ ] `MS-ARCH-REG-008050` Specify model-family qualification policy: Flamingo-style architectures
+- [ ] `MS-ARCH-TGT-008989` Analyze architecture compatibility: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008990` Verify target quantization: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008991` Verify target compilation or delegate preparation: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008992` Verify host functional execution: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008993` Verify physical hardware execution: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008994` Verify hardware performance: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008995` Complete production qualification: Flamingo-style architectures on LiteRT
+- [ ] `MS-ARCH-TGT-008996` Analyze architecture compatibility: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-008997` Verify target quantization: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-008998` Verify target compilation or delegate preparation: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-008999` Verify host functional execution: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-009000` Verify physical hardware execution: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-009001` Verify hardware performance: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-009002` Complete production qualification: Flamingo-style architectures on TensorRT
+- [ ] `MS-ARCH-TGT-009003` Analyze architecture compatibility: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009004` Verify target quantization: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009005` Verify target compilation or delegate preparation: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009006` Verify host functional execution: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009007` Verify physical hardware execution: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009008` Verify hardware performance: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009009` Complete production qualification: Flamingo-style architectures on Hailo
+- [ ] `MS-ARCH-TGT-009010` Analyze architecture compatibility: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009011` Verify target quantization: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009012` Verify target compilation or delegate preparation: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009013` Verify host functional execution: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009014` Verify physical hardware execution: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009015` Verify hardware performance: Flamingo-style architectures on Modalix
+- [ ] `MS-ARCH-TGT-009016` Complete production qualification: Flamingo-style architectures on Modalix
+
+## BEiT-3 (`ms.arch.12.beit-3`)
+
+Suggested source: Microsoft UniLM · seed priority: P2 · status: not verified
+
+- [ ] `MS-ARCH-REG-008051` Resolve and pin the upstream implementation: BEiT-3
+- [ ] `MS-ARCH-REG-008052` Verify implementation code license: BEiT-3
+- [ ] `MS-ARCH-REG-008053` Curate a license-compliant reference source snapshot: BEiT-3
+- [ ] `MS-ARCH-REG-008054` Verify pretrained-weight terms separately: BEiT-3
+- [ ] `MS-ARCH-REG-008055` Resolve the research paper and rights record: BEiT-3
+- [ ] `MS-ARCH-REG-008056` Inspect implementation, dependencies, and mathematical operations: BEiT-3
+- [ ] `MS-ARCH-REG-008057` Lock isolated architecture dependencies: BEiT-3
+- [ ] `MS-ARCH-REG-008058` Specify input, output, and shape contracts: BEiT-3
+- [ ] `MS-ARCH-REG-008059` Define supported variants and configuration schema: BEiT-3
+- [ ] `MS-ARCH-REG-008060` Verify config validation and model construction: BEiT-3
+- [ ] `MS-ARCH-REG-008061` Validate shape, parameter, compute, and memory estimates: BEiT-3
+- [ ] `MS-ARCH-REG-008062` Specify modality, dataset, preprocessing, and postprocessing: BEiT-3
+- [ ] `MS-ARCH-REG-008063` Build a deterministic architecture data fixture: BEiT-3
+- [ ] `MS-ARCH-REG-008064` Specify training, losses, metrics, and reproducibility: BEiT-3
+- [ ] `MS-ARCH-REG-008065` Run a minimal training and evaluation workflow: BEiT-3
+- [ ] `MS-ARCH-REG-008066` Specify pretrained loading and checkpoint conversion: BEiT-3
+- [ ] `MS-ARCH-REG-008067` Verify checkpoint round-trip and training resume: BEiT-3
+- [ ] `MS-ARCH-REG-008068` Specify surgery and pruning support: BEiT-3
+- [ ] `MS-ARCH-REG-008069` Specify quantization and distillation support: BEiT-3
+- [ ] `MS-ARCH-REG-008070` Specify architecture search dimensions and constraints: BEiT-3
+- [ ] `MS-ARCH-REG-008071` Verify portable export and runtime parity: BEiT-3
+- [ ] `MS-ARCH-REG-008072` Package architecture-specific deployment metadata: BEiT-3
+- [ ] `MS-ARCH-REG-008073` Analyze accelerator target compatibility: BEiT-3
+- [ ] `MS-ARCH-REG-008074` Verify numerical and gradient behavior: BEiT-3
+- [ ] `MS-ARCH-REG-008075` Specify model-family qualification policy: BEiT-3
+- [ ] `MS-ARCH-TGT-009017` Analyze architecture compatibility: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009018` Verify target quantization: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009019` Verify target compilation or delegate preparation: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009020` Verify host functional execution: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009021` Verify physical hardware execution: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009022` Verify hardware performance: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009023` Complete production qualification: BEiT-3 on LiteRT
+- [ ] `MS-ARCH-TGT-009024` Analyze architecture compatibility: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009025` Verify target quantization: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009026` Verify target compilation or delegate preparation: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009027` Verify host functional execution: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009028` Verify physical hardware execution: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009029` Verify hardware performance: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009030` Complete production qualification: BEiT-3 on TensorRT
+- [ ] `MS-ARCH-TGT-009031` Analyze architecture compatibility: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009032` Verify target quantization: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009033` Verify target compilation or delegate preparation: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009034` Verify host functional execution: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009035` Verify physical hardware execution: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009036` Verify hardware performance: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009037` Complete production qualification: BEiT-3 on Hailo
+- [ ] `MS-ARCH-TGT-009038` Analyze architecture compatibility: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009039` Verify target quantization: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009040` Verify target compilation or delegate preparation: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009041` Verify host functional execution: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009042` Verify physical hardware execution: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009043` Verify hardware performance: BEiT-3 on Modalix
+- [ ] `MS-ARCH-TGT-009044` Complete production qualification: BEiT-3 on Modalix

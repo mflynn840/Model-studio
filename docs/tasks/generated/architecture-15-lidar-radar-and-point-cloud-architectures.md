@@ -1,0 +1,1279 @@
+# LiDAR, radar and point-cloud architectures architecture evidence checklist
+
+Generated from `registry/architectures.json` source inventory and canonical task records. Check a task only after attaching evidence.
+
+## PointNet (`ms.arch.15.pointnet`)
+
+Suggested source: PointNet PyTorch · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009351` Resolve and pin the upstream implementation: PointNet
+- [ ] `MS-ARCH-REG-009352` Verify implementation code license: PointNet
+- [ ] `MS-ARCH-REG-009353` Curate a license-compliant reference source snapshot: PointNet
+- [ ] `MS-ARCH-REG-009354` Verify pretrained-weight terms separately: PointNet
+- [ ] `MS-ARCH-REG-009355` Resolve the research paper and rights record: PointNet
+- [ ] `MS-ARCH-REG-009356` Inspect implementation, dependencies, and mathematical operations: PointNet
+- [ ] `MS-ARCH-REG-009357` Lock isolated architecture dependencies: PointNet
+- [ ] `MS-ARCH-REG-009358` Specify input, output, and shape contracts: PointNet
+- [ ] `MS-ARCH-REG-009359` Define supported variants and configuration schema: PointNet
+- [ ] `MS-ARCH-REG-009360` Verify config validation and model construction: PointNet
+- [ ] `MS-ARCH-REG-009361` Validate shape, parameter, compute, and memory estimates: PointNet
+- [ ] `MS-ARCH-REG-009362` Specify modality, dataset, preprocessing, and postprocessing: PointNet
+- [ ] `MS-ARCH-REG-009363` Build a deterministic architecture data fixture: PointNet
+- [ ] `MS-ARCH-REG-009364` Specify training, losses, metrics, and reproducibility: PointNet
+- [ ] `MS-ARCH-REG-009365` Run a minimal training and evaluation workflow: PointNet
+- [ ] `MS-ARCH-REG-009366` Specify pretrained loading and checkpoint conversion: PointNet
+- [ ] `MS-ARCH-REG-009367` Verify checkpoint round-trip and training resume: PointNet
+- [ ] `MS-ARCH-REG-009368` Specify surgery and pruning support: PointNet
+- [ ] `MS-ARCH-REG-009369` Specify quantization and distillation support: PointNet
+- [ ] `MS-ARCH-REG-009370` Specify architecture search dimensions and constraints: PointNet
+- [ ] `MS-ARCH-REG-009371` Verify portable export and runtime parity: PointNet
+- [ ] `MS-ARCH-REG-009372` Package architecture-specific deployment metadata: PointNet
+- [ ] `MS-ARCH-REG-009373` Analyze accelerator target compatibility: PointNet
+- [ ] `MS-ARCH-REG-009374` Verify numerical and gradient behavior: PointNet
+- [ ] `MS-ARCH-REG-009375` Specify model-family qualification policy: PointNet
+- [ ] `MS-ARCH-TGT-010473` Analyze architecture compatibility: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010474` Verify target quantization: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010475` Verify target compilation or delegate preparation: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010476` Verify host functional execution: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010477` Verify physical hardware execution: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010478` Verify hardware performance: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010479` Complete production qualification: PointNet on LiteRT
+- [ ] `MS-ARCH-TGT-010480` Analyze architecture compatibility: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010481` Verify target quantization: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010482` Verify target compilation or delegate preparation: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010483` Verify host functional execution: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010484` Verify physical hardware execution: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010485` Verify hardware performance: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010486` Complete production qualification: PointNet on TensorRT
+- [ ] `MS-ARCH-TGT-010487` Analyze architecture compatibility: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010488` Verify target quantization: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010489` Verify target compilation or delegate preparation: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010490` Verify host functional execution: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010491` Verify physical hardware execution: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010492` Verify hardware performance: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010493` Complete production qualification: PointNet on Hailo
+- [ ] `MS-ARCH-TGT-010494` Analyze architecture compatibility: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010495` Verify target quantization: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010496` Verify target compilation or delegate preparation: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010497` Verify host functional execution: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010498` Verify physical hardware execution: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010499` Verify hardware performance: PointNet on Modalix
+- [ ] `MS-ARCH-TGT-010500` Complete production qualification: PointNet on Modalix
+
+## PointNet++ (`ms.arch.15.pointnet-plus-plus`)
+
+Suggested source: PointNet++ PyTorch · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009376` Resolve and pin the upstream implementation: PointNet++
+- [ ] `MS-ARCH-REG-009377` Verify implementation code license: PointNet++
+- [ ] `MS-ARCH-REG-009378` Curate a license-compliant reference source snapshot: PointNet++
+- [ ] `MS-ARCH-REG-009379` Verify pretrained-weight terms separately: PointNet++
+- [ ] `MS-ARCH-REG-009380` Resolve the research paper and rights record: PointNet++
+- [ ] `MS-ARCH-REG-009381` Inspect implementation, dependencies, and mathematical operations: PointNet++
+- [ ] `MS-ARCH-REG-009382` Lock isolated architecture dependencies: PointNet++
+- [ ] `MS-ARCH-REG-009383` Specify input, output, and shape contracts: PointNet++
+- [ ] `MS-ARCH-REG-009384` Define supported variants and configuration schema: PointNet++
+- [ ] `MS-ARCH-REG-009385` Verify config validation and model construction: PointNet++
+- [ ] `MS-ARCH-REG-009386` Validate shape, parameter, compute, and memory estimates: PointNet++
+- [ ] `MS-ARCH-REG-009387` Specify modality, dataset, preprocessing, and postprocessing: PointNet++
+- [ ] `MS-ARCH-REG-009388` Build a deterministic architecture data fixture: PointNet++
+- [ ] `MS-ARCH-REG-009389` Specify training, losses, metrics, and reproducibility: PointNet++
+- [ ] `MS-ARCH-REG-009390` Run a minimal training and evaluation workflow: PointNet++
+- [ ] `MS-ARCH-REG-009391` Specify pretrained loading and checkpoint conversion: PointNet++
+- [ ] `MS-ARCH-REG-009392` Verify checkpoint round-trip and training resume: PointNet++
+- [ ] `MS-ARCH-REG-009393` Specify surgery and pruning support: PointNet++
+- [ ] `MS-ARCH-REG-009394` Specify quantization and distillation support: PointNet++
+- [ ] `MS-ARCH-REG-009395` Specify architecture search dimensions and constraints: PointNet++
+- [ ] `MS-ARCH-REG-009396` Verify portable export and runtime parity: PointNet++
+- [ ] `MS-ARCH-REG-009397` Package architecture-specific deployment metadata: PointNet++
+- [ ] `MS-ARCH-REG-009398` Analyze accelerator target compatibility: PointNet++
+- [ ] `MS-ARCH-REG-009399` Verify numerical and gradient behavior: PointNet++
+- [ ] `MS-ARCH-REG-009400` Specify model-family qualification policy: PointNet++
+- [ ] `MS-ARCH-TGT-010501` Analyze architecture compatibility: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010502` Verify target quantization: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010503` Verify target compilation or delegate preparation: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010504` Verify host functional execution: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010505` Verify physical hardware execution: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010506` Verify hardware performance: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010507` Complete production qualification: PointNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010508` Analyze architecture compatibility: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010509` Verify target quantization: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010510` Verify target compilation or delegate preparation: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010511` Verify host functional execution: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010512` Verify physical hardware execution: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010513` Verify hardware performance: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010514` Complete production qualification: PointNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010515` Analyze architecture compatibility: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010516` Verify target quantization: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010517` Verify target compilation or delegate preparation: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010518` Verify host functional execution: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010519` Verify physical hardware execution: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010520` Verify hardware performance: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010521` Complete production qualification: PointNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010522` Analyze architecture compatibility: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010523` Verify target quantization: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010524` Verify target compilation or delegate preparation: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010525` Verify host functional execution: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010526` Verify physical hardware execution: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010527` Verify hardware performance: PointNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010528` Complete production qualification: PointNet++ on Modalix
+
+## DGCNN (`ms.arch.15.dgcnn`)
+
+Suggested source: PyTorch Geometric · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009401` Resolve and pin the upstream implementation: DGCNN
+- [ ] `MS-ARCH-REG-009402` Verify implementation code license: DGCNN
+- [ ] `MS-ARCH-REG-009403` Curate a license-compliant reference source snapshot: DGCNN
+- [ ] `MS-ARCH-REG-009404` Verify pretrained-weight terms separately: DGCNN
+- [ ] `MS-ARCH-REG-009405` Resolve the research paper and rights record: DGCNN
+- [ ] `MS-ARCH-REG-009406` Inspect implementation, dependencies, and mathematical operations: DGCNN
+- [ ] `MS-ARCH-REG-009407` Lock isolated architecture dependencies: DGCNN
+- [ ] `MS-ARCH-REG-009408` Specify input, output, and shape contracts: DGCNN
+- [ ] `MS-ARCH-REG-009409` Define supported variants and configuration schema: DGCNN
+- [ ] `MS-ARCH-REG-009410` Verify config validation and model construction: DGCNN
+- [ ] `MS-ARCH-REG-009411` Validate shape, parameter, compute, and memory estimates: DGCNN
+- [ ] `MS-ARCH-REG-009412` Specify modality, dataset, preprocessing, and postprocessing: DGCNN
+- [ ] `MS-ARCH-REG-009413` Build a deterministic architecture data fixture: DGCNN
+- [ ] `MS-ARCH-REG-009414` Specify training, losses, metrics, and reproducibility: DGCNN
+- [ ] `MS-ARCH-REG-009415` Run a minimal training and evaluation workflow: DGCNN
+- [ ] `MS-ARCH-REG-009416` Specify pretrained loading and checkpoint conversion: DGCNN
+- [ ] `MS-ARCH-REG-009417` Verify checkpoint round-trip and training resume: DGCNN
+- [ ] `MS-ARCH-REG-009418` Specify surgery and pruning support: DGCNN
+- [ ] `MS-ARCH-REG-009419` Specify quantization and distillation support: DGCNN
+- [ ] `MS-ARCH-REG-009420` Specify architecture search dimensions and constraints: DGCNN
+- [ ] `MS-ARCH-REG-009421` Verify portable export and runtime parity: DGCNN
+- [ ] `MS-ARCH-REG-009422` Package architecture-specific deployment metadata: DGCNN
+- [ ] `MS-ARCH-REG-009423` Analyze accelerator target compatibility: DGCNN
+- [ ] `MS-ARCH-REG-009424` Verify numerical and gradient behavior: DGCNN
+- [ ] `MS-ARCH-REG-009425` Specify model-family qualification policy: DGCNN
+- [ ] `MS-ARCH-TGT-010529` Analyze architecture compatibility: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010530` Verify target quantization: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010531` Verify target compilation or delegate preparation: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010532` Verify host functional execution: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010533` Verify physical hardware execution: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010534` Verify hardware performance: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010535` Complete production qualification: DGCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010536` Analyze architecture compatibility: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010537` Verify target quantization: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010538` Verify target compilation or delegate preparation: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010539` Verify host functional execution: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010540` Verify physical hardware execution: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010541` Verify hardware performance: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010542` Complete production qualification: DGCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010543` Analyze architecture compatibility: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010544` Verify target quantization: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010545` Verify target compilation or delegate preparation: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010546` Verify host functional execution: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010547` Verify physical hardware execution: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010548` Verify hardware performance: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010549` Complete production qualification: DGCNN on Hailo
+- [ ] `MS-ARCH-TGT-010550` Analyze architecture compatibility: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010551` Verify target quantization: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010552` Verify target compilation or delegate preparation: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010553` Verify host functional execution: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010554` Verify physical hardware execution: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010555` Verify hardware performance: DGCNN on Modalix
+- [ ] `MS-ARCH-TGT-010556` Complete production qualification: DGCNN on Modalix
+
+## Point Transformer (`ms.arch.15.point-transformer`)
+
+Suggested source: Pointcept · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009426` Resolve and pin the upstream implementation: Point Transformer
+- [ ] `MS-ARCH-REG-009427` Verify implementation code license: Point Transformer
+- [ ] `MS-ARCH-REG-009428` Curate a license-compliant reference source snapshot: Point Transformer
+- [ ] `MS-ARCH-REG-009429` Verify pretrained-weight terms separately: Point Transformer
+- [ ] `MS-ARCH-REG-009430` Resolve the research paper and rights record: Point Transformer
+- [ ] `MS-ARCH-REG-009431` Inspect implementation, dependencies, and mathematical operations: Point Transformer
+- [ ] `MS-ARCH-REG-009432` Lock isolated architecture dependencies: Point Transformer
+- [ ] `MS-ARCH-REG-009433` Specify input, output, and shape contracts: Point Transformer
+- [ ] `MS-ARCH-REG-009434` Define supported variants and configuration schema: Point Transformer
+- [ ] `MS-ARCH-REG-009435` Verify config validation and model construction: Point Transformer
+- [ ] `MS-ARCH-REG-009436` Validate shape, parameter, compute, and memory estimates: Point Transformer
+- [ ] `MS-ARCH-REG-009437` Specify modality, dataset, preprocessing, and postprocessing: Point Transformer
+- [ ] `MS-ARCH-REG-009438` Build a deterministic architecture data fixture: Point Transformer
+- [ ] `MS-ARCH-REG-009439` Specify training, losses, metrics, and reproducibility: Point Transformer
+- [ ] `MS-ARCH-REG-009440` Run a minimal training and evaluation workflow: Point Transformer
+- [ ] `MS-ARCH-REG-009441` Specify pretrained loading and checkpoint conversion: Point Transformer
+- [ ] `MS-ARCH-REG-009442` Verify checkpoint round-trip and training resume: Point Transformer
+- [ ] `MS-ARCH-REG-009443` Specify surgery and pruning support: Point Transformer
+- [ ] `MS-ARCH-REG-009444` Specify quantization and distillation support: Point Transformer
+- [ ] `MS-ARCH-REG-009445` Specify architecture search dimensions and constraints: Point Transformer
+- [ ] `MS-ARCH-REG-009446` Verify portable export and runtime parity: Point Transformer
+- [ ] `MS-ARCH-REG-009447` Package architecture-specific deployment metadata: Point Transformer
+- [ ] `MS-ARCH-REG-009448` Analyze accelerator target compatibility: Point Transformer
+- [ ] `MS-ARCH-REG-009449` Verify numerical and gradient behavior: Point Transformer
+- [ ] `MS-ARCH-REG-009450` Specify model-family qualification policy: Point Transformer
+- [ ] `MS-ARCH-TGT-010557` Analyze architecture compatibility: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010558` Verify target quantization: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010559` Verify target compilation or delegate preparation: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010560` Verify host functional execution: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010561` Verify physical hardware execution: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010562` Verify hardware performance: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010563` Complete production qualification: Point Transformer on LiteRT
+- [ ] `MS-ARCH-TGT-010564` Analyze architecture compatibility: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010565` Verify target quantization: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010566` Verify target compilation or delegate preparation: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010567` Verify host functional execution: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010568` Verify physical hardware execution: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010569` Verify hardware performance: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010570` Complete production qualification: Point Transformer on TensorRT
+- [ ] `MS-ARCH-TGT-010571` Analyze architecture compatibility: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010572` Verify target quantization: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010573` Verify target compilation or delegate preparation: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010574` Verify host functional execution: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010575` Verify physical hardware execution: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010576` Verify hardware performance: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010577` Complete production qualification: Point Transformer on Hailo
+- [ ] `MS-ARCH-TGT-010578` Analyze architecture compatibility: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010579` Verify target quantization: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010580` Verify target compilation or delegate preparation: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010581` Verify host functional execution: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010582` Verify physical hardware execution: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010583` Verify hardware performance: Point Transformer on Modalix
+- [ ] `MS-ARCH-TGT-010584` Complete production qualification: Point Transformer on Modalix
+
+## Point Transformer V2/V3 (`ms.arch.15.point-transformer-v2-v3`)
+
+Suggested source: Pointcept · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009451` Resolve and pin the upstream implementation: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009452` Verify implementation code license: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009453` Curate a license-compliant reference source snapshot: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009454` Verify pretrained-weight terms separately: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009455` Resolve the research paper and rights record: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009456` Inspect implementation, dependencies, and mathematical operations: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009457` Lock isolated architecture dependencies: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009458` Specify input, output, and shape contracts: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009459` Define supported variants and configuration schema: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009460` Verify config validation and model construction: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009461` Validate shape, parameter, compute, and memory estimates: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009462` Specify modality, dataset, preprocessing, and postprocessing: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009463` Build a deterministic architecture data fixture: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009464` Specify training, losses, metrics, and reproducibility: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009465` Run a minimal training and evaluation workflow: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009466` Specify pretrained loading and checkpoint conversion: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009467` Verify checkpoint round-trip and training resume: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009468` Specify surgery and pruning support: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009469` Specify quantization and distillation support: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009470` Specify architecture search dimensions and constraints: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009471` Verify portable export and runtime parity: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009472` Package architecture-specific deployment metadata: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009473` Analyze accelerator target compatibility: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009474` Verify numerical and gradient behavior: Point Transformer V2/V3
+- [ ] `MS-ARCH-REG-009475` Specify model-family qualification policy: Point Transformer V2/V3
+- [ ] `MS-ARCH-TGT-010585` Analyze architecture compatibility: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010586` Verify target quantization: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010587` Verify target compilation or delegate preparation: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010588` Verify host functional execution: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010589` Verify physical hardware execution: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010590` Verify hardware performance: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010591` Complete production qualification: Point Transformer V2/V3 on LiteRT
+- [ ] `MS-ARCH-TGT-010592` Analyze architecture compatibility: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010593` Verify target quantization: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010594` Verify target compilation or delegate preparation: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010595` Verify host functional execution: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010596` Verify physical hardware execution: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010597` Verify hardware performance: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010598` Complete production qualification: Point Transformer V2/V3 on TensorRT
+- [ ] `MS-ARCH-TGT-010599` Analyze architecture compatibility: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010600` Verify target quantization: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010601` Verify target compilation or delegate preparation: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010602` Verify host functional execution: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010603` Verify physical hardware execution: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010604` Verify hardware performance: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010605` Complete production qualification: Point Transformer V2/V3 on Hailo
+- [ ] `MS-ARCH-TGT-010606` Analyze architecture compatibility: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010607` Verify target quantization: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010608` Verify target compilation or delegate preparation: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010609` Verify host functional execution: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010610` Verify physical hardware execution: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010611` Verify hardware performance: Point Transformer V2/V3 on Modalix
+- [ ] `MS-ARCH-TGT-010612` Complete production qualification: Point Transformer V2/V3 on Modalix
+
+## PointNeXt (`ms.arch.15.pointnext`)
+
+Suggested source: Official PointNeXt · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009476` Resolve and pin the upstream implementation: PointNeXt
+- [ ] `MS-ARCH-REG-009477` Verify implementation code license: PointNeXt
+- [ ] `MS-ARCH-REG-009478` Curate a license-compliant reference source snapshot: PointNeXt
+- [ ] `MS-ARCH-REG-009479` Verify pretrained-weight terms separately: PointNeXt
+- [ ] `MS-ARCH-REG-009480` Resolve the research paper and rights record: PointNeXt
+- [ ] `MS-ARCH-REG-009481` Inspect implementation, dependencies, and mathematical operations: PointNeXt
+- [ ] `MS-ARCH-REG-009482` Lock isolated architecture dependencies: PointNeXt
+- [ ] `MS-ARCH-REG-009483` Specify input, output, and shape contracts: PointNeXt
+- [ ] `MS-ARCH-REG-009484` Define supported variants and configuration schema: PointNeXt
+- [ ] `MS-ARCH-REG-009485` Verify config validation and model construction: PointNeXt
+- [ ] `MS-ARCH-REG-009486` Validate shape, parameter, compute, and memory estimates: PointNeXt
+- [ ] `MS-ARCH-REG-009487` Specify modality, dataset, preprocessing, and postprocessing: PointNeXt
+- [ ] `MS-ARCH-REG-009488` Build a deterministic architecture data fixture: PointNeXt
+- [ ] `MS-ARCH-REG-009489` Specify training, losses, metrics, and reproducibility: PointNeXt
+- [ ] `MS-ARCH-REG-009490` Run a minimal training and evaluation workflow: PointNeXt
+- [ ] `MS-ARCH-REG-009491` Specify pretrained loading and checkpoint conversion: PointNeXt
+- [ ] `MS-ARCH-REG-009492` Verify checkpoint round-trip and training resume: PointNeXt
+- [ ] `MS-ARCH-REG-009493` Specify surgery and pruning support: PointNeXt
+- [ ] `MS-ARCH-REG-009494` Specify quantization and distillation support: PointNeXt
+- [ ] `MS-ARCH-REG-009495` Specify architecture search dimensions and constraints: PointNeXt
+- [ ] `MS-ARCH-REG-009496` Verify portable export and runtime parity: PointNeXt
+- [ ] `MS-ARCH-REG-009497` Package architecture-specific deployment metadata: PointNeXt
+- [ ] `MS-ARCH-REG-009498` Analyze accelerator target compatibility: PointNeXt
+- [ ] `MS-ARCH-REG-009499` Verify numerical and gradient behavior: PointNeXt
+- [ ] `MS-ARCH-REG-009500` Specify model-family qualification policy: PointNeXt
+- [ ] `MS-ARCH-TGT-010613` Analyze architecture compatibility: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010614` Verify target quantization: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010615` Verify target compilation or delegate preparation: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010616` Verify host functional execution: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010617` Verify physical hardware execution: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010618` Verify hardware performance: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010619` Complete production qualification: PointNeXt on LiteRT
+- [ ] `MS-ARCH-TGT-010620` Analyze architecture compatibility: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010621` Verify target quantization: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010622` Verify target compilation or delegate preparation: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010623` Verify host functional execution: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010624` Verify physical hardware execution: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010625` Verify hardware performance: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010626` Complete production qualification: PointNeXt on TensorRT
+- [ ] `MS-ARCH-TGT-010627` Analyze architecture compatibility: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010628` Verify target quantization: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010629` Verify target compilation or delegate preparation: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010630` Verify host functional execution: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010631` Verify physical hardware execution: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010632` Verify hardware performance: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010633` Complete production qualification: PointNeXt on Hailo
+- [ ] `MS-ARCH-TGT-010634` Analyze architecture compatibility: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010635` Verify target quantization: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010636` Verify target compilation or delegate preparation: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010637` Verify host functional execution: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010638` Verify physical hardware execution: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010639` Verify hardware performance: PointNeXt on Modalix
+- [ ] `MS-ARCH-TGT-010640` Complete production qualification: PointNeXt on Modalix
+
+## KPConv (`ms.arch.15.kpconv`)
+
+Suggested source: KPConv PyTorch · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009501` Resolve and pin the upstream implementation: KPConv
+- [ ] `MS-ARCH-REG-009502` Verify implementation code license: KPConv
+- [ ] `MS-ARCH-REG-009503` Curate a license-compliant reference source snapshot: KPConv
+- [ ] `MS-ARCH-REG-009504` Verify pretrained-weight terms separately: KPConv
+- [ ] `MS-ARCH-REG-009505` Resolve the research paper and rights record: KPConv
+- [ ] `MS-ARCH-REG-009506` Inspect implementation, dependencies, and mathematical operations: KPConv
+- [ ] `MS-ARCH-REG-009507` Lock isolated architecture dependencies: KPConv
+- [ ] `MS-ARCH-REG-009508` Specify input, output, and shape contracts: KPConv
+- [ ] `MS-ARCH-REG-009509` Define supported variants and configuration schema: KPConv
+- [ ] `MS-ARCH-REG-009510` Verify config validation and model construction: KPConv
+- [ ] `MS-ARCH-REG-009511` Validate shape, parameter, compute, and memory estimates: KPConv
+- [ ] `MS-ARCH-REG-009512` Specify modality, dataset, preprocessing, and postprocessing: KPConv
+- [ ] `MS-ARCH-REG-009513` Build a deterministic architecture data fixture: KPConv
+- [ ] `MS-ARCH-REG-009514` Specify training, losses, metrics, and reproducibility: KPConv
+- [ ] `MS-ARCH-REG-009515` Run a minimal training and evaluation workflow: KPConv
+- [ ] `MS-ARCH-REG-009516` Specify pretrained loading and checkpoint conversion: KPConv
+- [ ] `MS-ARCH-REG-009517` Verify checkpoint round-trip and training resume: KPConv
+- [ ] `MS-ARCH-REG-009518` Specify surgery and pruning support: KPConv
+- [ ] `MS-ARCH-REG-009519` Specify quantization and distillation support: KPConv
+- [ ] `MS-ARCH-REG-009520` Specify architecture search dimensions and constraints: KPConv
+- [ ] `MS-ARCH-REG-009521` Verify portable export and runtime parity: KPConv
+- [ ] `MS-ARCH-REG-009522` Package architecture-specific deployment metadata: KPConv
+- [ ] `MS-ARCH-REG-009523` Analyze accelerator target compatibility: KPConv
+- [ ] `MS-ARCH-REG-009524` Verify numerical and gradient behavior: KPConv
+- [ ] `MS-ARCH-REG-009525` Specify model-family qualification policy: KPConv
+- [ ] `MS-ARCH-TGT-010641` Analyze architecture compatibility: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010642` Verify target quantization: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010643` Verify target compilation or delegate preparation: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010644` Verify host functional execution: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010645` Verify physical hardware execution: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010646` Verify hardware performance: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010647` Complete production qualification: KPConv on LiteRT
+- [ ] `MS-ARCH-TGT-010648` Analyze architecture compatibility: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010649` Verify target quantization: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010650` Verify target compilation or delegate preparation: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010651` Verify host functional execution: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010652` Verify physical hardware execution: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010653` Verify hardware performance: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010654` Complete production qualification: KPConv on TensorRT
+- [ ] `MS-ARCH-TGT-010655` Analyze architecture compatibility: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010656` Verify target quantization: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010657` Verify target compilation or delegate preparation: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010658` Verify host functional execution: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010659` Verify physical hardware execution: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010660` Verify hardware performance: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010661` Complete production qualification: KPConv on Hailo
+- [ ] `MS-ARCH-TGT-010662` Analyze architecture compatibility: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010663` Verify target quantization: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010664` Verify target compilation or delegate preparation: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010665` Verify host functional execution: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010666` Verify physical hardware execution: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010667` Verify hardware performance: KPConv on Modalix
+- [ ] `MS-ARCH-TGT-010668` Complete production qualification: KPConv on Modalix
+
+## RandLA-Net (`ms.arch.15.randla-net`)
+
+Suggested source: Open3D-ML · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009526` Resolve and pin the upstream implementation: RandLA-Net
+- [ ] `MS-ARCH-REG-009527` Verify implementation code license: RandLA-Net
+- [ ] `MS-ARCH-REG-009528` Curate a license-compliant reference source snapshot: RandLA-Net
+- [ ] `MS-ARCH-REG-009529` Verify pretrained-weight terms separately: RandLA-Net
+- [ ] `MS-ARCH-REG-009530` Resolve the research paper and rights record: RandLA-Net
+- [ ] `MS-ARCH-REG-009531` Inspect implementation, dependencies, and mathematical operations: RandLA-Net
+- [ ] `MS-ARCH-REG-009532` Lock isolated architecture dependencies: RandLA-Net
+- [ ] `MS-ARCH-REG-009533` Specify input, output, and shape contracts: RandLA-Net
+- [ ] `MS-ARCH-REG-009534` Define supported variants and configuration schema: RandLA-Net
+- [ ] `MS-ARCH-REG-009535` Verify config validation and model construction: RandLA-Net
+- [ ] `MS-ARCH-REG-009536` Validate shape, parameter, compute, and memory estimates: RandLA-Net
+- [ ] `MS-ARCH-REG-009537` Specify modality, dataset, preprocessing, and postprocessing: RandLA-Net
+- [ ] `MS-ARCH-REG-009538` Build a deterministic architecture data fixture: RandLA-Net
+- [ ] `MS-ARCH-REG-009539` Specify training, losses, metrics, and reproducibility: RandLA-Net
+- [ ] `MS-ARCH-REG-009540` Run a minimal training and evaluation workflow: RandLA-Net
+- [ ] `MS-ARCH-REG-009541` Specify pretrained loading and checkpoint conversion: RandLA-Net
+- [ ] `MS-ARCH-REG-009542` Verify checkpoint round-trip and training resume: RandLA-Net
+- [ ] `MS-ARCH-REG-009543` Specify surgery and pruning support: RandLA-Net
+- [ ] `MS-ARCH-REG-009544` Specify quantization and distillation support: RandLA-Net
+- [ ] `MS-ARCH-REG-009545` Specify architecture search dimensions and constraints: RandLA-Net
+- [ ] `MS-ARCH-REG-009546` Verify portable export and runtime parity: RandLA-Net
+- [ ] `MS-ARCH-REG-009547` Package architecture-specific deployment metadata: RandLA-Net
+- [ ] `MS-ARCH-REG-009548` Analyze accelerator target compatibility: RandLA-Net
+- [ ] `MS-ARCH-REG-009549` Verify numerical and gradient behavior: RandLA-Net
+- [ ] `MS-ARCH-REG-009550` Specify model-family qualification policy: RandLA-Net
+- [ ] `MS-ARCH-TGT-010669` Analyze architecture compatibility: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010670` Verify target quantization: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010671` Verify target compilation or delegate preparation: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010672` Verify host functional execution: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010673` Verify physical hardware execution: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010674` Verify hardware performance: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010675` Complete production qualification: RandLA-Net on LiteRT
+- [ ] `MS-ARCH-TGT-010676` Analyze architecture compatibility: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010677` Verify target quantization: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010678` Verify target compilation or delegate preparation: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010679` Verify host functional execution: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010680` Verify physical hardware execution: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010681` Verify hardware performance: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010682` Complete production qualification: RandLA-Net on TensorRT
+- [ ] `MS-ARCH-TGT-010683` Analyze architecture compatibility: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010684` Verify target quantization: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010685` Verify target compilation or delegate preparation: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010686` Verify host functional execution: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010687` Verify physical hardware execution: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010688` Verify hardware performance: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010689` Complete production qualification: RandLA-Net on Hailo
+- [ ] `MS-ARCH-TGT-010690` Analyze architecture compatibility: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010691` Verify target quantization: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010692` Verify target compilation or delegate preparation: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010693` Verify host functional execution: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010694` Verify physical hardware execution: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010695` Verify hardware performance: RandLA-Net on Modalix
+- [ ] `MS-ARCH-TGT-010696` Complete production qualification: RandLA-Net on Modalix
+
+## Sparse 3D CNN (`ms.arch.15.sparse-3d-cnn`)
+
+Suggested source: MinkowskiEngine · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009551` Resolve and pin the upstream implementation: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009552` Verify implementation code license: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009553` Curate a license-compliant reference source snapshot: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009554` Verify pretrained-weight terms separately: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009555` Resolve the research paper and rights record: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009556` Inspect implementation, dependencies, and mathematical operations: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009557` Lock isolated architecture dependencies: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009558` Specify input, output, and shape contracts: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009559` Define supported variants and configuration schema: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009560` Verify config validation and model construction: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009561` Validate shape, parameter, compute, and memory estimates: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009562` Specify modality, dataset, preprocessing, and postprocessing: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009563` Build a deterministic architecture data fixture: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009564` Specify training, losses, metrics, and reproducibility: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009565` Run a minimal training and evaluation workflow: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009566` Specify pretrained loading and checkpoint conversion: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009567` Verify checkpoint round-trip and training resume: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009568` Specify surgery and pruning support: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009569` Specify quantization and distillation support: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009570` Specify architecture search dimensions and constraints: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009571` Verify portable export and runtime parity: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009572` Package architecture-specific deployment metadata: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009573` Analyze accelerator target compatibility: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009574` Verify numerical and gradient behavior: Sparse 3D CNN
+- [ ] `MS-ARCH-REG-009575` Specify model-family qualification policy: Sparse 3D CNN
+- [ ] `MS-ARCH-TGT-010697` Analyze architecture compatibility: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010698` Verify target quantization: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010699` Verify target compilation or delegate preparation: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010700` Verify host functional execution: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010701` Verify physical hardware execution: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010702` Verify hardware performance: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010703` Complete production qualification: Sparse 3D CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010704` Analyze architecture compatibility: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010705` Verify target quantization: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010706` Verify target compilation or delegate preparation: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010707` Verify host functional execution: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010708` Verify physical hardware execution: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010709` Verify hardware performance: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010710` Complete production qualification: Sparse 3D CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010711` Analyze architecture compatibility: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010712` Verify target quantization: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010713` Verify target compilation or delegate preparation: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010714` Verify host functional execution: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010715` Verify physical hardware execution: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010716` Verify hardware performance: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010717` Complete production qualification: Sparse 3D CNN on Hailo
+- [ ] `MS-ARCH-TGT-010718` Analyze architecture compatibility: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010719` Verify target quantization: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010720` Verify target compilation or delegate preparation: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010721` Verify host functional execution: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010722` Verify physical hardware execution: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010723` Verify hardware performance: Sparse 3D CNN on Modalix
+- [ ] `MS-ARCH-TGT-010724` Complete production qualification: Sparse 3D CNN on Modalix
+
+## VoxelNet (`ms.arch.15.voxelnet`)
+
+Suggested source: MMDetection3D · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009576` Resolve and pin the upstream implementation: VoxelNet
+- [ ] `MS-ARCH-REG-009577` Verify implementation code license: VoxelNet
+- [ ] `MS-ARCH-REG-009578` Curate a license-compliant reference source snapshot: VoxelNet
+- [ ] `MS-ARCH-REG-009579` Verify pretrained-weight terms separately: VoxelNet
+- [ ] `MS-ARCH-REG-009580` Resolve the research paper and rights record: VoxelNet
+- [ ] `MS-ARCH-REG-009581` Inspect implementation, dependencies, and mathematical operations: VoxelNet
+- [ ] `MS-ARCH-REG-009582` Lock isolated architecture dependencies: VoxelNet
+- [ ] `MS-ARCH-REG-009583` Specify input, output, and shape contracts: VoxelNet
+- [ ] `MS-ARCH-REG-009584` Define supported variants and configuration schema: VoxelNet
+- [ ] `MS-ARCH-REG-009585` Verify config validation and model construction: VoxelNet
+- [ ] `MS-ARCH-REG-009586` Validate shape, parameter, compute, and memory estimates: VoxelNet
+- [ ] `MS-ARCH-REG-009587` Specify modality, dataset, preprocessing, and postprocessing: VoxelNet
+- [ ] `MS-ARCH-REG-009588` Build a deterministic architecture data fixture: VoxelNet
+- [ ] `MS-ARCH-REG-009589` Specify training, losses, metrics, and reproducibility: VoxelNet
+- [ ] `MS-ARCH-REG-009590` Run a minimal training and evaluation workflow: VoxelNet
+- [ ] `MS-ARCH-REG-009591` Specify pretrained loading and checkpoint conversion: VoxelNet
+- [ ] `MS-ARCH-REG-009592` Verify checkpoint round-trip and training resume: VoxelNet
+- [ ] `MS-ARCH-REG-009593` Specify surgery and pruning support: VoxelNet
+- [ ] `MS-ARCH-REG-009594` Specify quantization and distillation support: VoxelNet
+- [ ] `MS-ARCH-REG-009595` Specify architecture search dimensions and constraints: VoxelNet
+- [ ] `MS-ARCH-REG-009596` Verify portable export and runtime parity: VoxelNet
+- [ ] `MS-ARCH-REG-009597` Package architecture-specific deployment metadata: VoxelNet
+- [ ] `MS-ARCH-REG-009598` Analyze accelerator target compatibility: VoxelNet
+- [ ] `MS-ARCH-REG-009599` Verify numerical and gradient behavior: VoxelNet
+- [ ] `MS-ARCH-REG-009600` Specify model-family qualification policy: VoxelNet
+- [ ] `MS-ARCH-TGT-010725` Analyze architecture compatibility: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010726` Verify target quantization: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010727` Verify target compilation or delegate preparation: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010728` Verify host functional execution: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010729` Verify physical hardware execution: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010730` Verify hardware performance: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010731` Complete production qualification: VoxelNet on LiteRT
+- [ ] `MS-ARCH-TGT-010732` Analyze architecture compatibility: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010733` Verify target quantization: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010734` Verify target compilation or delegate preparation: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010735` Verify host functional execution: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010736` Verify physical hardware execution: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010737` Verify hardware performance: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010738` Complete production qualification: VoxelNet on TensorRT
+- [ ] `MS-ARCH-TGT-010739` Analyze architecture compatibility: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010740` Verify target quantization: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010741` Verify target compilation or delegate preparation: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010742` Verify host functional execution: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010743` Verify physical hardware execution: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010744` Verify hardware performance: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010745` Complete production qualification: VoxelNet on Hailo
+- [ ] `MS-ARCH-TGT-010746` Analyze architecture compatibility: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010747` Verify target quantization: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010748` Verify target compilation or delegate preparation: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010749` Verify host functional execution: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010750` Verify physical hardware execution: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010751` Verify hardware performance: VoxelNet on Modalix
+- [ ] `MS-ARCH-TGT-010752` Complete production qualification: VoxelNet on Modalix
+
+## SECOND (`ms.arch.15.second`)
+
+Suggested source: OpenPCDet · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009601` Resolve and pin the upstream implementation: SECOND
+- [ ] `MS-ARCH-REG-009602` Verify implementation code license: SECOND
+- [ ] `MS-ARCH-REG-009603` Curate a license-compliant reference source snapshot: SECOND
+- [ ] `MS-ARCH-REG-009604` Verify pretrained-weight terms separately: SECOND
+- [ ] `MS-ARCH-REG-009605` Resolve the research paper and rights record: SECOND
+- [ ] `MS-ARCH-REG-009606` Inspect implementation, dependencies, and mathematical operations: SECOND
+- [ ] `MS-ARCH-REG-009607` Lock isolated architecture dependencies: SECOND
+- [ ] `MS-ARCH-REG-009608` Specify input, output, and shape contracts: SECOND
+- [ ] `MS-ARCH-REG-009609` Define supported variants and configuration schema: SECOND
+- [ ] `MS-ARCH-REG-009610` Verify config validation and model construction: SECOND
+- [ ] `MS-ARCH-REG-009611` Validate shape, parameter, compute, and memory estimates: SECOND
+- [ ] `MS-ARCH-REG-009612` Specify modality, dataset, preprocessing, and postprocessing: SECOND
+- [ ] `MS-ARCH-REG-009613` Build a deterministic architecture data fixture: SECOND
+- [ ] `MS-ARCH-REG-009614` Specify training, losses, metrics, and reproducibility: SECOND
+- [ ] `MS-ARCH-REG-009615` Run a minimal training and evaluation workflow: SECOND
+- [ ] `MS-ARCH-REG-009616` Specify pretrained loading and checkpoint conversion: SECOND
+- [ ] `MS-ARCH-REG-009617` Verify checkpoint round-trip and training resume: SECOND
+- [ ] `MS-ARCH-REG-009618` Specify surgery and pruning support: SECOND
+- [ ] `MS-ARCH-REG-009619` Specify quantization and distillation support: SECOND
+- [ ] `MS-ARCH-REG-009620` Specify architecture search dimensions and constraints: SECOND
+- [ ] `MS-ARCH-REG-009621` Verify portable export and runtime parity: SECOND
+- [ ] `MS-ARCH-REG-009622` Package architecture-specific deployment metadata: SECOND
+- [ ] `MS-ARCH-REG-009623` Analyze accelerator target compatibility: SECOND
+- [ ] `MS-ARCH-REG-009624` Verify numerical and gradient behavior: SECOND
+- [ ] `MS-ARCH-REG-009625` Specify model-family qualification policy: SECOND
+- [ ] `MS-ARCH-TGT-010753` Analyze architecture compatibility: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010754` Verify target quantization: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010755` Verify target compilation or delegate preparation: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010756` Verify host functional execution: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010757` Verify physical hardware execution: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010758` Verify hardware performance: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010759` Complete production qualification: SECOND on LiteRT
+- [ ] `MS-ARCH-TGT-010760` Analyze architecture compatibility: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010761` Verify target quantization: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010762` Verify target compilation or delegate preparation: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010763` Verify host functional execution: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010764` Verify physical hardware execution: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010765` Verify hardware performance: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010766` Complete production qualification: SECOND on TensorRT
+- [ ] `MS-ARCH-TGT-010767` Analyze architecture compatibility: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010768` Verify target quantization: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010769` Verify target compilation or delegate preparation: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010770` Verify host functional execution: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010771` Verify physical hardware execution: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010772` Verify hardware performance: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010773` Complete production qualification: SECOND on Hailo
+- [ ] `MS-ARCH-TGT-010774` Analyze architecture compatibility: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010775` Verify target quantization: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010776` Verify target compilation or delegate preparation: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010777` Verify host functional execution: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010778` Verify physical hardware execution: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010779` Verify hardware performance: SECOND on Modalix
+- [ ] `MS-ARCH-TGT-010780` Complete production qualification: SECOND on Modalix
+
+## PointPillars (`ms.arch.15.pointpillars`)
+
+Suggested source: OpenPCDet · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009626` Resolve and pin the upstream implementation: PointPillars
+- [ ] `MS-ARCH-REG-009627` Verify implementation code license: PointPillars
+- [ ] `MS-ARCH-REG-009628` Curate a license-compliant reference source snapshot: PointPillars
+- [ ] `MS-ARCH-REG-009629` Verify pretrained-weight terms separately: PointPillars
+- [ ] `MS-ARCH-REG-009630` Resolve the research paper and rights record: PointPillars
+- [ ] `MS-ARCH-REG-009631` Inspect implementation, dependencies, and mathematical operations: PointPillars
+- [ ] `MS-ARCH-REG-009632` Lock isolated architecture dependencies: PointPillars
+- [ ] `MS-ARCH-REG-009633` Specify input, output, and shape contracts: PointPillars
+- [ ] `MS-ARCH-REG-009634` Define supported variants and configuration schema: PointPillars
+- [ ] `MS-ARCH-REG-009635` Verify config validation and model construction: PointPillars
+- [ ] `MS-ARCH-REG-009636` Validate shape, parameter, compute, and memory estimates: PointPillars
+- [ ] `MS-ARCH-REG-009637` Specify modality, dataset, preprocessing, and postprocessing: PointPillars
+- [ ] `MS-ARCH-REG-009638` Build a deterministic architecture data fixture: PointPillars
+- [ ] `MS-ARCH-REG-009639` Specify training, losses, metrics, and reproducibility: PointPillars
+- [ ] `MS-ARCH-REG-009640` Run a minimal training and evaluation workflow: PointPillars
+- [ ] `MS-ARCH-REG-009641` Specify pretrained loading and checkpoint conversion: PointPillars
+- [ ] `MS-ARCH-REG-009642` Verify checkpoint round-trip and training resume: PointPillars
+- [ ] `MS-ARCH-REG-009643` Specify surgery and pruning support: PointPillars
+- [ ] `MS-ARCH-REG-009644` Specify quantization and distillation support: PointPillars
+- [ ] `MS-ARCH-REG-009645` Specify architecture search dimensions and constraints: PointPillars
+- [ ] `MS-ARCH-REG-009646` Verify portable export and runtime parity: PointPillars
+- [ ] `MS-ARCH-REG-009647` Package architecture-specific deployment metadata: PointPillars
+- [ ] `MS-ARCH-REG-009648` Analyze accelerator target compatibility: PointPillars
+- [ ] `MS-ARCH-REG-009649` Verify numerical and gradient behavior: PointPillars
+- [ ] `MS-ARCH-REG-009650` Specify model-family qualification policy: PointPillars
+- [ ] `MS-ARCH-TGT-010781` Analyze architecture compatibility: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010782` Verify target quantization: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010783` Verify target compilation or delegate preparation: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010784` Verify host functional execution: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010785` Verify physical hardware execution: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010786` Verify hardware performance: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010787` Complete production qualification: PointPillars on LiteRT
+- [ ] `MS-ARCH-TGT-010788` Analyze architecture compatibility: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010789` Verify target quantization: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010790` Verify target compilation or delegate preparation: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010791` Verify host functional execution: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010792` Verify physical hardware execution: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010793` Verify hardware performance: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010794` Complete production qualification: PointPillars on TensorRT
+- [ ] `MS-ARCH-TGT-010795` Analyze architecture compatibility: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010796` Verify target quantization: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010797` Verify target compilation or delegate preparation: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010798` Verify host functional execution: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010799` Verify physical hardware execution: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010800` Verify hardware performance: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010801` Complete production qualification: PointPillars on Hailo
+- [ ] `MS-ARCH-TGT-010802` Analyze architecture compatibility: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010803` Verify target quantization: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010804` Verify target compilation or delegate preparation: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010805` Verify host functional execution: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010806` Verify physical hardware execution: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010807` Verify hardware performance: PointPillars on Modalix
+- [ ] `MS-ARCH-TGT-010808` Complete production qualification: PointPillars on Modalix
+
+## CenterPoint (`ms.arch.15.centerpoint`)
+
+Suggested source: OpenPCDet · seed priority: P0 · status: not verified
+
+- [ ] `MS-ARCH-REG-009651` Resolve and pin the upstream implementation: CenterPoint
+- [ ] `MS-ARCH-REG-009652` Verify implementation code license: CenterPoint
+- [ ] `MS-ARCH-REG-009653` Curate a license-compliant reference source snapshot: CenterPoint
+- [ ] `MS-ARCH-REG-009654` Verify pretrained-weight terms separately: CenterPoint
+- [ ] `MS-ARCH-REG-009655` Resolve the research paper and rights record: CenterPoint
+- [ ] `MS-ARCH-REG-009656` Inspect implementation, dependencies, and mathematical operations: CenterPoint
+- [ ] `MS-ARCH-REG-009657` Lock isolated architecture dependencies: CenterPoint
+- [ ] `MS-ARCH-REG-009658` Specify input, output, and shape contracts: CenterPoint
+- [ ] `MS-ARCH-REG-009659` Define supported variants and configuration schema: CenterPoint
+- [ ] `MS-ARCH-REG-009660` Verify config validation and model construction: CenterPoint
+- [ ] `MS-ARCH-REG-009661` Validate shape, parameter, compute, and memory estimates: CenterPoint
+- [ ] `MS-ARCH-REG-009662` Specify modality, dataset, preprocessing, and postprocessing: CenterPoint
+- [ ] `MS-ARCH-REG-009663` Build a deterministic architecture data fixture: CenterPoint
+- [ ] `MS-ARCH-REG-009664` Specify training, losses, metrics, and reproducibility: CenterPoint
+- [ ] `MS-ARCH-REG-009665` Run a minimal training and evaluation workflow: CenterPoint
+- [ ] `MS-ARCH-REG-009666` Specify pretrained loading and checkpoint conversion: CenterPoint
+- [ ] `MS-ARCH-REG-009667` Verify checkpoint round-trip and training resume: CenterPoint
+- [ ] `MS-ARCH-REG-009668` Specify surgery and pruning support: CenterPoint
+- [ ] `MS-ARCH-REG-009669` Specify quantization and distillation support: CenterPoint
+- [ ] `MS-ARCH-REG-009670` Specify architecture search dimensions and constraints: CenterPoint
+- [ ] `MS-ARCH-REG-009671` Verify portable export and runtime parity: CenterPoint
+- [ ] `MS-ARCH-REG-009672` Package architecture-specific deployment metadata: CenterPoint
+- [ ] `MS-ARCH-REG-009673` Analyze accelerator target compatibility: CenterPoint
+- [ ] `MS-ARCH-REG-009674` Verify numerical and gradient behavior: CenterPoint
+- [ ] `MS-ARCH-REG-009675` Specify model-family qualification policy: CenterPoint
+- [ ] `MS-ARCH-TGT-010809` Analyze architecture compatibility: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010810` Verify target quantization: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010811` Verify target compilation or delegate preparation: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010812` Verify host functional execution: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010813` Verify physical hardware execution: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010814` Verify hardware performance: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010815` Complete production qualification: CenterPoint on LiteRT
+- [ ] `MS-ARCH-TGT-010816` Analyze architecture compatibility: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010817` Verify target quantization: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010818` Verify target compilation or delegate preparation: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010819` Verify host functional execution: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010820` Verify physical hardware execution: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010821` Verify hardware performance: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010822` Complete production qualification: CenterPoint on TensorRT
+- [ ] `MS-ARCH-TGT-010823` Analyze architecture compatibility: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010824` Verify target quantization: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010825` Verify target compilation or delegate preparation: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010826` Verify host functional execution: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010827` Verify physical hardware execution: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010828` Verify hardware performance: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010829` Complete production qualification: CenterPoint on Hailo
+- [ ] `MS-ARCH-TGT-010830` Analyze architecture compatibility: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010831` Verify target quantization: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010832` Verify target compilation or delegate preparation: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010833` Verify host functional execution: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010834` Verify physical hardware execution: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010835` Verify hardware performance: CenterPoint on Modalix
+- [ ] `MS-ARCH-TGT-010836` Complete production qualification: CenterPoint on Modalix
+
+## PV-RCNN (`ms.arch.15.pv-rcnn`)
+
+Suggested source: OpenPCDet · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009676` Resolve and pin the upstream implementation: PV-RCNN
+- [ ] `MS-ARCH-REG-009677` Verify implementation code license: PV-RCNN
+- [ ] `MS-ARCH-REG-009678` Curate a license-compliant reference source snapshot: PV-RCNN
+- [ ] `MS-ARCH-REG-009679` Verify pretrained-weight terms separately: PV-RCNN
+- [ ] `MS-ARCH-REG-009680` Resolve the research paper and rights record: PV-RCNN
+- [ ] `MS-ARCH-REG-009681` Inspect implementation, dependencies, and mathematical operations: PV-RCNN
+- [ ] `MS-ARCH-REG-009682` Lock isolated architecture dependencies: PV-RCNN
+- [ ] `MS-ARCH-REG-009683` Specify input, output, and shape contracts: PV-RCNN
+- [ ] `MS-ARCH-REG-009684` Define supported variants and configuration schema: PV-RCNN
+- [ ] `MS-ARCH-REG-009685` Verify config validation and model construction: PV-RCNN
+- [ ] `MS-ARCH-REG-009686` Validate shape, parameter, compute, and memory estimates: PV-RCNN
+- [ ] `MS-ARCH-REG-009687` Specify modality, dataset, preprocessing, and postprocessing: PV-RCNN
+- [ ] `MS-ARCH-REG-009688` Build a deterministic architecture data fixture: PV-RCNN
+- [ ] `MS-ARCH-REG-009689` Specify training, losses, metrics, and reproducibility: PV-RCNN
+- [ ] `MS-ARCH-REG-009690` Run a minimal training and evaluation workflow: PV-RCNN
+- [ ] `MS-ARCH-REG-009691` Specify pretrained loading and checkpoint conversion: PV-RCNN
+- [ ] `MS-ARCH-REG-009692` Verify checkpoint round-trip and training resume: PV-RCNN
+- [ ] `MS-ARCH-REG-009693` Specify surgery and pruning support: PV-RCNN
+- [ ] `MS-ARCH-REG-009694` Specify quantization and distillation support: PV-RCNN
+- [ ] `MS-ARCH-REG-009695` Specify architecture search dimensions and constraints: PV-RCNN
+- [ ] `MS-ARCH-REG-009696` Verify portable export and runtime parity: PV-RCNN
+- [ ] `MS-ARCH-REG-009697` Package architecture-specific deployment metadata: PV-RCNN
+- [ ] `MS-ARCH-REG-009698` Analyze accelerator target compatibility: PV-RCNN
+- [ ] `MS-ARCH-REG-009699` Verify numerical and gradient behavior: PV-RCNN
+- [ ] `MS-ARCH-REG-009700` Specify model-family qualification policy: PV-RCNN
+- [ ] `MS-ARCH-TGT-010837` Analyze architecture compatibility: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010838` Verify target quantization: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010839` Verify target compilation or delegate preparation: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010840` Verify host functional execution: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010841` Verify physical hardware execution: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010842` Verify hardware performance: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010843` Complete production qualification: PV-RCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010844` Analyze architecture compatibility: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010845` Verify target quantization: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010846` Verify target compilation or delegate preparation: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010847` Verify host functional execution: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010848` Verify physical hardware execution: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010849` Verify hardware performance: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010850` Complete production qualification: PV-RCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010851` Analyze architecture compatibility: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010852` Verify target quantization: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010853` Verify target compilation or delegate preparation: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010854` Verify host functional execution: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010855` Verify physical hardware execution: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010856` Verify hardware performance: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010857` Complete production qualification: PV-RCNN on Hailo
+- [ ] `MS-ARCH-TGT-010858` Analyze architecture compatibility: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010859` Verify target quantization: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010860` Verify target compilation or delegate preparation: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010861` Verify host functional execution: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010862` Verify physical hardware execution: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010863` Verify hardware performance: PV-RCNN on Modalix
+- [ ] `MS-ARCH-TGT-010864` Complete production qualification: PV-RCNN on Modalix
+
+## PV-RCNN++ (`ms.arch.15.pv-rcnn-plus-plus`)
+
+Suggested source: OpenPCDet · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009701` Resolve and pin the upstream implementation: PV-RCNN++
+- [ ] `MS-ARCH-REG-009702` Verify implementation code license: PV-RCNN++
+- [ ] `MS-ARCH-REG-009703` Curate a license-compliant reference source snapshot: PV-RCNN++
+- [ ] `MS-ARCH-REG-009704` Verify pretrained-weight terms separately: PV-RCNN++
+- [ ] `MS-ARCH-REG-009705` Resolve the research paper and rights record: PV-RCNN++
+- [ ] `MS-ARCH-REG-009706` Inspect implementation, dependencies, and mathematical operations: PV-RCNN++
+- [ ] `MS-ARCH-REG-009707` Lock isolated architecture dependencies: PV-RCNN++
+- [ ] `MS-ARCH-REG-009708` Specify input, output, and shape contracts: PV-RCNN++
+- [ ] `MS-ARCH-REG-009709` Define supported variants and configuration schema: PV-RCNN++
+- [ ] `MS-ARCH-REG-009710` Verify config validation and model construction: PV-RCNN++
+- [ ] `MS-ARCH-REG-009711` Validate shape, parameter, compute, and memory estimates: PV-RCNN++
+- [ ] `MS-ARCH-REG-009712` Specify modality, dataset, preprocessing, and postprocessing: PV-RCNN++
+- [ ] `MS-ARCH-REG-009713` Build a deterministic architecture data fixture: PV-RCNN++
+- [ ] `MS-ARCH-REG-009714` Specify training, losses, metrics, and reproducibility: PV-RCNN++
+- [ ] `MS-ARCH-REG-009715` Run a minimal training and evaluation workflow: PV-RCNN++
+- [ ] `MS-ARCH-REG-009716` Specify pretrained loading and checkpoint conversion: PV-RCNN++
+- [ ] `MS-ARCH-REG-009717` Verify checkpoint round-trip and training resume: PV-RCNN++
+- [ ] `MS-ARCH-REG-009718` Specify surgery and pruning support: PV-RCNN++
+- [ ] `MS-ARCH-REG-009719` Specify quantization and distillation support: PV-RCNN++
+- [ ] `MS-ARCH-REG-009720` Specify architecture search dimensions and constraints: PV-RCNN++
+- [ ] `MS-ARCH-REG-009721` Verify portable export and runtime parity: PV-RCNN++
+- [ ] `MS-ARCH-REG-009722` Package architecture-specific deployment metadata: PV-RCNN++
+- [ ] `MS-ARCH-REG-009723` Analyze accelerator target compatibility: PV-RCNN++
+- [ ] `MS-ARCH-REG-009724` Verify numerical and gradient behavior: PV-RCNN++
+- [ ] `MS-ARCH-REG-009725` Specify model-family qualification policy: PV-RCNN++
+- [ ] `MS-ARCH-TGT-010865` Analyze architecture compatibility: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010866` Verify target quantization: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010867` Verify target compilation or delegate preparation: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010868` Verify host functional execution: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010869` Verify physical hardware execution: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010870` Verify hardware performance: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010871` Complete production qualification: PV-RCNN++ on LiteRT
+- [ ] `MS-ARCH-TGT-010872` Analyze architecture compatibility: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010873` Verify target quantization: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010874` Verify target compilation or delegate preparation: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010875` Verify host functional execution: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010876` Verify physical hardware execution: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010877` Verify hardware performance: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010878` Complete production qualification: PV-RCNN++ on TensorRT
+- [ ] `MS-ARCH-TGT-010879` Analyze architecture compatibility: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010880` Verify target quantization: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010881` Verify target compilation or delegate preparation: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010882` Verify host functional execution: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010883` Verify physical hardware execution: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010884` Verify hardware performance: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010885` Complete production qualification: PV-RCNN++ on Hailo
+- [ ] `MS-ARCH-TGT-010886` Analyze architecture compatibility: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010887` Verify target quantization: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010888` Verify target compilation or delegate preparation: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010889` Verify host functional execution: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010890` Verify physical hardware execution: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010891` Verify hardware performance: PV-RCNN++ on Modalix
+- [ ] `MS-ARCH-TGT-010892` Complete production qualification: PV-RCNN++ on Modalix
+
+## PointRCNN (`ms.arch.15.pointrcnn`)
+
+Suggested source: OpenPCDet · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009726` Resolve and pin the upstream implementation: PointRCNN
+- [ ] `MS-ARCH-REG-009727` Verify implementation code license: PointRCNN
+- [ ] `MS-ARCH-REG-009728` Curate a license-compliant reference source snapshot: PointRCNN
+- [ ] `MS-ARCH-REG-009729` Verify pretrained-weight terms separately: PointRCNN
+- [ ] `MS-ARCH-REG-009730` Resolve the research paper and rights record: PointRCNN
+- [ ] `MS-ARCH-REG-009731` Inspect implementation, dependencies, and mathematical operations: PointRCNN
+- [ ] `MS-ARCH-REG-009732` Lock isolated architecture dependencies: PointRCNN
+- [ ] `MS-ARCH-REG-009733` Specify input, output, and shape contracts: PointRCNN
+- [ ] `MS-ARCH-REG-009734` Define supported variants and configuration schema: PointRCNN
+- [ ] `MS-ARCH-REG-009735` Verify config validation and model construction: PointRCNN
+- [ ] `MS-ARCH-REG-009736` Validate shape, parameter, compute, and memory estimates: PointRCNN
+- [ ] `MS-ARCH-REG-009737` Specify modality, dataset, preprocessing, and postprocessing: PointRCNN
+- [ ] `MS-ARCH-REG-009738` Build a deterministic architecture data fixture: PointRCNN
+- [ ] `MS-ARCH-REG-009739` Specify training, losses, metrics, and reproducibility: PointRCNN
+- [ ] `MS-ARCH-REG-009740` Run a minimal training and evaluation workflow: PointRCNN
+- [ ] `MS-ARCH-REG-009741` Specify pretrained loading and checkpoint conversion: PointRCNN
+- [ ] `MS-ARCH-REG-009742` Verify checkpoint round-trip and training resume: PointRCNN
+- [ ] `MS-ARCH-REG-009743` Specify surgery and pruning support: PointRCNN
+- [ ] `MS-ARCH-REG-009744` Specify quantization and distillation support: PointRCNN
+- [ ] `MS-ARCH-REG-009745` Specify architecture search dimensions and constraints: PointRCNN
+- [ ] `MS-ARCH-REG-009746` Verify portable export and runtime parity: PointRCNN
+- [ ] `MS-ARCH-REG-009747` Package architecture-specific deployment metadata: PointRCNN
+- [ ] `MS-ARCH-REG-009748` Analyze accelerator target compatibility: PointRCNN
+- [ ] `MS-ARCH-REG-009749` Verify numerical and gradient behavior: PointRCNN
+- [ ] `MS-ARCH-REG-009750` Specify model-family qualification policy: PointRCNN
+- [ ] `MS-ARCH-TGT-010893` Analyze architecture compatibility: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010894` Verify target quantization: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010895` Verify target compilation or delegate preparation: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010896` Verify host functional execution: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010897` Verify physical hardware execution: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010898` Verify hardware performance: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010899` Complete production qualification: PointRCNN on LiteRT
+- [ ] `MS-ARCH-TGT-010900` Analyze architecture compatibility: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010901` Verify target quantization: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010902` Verify target compilation or delegate preparation: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010903` Verify host functional execution: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010904` Verify physical hardware execution: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010905` Verify hardware performance: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010906` Complete production qualification: PointRCNN on TensorRT
+- [ ] `MS-ARCH-TGT-010907` Analyze architecture compatibility: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010908` Verify target quantization: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010909` Verify target compilation or delegate preparation: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010910` Verify host functional execution: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010911` Verify physical hardware execution: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010912` Verify hardware performance: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010913` Complete production qualification: PointRCNN on Hailo
+- [ ] `MS-ARCH-TGT-010914` Analyze architecture compatibility: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010915` Verify target quantization: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010916` Verify target compilation or delegate preparation: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010917` Verify host functional execution: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010918` Verify physical hardware execution: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010919` Verify hardware performance: PointRCNN on Modalix
+- [ ] `MS-ARCH-TGT-010920` Complete production qualification: PointRCNN on Modalix
+
+## Voxel R-CNN (`ms.arch.15.voxel-r-cnn`)
+
+Suggested source: OpenPCDet · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009751` Resolve and pin the upstream implementation: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009752` Verify implementation code license: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009753` Curate a license-compliant reference source snapshot: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009754` Verify pretrained-weight terms separately: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009755` Resolve the research paper and rights record: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009756` Inspect implementation, dependencies, and mathematical operations: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009757` Lock isolated architecture dependencies: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009758` Specify input, output, and shape contracts: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009759` Define supported variants and configuration schema: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009760` Verify config validation and model construction: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009761` Validate shape, parameter, compute, and memory estimates: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009762` Specify modality, dataset, preprocessing, and postprocessing: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009763` Build a deterministic architecture data fixture: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009764` Specify training, losses, metrics, and reproducibility: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009765` Run a minimal training and evaluation workflow: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009766` Specify pretrained loading and checkpoint conversion: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009767` Verify checkpoint round-trip and training resume: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009768` Specify surgery and pruning support: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009769` Specify quantization and distillation support: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009770` Specify architecture search dimensions and constraints: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009771` Verify portable export and runtime parity: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009772` Package architecture-specific deployment metadata: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009773` Analyze accelerator target compatibility: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009774` Verify numerical and gradient behavior: Voxel R-CNN
+- [ ] `MS-ARCH-REG-009775` Specify model-family qualification policy: Voxel R-CNN
+- [ ] `MS-ARCH-TGT-010921` Analyze architecture compatibility: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010922` Verify target quantization: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010923` Verify target compilation or delegate preparation: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010924` Verify host functional execution: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010925` Verify physical hardware execution: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010926` Verify hardware performance: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010927` Complete production qualification: Voxel R-CNN on LiteRT
+- [ ] `MS-ARCH-TGT-010928` Analyze architecture compatibility: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010929` Verify target quantization: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010930` Verify target compilation or delegate preparation: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010931` Verify host functional execution: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010932` Verify physical hardware execution: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010933` Verify hardware performance: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010934` Complete production qualification: Voxel R-CNN on TensorRT
+- [ ] `MS-ARCH-TGT-010935` Analyze architecture compatibility: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010936` Verify target quantization: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010937` Verify target compilation or delegate preparation: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010938` Verify host functional execution: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010939` Verify physical hardware execution: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010940` Verify hardware performance: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010941` Complete production qualification: Voxel R-CNN on Hailo
+- [ ] `MS-ARCH-TGT-010942` Analyze architecture compatibility: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010943` Verify target quantization: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010944` Verify target compilation or delegate preparation: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010945` Verify host functional execution: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010946` Verify physical hardware execution: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010947` Verify hardware performance: Voxel R-CNN on Modalix
+- [ ] `MS-ARCH-TGT-010948` Complete production qualification: Voxel R-CNN on Modalix
+
+## TransFusion (`ms.arch.15.transfusion`)
+
+Suggested source: MMDetection3D · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009776` Resolve and pin the upstream implementation: TransFusion
+- [ ] `MS-ARCH-REG-009777` Verify implementation code license: TransFusion
+- [ ] `MS-ARCH-REG-009778` Curate a license-compliant reference source snapshot: TransFusion
+- [ ] `MS-ARCH-REG-009779` Verify pretrained-weight terms separately: TransFusion
+- [ ] `MS-ARCH-REG-009780` Resolve the research paper and rights record: TransFusion
+- [ ] `MS-ARCH-REG-009781` Inspect implementation, dependencies, and mathematical operations: TransFusion
+- [ ] `MS-ARCH-REG-009782` Lock isolated architecture dependencies: TransFusion
+- [ ] `MS-ARCH-REG-009783` Specify input, output, and shape contracts: TransFusion
+- [ ] `MS-ARCH-REG-009784` Define supported variants and configuration schema: TransFusion
+- [ ] `MS-ARCH-REG-009785` Verify config validation and model construction: TransFusion
+- [ ] `MS-ARCH-REG-009786` Validate shape, parameter, compute, and memory estimates: TransFusion
+- [ ] `MS-ARCH-REG-009787` Specify modality, dataset, preprocessing, and postprocessing: TransFusion
+- [ ] `MS-ARCH-REG-009788` Build a deterministic architecture data fixture: TransFusion
+- [ ] `MS-ARCH-REG-009789` Specify training, losses, metrics, and reproducibility: TransFusion
+- [ ] `MS-ARCH-REG-009790` Run a minimal training and evaluation workflow: TransFusion
+- [ ] `MS-ARCH-REG-009791` Specify pretrained loading and checkpoint conversion: TransFusion
+- [ ] `MS-ARCH-REG-009792` Verify checkpoint round-trip and training resume: TransFusion
+- [ ] `MS-ARCH-REG-009793` Specify surgery and pruning support: TransFusion
+- [ ] `MS-ARCH-REG-009794` Specify quantization and distillation support: TransFusion
+- [ ] `MS-ARCH-REG-009795` Specify architecture search dimensions and constraints: TransFusion
+- [ ] `MS-ARCH-REG-009796` Verify portable export and runtime parity: TransFusion
+- [ ] `MS-ARCH-REG-009797` Package architecture-specific deployment metadata: TransFusion
+- [ ] `MS-ARCH-REG-009798` Analyze accelerator target compatibility: TransFusion
+- [ ] `MS-ARCH-REG-009799` Verify numerical and gradient behavior: TransFusion
+- [ ] `MS-ARCH-REG-009800` Specify model-family qualification policy: TransFusion
+- [ ] `MS-ARCH-TGT-010949` Analyze architecture compatibility: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010950` Verify target quantization: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010951` Verify target compilation or delegate preparation: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010952` Verify host functional execution: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010953` Verify physical hardware execution: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010954` Verify hardware performance: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010955` Complete production qualification: TransFusion on LiteRT
+- [ ] `MS-ARCH-TGT-010956` Analyze architecture compatibility: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010957` Verify target quantization: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010958` Verify target compilation or delegate preparation: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010959` Verify host functional execution: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010960` Verify physical hardware execution: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010961` Verify hardware performance: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010962` Complete production qualification: TransFusion on TensorRT
+- [ ] `MS-ARCH-TGT-010963` Analyze architecture compatibility: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010964` Verify target quantization: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010965` Verify target compilation or delegate preparation: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010966` Verify host functional execution: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010967` Verify physical hardware execution: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010968` Verify hardware performance: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010969` Complete production qualification: TransFusion on Hailo
+- [ ] `MS-ARCH-TGT-010970` Analyze architecture compatibility: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010971` Verify target quantization: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010972` Verify target compilation or delegate preparation: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010973` Verify host functional execution: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010974` Verify physical hardware execution: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010975` Verify hardware performance: TransFusion on Modalix
+- [ ] `MS-ARCH-TGT-010976` Complete production qualification: TransFusion on Modalix
+
+## RangeNet++ (`ms.arch.15.rangenet-plus-plus`)
+
+Suggested source: LiDAR-Bonnetal · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009801` Resolve and pin the upstream implementation: RangeNet++
+- [ ] `MS-ARCH-REG-009802` Verify implementation code license: RangeNet++
+- [ ] `MS-ARCH-REG-009803` Curate a license-compliant reference source snapshot: RangeNet++
+- [ ] `MS-ARCH-REG-009804` Verify pretrained-weight terms separately: RangeNet++
+- [ ] `MS-ARCH-REG-009805` Resolve the research paper and rights record: RangeNet++
+- [ ] `MS-ARCH-REG-009806` Inspect implementation, dependencies, and mathematical operations: RangeNet++
+- [ ] `MS-ARCH-REG-009807` Lock isolated architecture dependencies: RangeNet++
+- [ ] `MS-ARCH-REG-009808` Specify input, output, and shape contracts: RangeNet++
+- [ ] `MS-ARCH-REG-009809` Define supported variants and configuration schema: RangeNet++
+- [ ] `MS-ARCH-REG-009810` Verify config validation and model construction: RangeNet++
+- [ ] `MS-ARCH-REG-009811` Validate shape, parameter, compute, and memory estimates: RangeNet++
+- [ ] `MS-ARCH-REG-009812` Specify modality, dataset, preprocessing, and postprocessing: RangeNet++
+- [ ] `MS-ARCH-REG-009813` Build a deterministic architecture data fixture: RangeNet++
+- [ ] `MS-ARCH-REG-009814` Specify training, losses, metrics, and reproducibility: RangeNet++
+- [ ] `MS-ARCH-REG-009815` Run a minimal training and evaluation workflow: RangeNet++
+- [ ] `MS-ARCH-REG-009816` Specify pretrained loading and checkpoint conversion: RangeNet++
+- [ ] `MS-ARCH-REG-009817` Verify checkpoint round-trip and training resume: RangeNet++
+- [ ] `MS-ARCH-REG-009818` Specify surgery and pruning support: RangeNet++
+- [ ] `MS-ARCH-REG-009819` Specify quantization and distillation support: RangeNet++
+- [ ] `MS-ARCH-REG-009820` Specify architecture search dimensions and constraints: RangeNet++
+- [ ] `MS-ARCH-REG-009821` Verify portable export and runtime parity: RangeNet++
+- [ ] `MS-ARCH-REG-009822` Package architecture-specific deployment metadata: RangeNet++
+- [ ] `MS-ARCH-REG-009823` Analyze accelerator target compatibility: RangeNet++
+- [ ] `MS-ARCH-REG-009824` Verify numerical and gradient behavior: RangeNet++
+- [ ] `MS-ARCH-REG-009825` Specify model-family qualification policy: RangeNet++
+- [ ] `MS-ARCH-TGT-010977` Analyze architecture compatibility: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010978` Verify target quantization: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010979` Verify target compilation or delegate preparation: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010980` Verify host functional execution: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010981` Verify physical hardware execution: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010982` Verify hardware performance: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010983` Complete production qualification: RangeNet++ on LiteRT
+- [ ] `MS-ARCH-TGT-010984` Analyze architecture compatibility: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010985` Verify target quantization: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010986` Verify target compilation or delegate preparation: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010987` Verify host functional execution: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010988` Verify physical hardware execution: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010989` Verify hardware performance: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010990` Complete production qualification: RangeNet++ on TensorRT
+- [ ] `MS-ARCH-TGT-010991` Analyze architecture compatibility: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010992` Verify target quantization: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010993` Verify target compilation or delegate preparation: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010994` Verify host functional execution: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010995` Verify physical hardware execution: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010996` Verify hardware performance: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010997` Complete production qualification: RangeNet++ on Hailo
+- [ ] `MS-ARCH-TGT-010998` Analyze architecture compatibility: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-010999` Verify target quantization: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-011000` Verify target compilation or delegate preparation: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-011001` Verify host functional execution: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-011002` Verify physical hardware execution: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-011003` Verify hardware performance: RangeNet++ on Modalix
+- [ ] `MS-ARCH-TGT-011004` Complete production qualification: RangeNet++ on Modalix
+
+## SalsaNext (`ms.arch.15.salsanext`)
+
+Suggested source: Official SalsaNext · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009826` Resolve and pin the upstream implementation: SalsaNext
+- [ ] `MS-ARCH-REG-009827` Verify implementation code license: SalsaNext
+- [ ] `MS-ARCH-REG-009828` Curate a license-compliant reference source snapshot: SalsaNext
+- [ ] `MS-ARCH-REG-009829` Verify pretrained-weight terms separately: SalsaNext
+- [ ] `MS-ARCH-REG-009830` Resolve the research paper and rights record: SalsaNext
+- [ ] `MS-ARCH-REG-009831` Inspect implementation, dependencies, and mathematical operations: SalsaNext
+- [ ] `MS-ARCH-REG-009832` Lock isolated architecture dependencies: SalsaNext
+- [ ] `MS-ARCH-REG-009833` Specify input, output, and shape contracts: SalsaNext
+- [ ] `MS-ARCH-REG-009834` Define supported variants and configuration schema: SalsaNext
+- [ ] `MS-ARCH-REG-009835` Verify config validation and model construction: SalsaNext
+- [ ] `MS-ARCH-REG-009836` Validate shape, parameter, compute, and memory estimates: SalsaNext
+- [ ] `MS-ARCH-REG-009837` Specify modality, dataset, preprocessing, and postprocessing: SalsaNext
+- [ ] `MS-ARCH-REG-009838` Build a deterministic architecture data fixture: SalsaNext
+- [ ] `MS-ARCH-REG-009839` Specify training, losses, metrics, and reproducibility: SalsaNext
+- [ ] `MS-ARCH-REG-009840` Run a minimal training and evaluation workflow: SalsaNext
+- [ ] `MS-ARCH-REG-009841` Specify pretrained loading and checkpoint conversion: SalsaNext
+- [ ] `MS-ARCH-REG-009842` Verify checkpoint round-trip and training resume: SalsaNext
+- [ ] `MS-ARCH-REG-009843` Specify surgery and pruning support: SalsaNext
+- [ ] `MS-ARCH-REG-009844` Specify quantization and distillation support: SalsaNext
+- [ ] `MS-ARCH-REG-009845` Specify architecture search dimensions and constraints: SalsaNext
+- [ ] `MS-ARCH-REG-009846` Verify portable export and runtime parity: SalsaNext
+- [ ] `MS-ARCH-REG-009847` Package architecture-specific deployment metadata: SalsaNext
+- [ ] `MS-ARCH-REG-009848` Analyze accelerator target compatibility: SalsaNext
+- [ ] `MS-ARCH-REG-009849` Verify numerical and gradient behavior: SalsaNext
+- [ ] `MS-ARCH-REG-009850` Specify model-family qualification policy: SalsaNext
+- [ ] `MS-ARCH-TGT-011005` Analyze architecture compatibility: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011006` Verify target quantization: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011007` Verify target compilation or delegate preparation: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011008` Verify host functional execution: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011009` Verify physical hardware execution: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011010` Verify hardware performance: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011011` Complete production qualification: SalsaNext on LiteRT
+- [ ] `MS-ARCH-TGT-011012` Analyze architecture compatibility: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011013` Verify target quantization: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011014` Verify target compilation or delegate preparation: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011015` Verify host functional execution: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011016` Verify physical hardware execution: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011017` Verify hardware performance: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011018` Complete production qualification: SalsaNext on TensorRT
+- [ ] `MS-ARCH-TGT-011019` Analyze architecture compatibility: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011020` Verify target quantization: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011021` Verify target compilation or delegate preparation: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011022` Verify host functional execution: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011023` Verify physical hardware execution: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011024` Verify hardware performance: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011025` Complete production qualification: SalsaNext on Hailo
+- [ ] `MS-ARCH-TGT-011026` Analyze architecture compatibility: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011027` Verify target quantization: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011028` Verify target compilation or delegate preparation: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011029` Verify host functional execution: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011030` Verify physical hardware execution: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011031` Verify hardware performance: SalsaNext on Modalix
+- [ ] `MS-ARCH-TGT-011032` Complete production qualification: SalsaNext on Modalix
+
+## Radar object detection (`ms.arch.15.radar-object-detection`)
+
+Suggested source: RODNet · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009851` Resolve and pin the upstream implementation: Radar object detection
+- [ ] `MS-ARCH-REG-009852` Verify implementation code license: Radar object detection
+- [ ] `MS-ARCH-REG-009853` Curate a license-compliant reference source snapshot: Radar object detection
+- [ ] `MS-ARCH-REG-009854` Verify pretrained-weight terms separately: Radar object detection
+- [ ] `MS-ARCH-REG-009855` Resolve the research paper and rights record: Radar object detection
+- [ ] `MS-ARCH-REG-009856` Inspect implementation, dependencies, and mathematical operations: Radar object detection
+- [ ] `MS-ARCH-REG-009857` Lock isolated architecture dependencies: Radar object detection
+- [ ] `MS-ARCH-REG-009858` Specify input, output, and shape contracts: Radar object detection
+- [ ] `MS-ARCH-REG-009859` Define supported variants and configuration schema: Radar object detection
+- [ ] `MS-ARCH-REG-009860` Verify config validation and model construction: Radar object detection
+- [ ] `MS-ARCH-REG-009861` Validate shape, parameter, compute, and memory estimates: Radar object detection
+- [ ] `MS-ARCH-REG-009862` Specify modality, dataset, preprocessing, and postprocessing: Radar object detection
+- [ ] `MS-ARCH-REG-009863` Build a deterministic architecture data fixture: Radar object detection
+- [ ] `MS-ARCH-REG-009864` Specify training, losses, metrics, and reproducibility: Radar object detection
+- [ ] `MS-ARCH-REG-009865` Run a minimal training and evaluation workflow: Radar object detection
+- [ ] `MS-ARCH-REG-009866` Specify pretrained loading and checkpoint conversion: Radar object detection
+- [ ] `MS-ARCH-REG-009867` Verify checkpoint round-trip and training resume: Radar object detection
+- [ ] `MS-ARCH-REG-009868` Specify surgery and pruning support: Radar object detection
+- [ ] `MS-ARCH-REG-009869` Specify quantization and distillation support: Radar object detection
+- [ ] `MS-ARCH-REG-009870` Specify architecture search dimensions and constraints: Radar object detection
+- [ ] `MS-ARCH-REG-009871` Verify portable export and runtime parity: Radar object detection
+- [ ] `MS-ARCH-REG-009872` Package architecture-specific deployment metadata: Radar object detection
+- [ ] `MS-ARCH-REG-009873` Analyze accelerator target compatibility: Radar object detection
+- [ ] `MS-ARCH-REG-009874` Verify numerical and gradient behavior: Radar object detection
+- [ ] `MS-ARCH-REG-009875` Specify model-family qualification policy: Radar object detection
+- [ ] `MS-ARCH-TGT-011033` Analyze architecture compatibility: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011034` Verify target quantization: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011035` Verify target compilation or delegate preparation: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011036` Verify host functional execution: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011037` Verify physical hardware execution: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011038` Verify hardware performance: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011039` Complete production qualification: Radar object detection on LiteRT
+- [ ] `MS-ARCH-TGT-011040` Analyze architecture compatibility: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011041` Verify target quantization: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011042` Verify target compilation or delegate preparation: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011043` Verify host functional execution: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011044` Verify physical hardware execution: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011045` Verify hardware performance: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011046` Complete production qualification: Radar object detection on TensorRT
+- [ ] `MS-ARCH-TGT-011047` Analyze architecture compatibility: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011048` Verify target quantization: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011049` Verify target compilation or delegate preparation: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011050` Verify host functional execution: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011051` Verify physical hardware execution: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011052` Verify hardware performance: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011053` Complete production qualification: Radar object detection on Hailo
+- [ ] `MS-ARCH-TGT-011054` Analyze architecture compatibility: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011055` Verify target quantization: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011056` Verify target compilation or delegate preparation: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011057` Verify host functional execution: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011058` Verify physical hardware execution: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011059` Verify hardware performance: Radar object detection on Modalix
+- [ ] `MS-ARCH-TGT-011060` Complete production qualification: Radar object detection on Modalix
+
+## Radar-camera fusion (`ms.arch.15.radar-camera-fusion`)
+
+Suggested source: CenterFusion · seed priority: P1 · status: not verified
+
+- [ ] `MS-ARCH-REG-009876` Resolve and pin the upstream implementation: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009877` Verify implementation code license: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009878` Curate a license-compliant reference source snapshot: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009879` Verify pretrained-weight terms separately: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009880` Resolve the research paper and rights record: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009881` Inspect implementation, dependencies, and mathematical operations: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009882` Lock isolated architecture dependencies: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009883` Specify input, output, and shape contracts: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009884` Define supported variants and configuration schema: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009885` Verify config validation and model construction: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009886` Validate shape, parameter, compute, and memory estimates: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009887` Specify modality, dataset, preprocessing, and postprocessing: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009888` Build a deterministic architecture data fixture: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009889` Specify training, losses, metrics, and reproducibility: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009890` Run a minimal training and evaluation workflow: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009891` Specify pretrained loading and checkpoint conversion: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009892` Verify checkpoint round-trip and training resume: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009893` Specify surgery and pruning support: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009894` Specify quantization and distillation support: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009895` Specify architecture search dimensions and constraints: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009896` Verify portable export and runtime parity: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009897` Package architecture-specific deployment metadata: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009898` Analyze accelerator target compatibility: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009899` Verify numerical and gradient behavior: Radar-camera fusion
+- [ ] `MS-ARCH-REG-009900` Specify model-family qualification policy: Radar-camera fusion
+- [ ] `MS-ARCH-TGT-011061` Analyze architecture compatibility: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011062` Verify target quantization: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011063` Verify target compilation or delegate preparation: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011064` Verify host functional execution: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011065` Verify physical hardware execution: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011066` Verify hardware performance: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011067` Complete production qualification: Radar-camera fusion on LiteRT
+- [ ] `MS-ARCH-TGT-011068` Analyze architecture compatibility: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011069` Verify target quantization: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011070` Verify target compilation or delegate preparation: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011071` Verify host functional execution: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011072` Verify physical hardware execution: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011073` Verify hardware performance: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011074` Complete production qualification: Radar-camera fusion on TensorRT
+- [ ] `MS-ARCH-TGT-011075` Analyze architecture compatibility: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011076` Verify target quantization: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011077` Verify target compilation or delegate preparation: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011078` Verify host functional execution: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011079` Verify physical hardware execution: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011080` Verify hardware performance: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011081` Complete production qualification: Radar-camera fusion on Hailo
+- [ ] `MS-ARCH-TGT-011082` Analyze architecture compatibility: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011083` Verify target quantization: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011084` Verify target compilation or delegate preparation: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011085` Verify host functional execution: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011086` Verify physical hardware execution: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011087` Verify hardware performance: Radar-camera fusion on Modalix
+- [ ] `MS-ARCH-TGT-011088` Complete production qualification: Radar-camera fusion on Modalix
