@@ -1,6 +1,11 @@
 # Model Studio verification plan
 
-This is a planned test strategy. The current checkout has no tracked test files, so no gate below is presently evidenced as passing.
+This plan defines the wider platform test strategy. Implemented model, dataset,
+training, metric, and artifact checks are in tests/; runnable commands and
+capability limits are recorded in
+[the training and deployment guide](implementation/MODEL_STUDIO_TRAINING_AND_DEPLOYMENT.md).
+Compiler, simulator, hardware, security, and release gates remain separate
+evidence obligations and do not pass by inference from synthetic training.
 
 ## Test layers
 

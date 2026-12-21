@@ -1,0 +1,8 @@
+name: yolo
+task: detection
+kwargs:
+  num_classes: 3
+  in_channels: 3
+  width: 16
+class_names: [object_a, object_b, object_c]
+

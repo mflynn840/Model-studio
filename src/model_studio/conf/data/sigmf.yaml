@@ -1,0 +1,10 @@
+name: sigmf
+kind: sigmf
+train_meta: data/sigmf/train.sigmf-meta
+val_meta: data/sigmf/val.sigmf-meta
+window_samples: 1024
+stride: 1024
+batch_size: 32
+num_workers: 0
+pin_memory: false
+

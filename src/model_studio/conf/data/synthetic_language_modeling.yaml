@@ -1,0 +1,12 @@
+name: synthetic_language_modeling
+kind: synthetic
+task: language_modeling
+batch_size: 8
+train_size: 64
+val_size: 24
+sequence_length: 32
+num_classes: 3
+channels: 3
+num_workers: 0
+pin_memory: false
+

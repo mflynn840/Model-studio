@@ -1,0 +1,6 @@
+name: model-studio-tuning
+num_samples: 8
+storage_path: outputs/ray
+num_cpus: 4
+cpus_per_trial: 2
+

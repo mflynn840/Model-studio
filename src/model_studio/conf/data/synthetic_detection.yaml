@@ -1,0 +1,12 @@
+name: synthetic_detection
+kind: synthetic
+task: detection
+batch_size: 4
+train_size: 32
+val_size: 16
+image_size: 64
+num_classes: 3
+channels: 3
+num_workers: 0
+pin_memory: false
+

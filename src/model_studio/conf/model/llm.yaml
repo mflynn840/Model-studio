@@ -1,0 +1,9 @@
+name: llm
+task: language_modeling
+kwargs:
+  vocab_size: 258
+  width: 64
+  heads: 4
+  layers: 2
+  max_length: 32
+

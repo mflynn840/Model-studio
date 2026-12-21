@@ -1,0 +1,12 @@
+name: coco
+kind: coco
+image_dir: data/coco/train
+annotation_file: data/coco/annotations/instances_train.json
+val_image_dir: data/coco/val
+val_annotation_file: data/coco/annotations/instances_val.json
+image_size: 640
+batch_size: 8
+num_workers: 4
+pin_memory: false
+category_ids: null
+

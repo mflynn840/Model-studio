@@ -1,0 +1,12 @@
+name: vit
+task: classification
+kwargs:
+  num_classes: 3
+  image_size: 32
+  patch_size: 4
+  in_channels: 3
+  dim: 64
+  depth: 2
+  heads: 4
+class_names: [bar_red, bar_green, bar_blue]
+

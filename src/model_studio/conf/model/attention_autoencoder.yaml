@@ -1,0 +1,7 @@
+name: attention_autoencoder
+task: reconstruction
+kwargs:
+  in_channels: 3
+  width: 16
+  heads: 4
+

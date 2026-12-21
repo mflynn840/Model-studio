@@ -1,0 +1,16 @@
+stages:
+  smoke-train:
+    cmd: python scripts/dvc_train.py
+    deps:
+      - configs
+      - scripts/dvc_train.py
+      - params.yaml
+      - src/model_studio
+    params:
+      - model.name
+      - data.name
+      - training.max_epochs
+      - seed
+    outs:
+      - outputs/dvc-train
+

@@ -1,0 +1,8 @@
+name: unet
+task: segmentation
+kwargs:
+  in_channels: 3
+  num_classes: 3
+  width: 16
+class_names: [background, region_a, region_b]
+

@@ -1,0 +1,13 @@
+name: synthetic_classification
+kind: synthetic
+task: classification
+batch_size: 8
+train_size: 48
+val_size: 24
+image_size: 32
+num_classes: 3
+channels: 3
+sequence_length: 32
+num_workers: 0
+pin_memory: false
+

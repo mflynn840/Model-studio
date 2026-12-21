@@ -1,0 +1,35 @@
+schema: '2.0'
+stages:
+  smoke-train:
+    cmd: python scripts/dvc_train.py
+    deps:
+    - path: configs
+      hash: md5
+      md5: 58e34d08a37e1b8e8ccf1b4c4b1e9cd6.dir
+      size: 4200
+      nfiles: 22
+    - path: params.yaml
+      hash: md5
+      md5: e2c413c1bc3a158e2b86c57a850d7865
+      size: 94
+    - path: scripts/dvc_train.py
+      hash: md5
+      md5: 5d334ffab2281c1576cb36a7dcb157cd
+      size: 640
+    - path: src/model_studio
+      hash: md5
+      md5: ddd03dab8005aeb373bc4cf39207717d.dir
+      size: 388215
+      nfiles: 52
+    params:
+      params.yaml:
+        data.name: synthetic_classification
+        model.name: cnn
+        seed: 42
+        training.max_epochs: 1
+    outs:
+    - path: outputs/dvc-train
+      hash: md5
+      md5: 1338e3d46ff5941ef42cfc73694be765.dir
+      size: 3010423
+      nfiles: 8

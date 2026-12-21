@@ -1,0 +1,38 @@
+defaults:
+  - model: cnn
+  - data: synthetic_classification
+  - tuning: default
+  - _self_
+
+seed: 42
+tracking_uri: ${oc.env:MLFLOW_TRACKING_URI,sqlite:///${oc.env:HOME}/Mlflow/mlflow-local.db}
+experiment_name: model-studio
+run_name: ${model.name}-${now:%Y%m%d-%H%M%S}
+output_dir: ${hydra:runtime.output_dir}
+
+training:
+  mode: train
+  max_epochs: 3
+  batch_size: 8
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  accelerator: cpu
+  devices: 1
+  precision: 32-true
+  limit_train_batches: 1.0
+  limit_val_batches: 1.0
+  log_every_n_steps: 1
+  num_threads: 4
+  checkpoint: null
+  freeze_backbone: false
+  unfreeze_last_n: 0
+  teacher_checkpoint: null
+  distillation_temperature: 4.0
+  distillation_alpha: 0.5
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: outputs/${model.name}/${now:%Y-%m-%d}/${now:%H-%M-%S}
+

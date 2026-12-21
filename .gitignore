@@ -3,17 +3,12 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .coverage
+dist/
+*.egg-info/
 *.py[cod]
-*.ckpt
-*.onnx
-*.mpk
-*.tar.gz
 mlruns/
-data/
 outputs/
-artifacts/
+.ghcr.io-sima-neat-sdk-v*/
 .dvc/cache/
 .dvc/tmp/
-*.dvc
-!data/.gitkeep
 

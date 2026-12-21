@@ -34,7 +34,6 @@ llm = [
   "accelerate>=1.2,<2",
 ]
 dev = ["pytest>=8.3,<9", "pytest-cov>=6,<8", "ruff>=0.9,<1"]
-sima = ["sima-model-compiler"]
 
 [project.scripts]
 model-studio-train = "model_studio.train:main"

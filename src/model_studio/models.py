@@ -6,8 +6,6 @@ Ultralytics YOLO. This keeps the native path permissively licensed and auditable
 
 from __future__ import annotations
 
-import math
-
 import torch
 from torch import Tensor, nn
 from torch.nn import functional as F
@@ -54,6 +52,44 @@ class CNNClassifier(nn.Module):
         return self.head(self.backbone(x).flatten(1))
 
 
+class SignalCNNClassifier(nn.Module):
+    """1D CNN for complex SigMF windows represented as two real I/Q channels."""
+
+    def __init__(self, num_classes: int, in_channels: int = 2, width: int = 32):
+        super().__init__()
+        self.backbone = nn.Sequential(
+            nn.Conv1d(in_channels, width, 7, stride=2, padding=3, bias=False),
+            nn.BatchNorm1d(width),
+            nn.GELU(),
+            nn.Conv1d(width, width * 2, 5, stride=2, padding=2, bias=False),
+            nn.BatchNorm1d(width * 2),
+            nn.GELU(),
+            ResidualBlock1D(width * 2),
+            nn.Conv1d(width * 2, width * 4, 3, stride=2, padding=1),
+            nn.GELU(),
+            nn.AdaptiveAvgPool1d(1),
+        )
+        self.head = nn.Linear(width * 4, num_classes)
+
+    def forward(self, x: Tensor) -> Tensor:
+        return self.head(self.backbone(x).flatten(1))
+
+
+class ResidualBlock1D(nn.Module):
+    def __init__(self, channels: int):
+        super().__init__()
+        self.layers = nn.Sequential(
+            nn.Conv1d(channels, channels, 3, padding=1, bias=False),
+            nn.BatchNorm1d(channels),
+            nn.GELU(),
+            nn.Conv1d(channels, channels, 3, padding=1, bias=False),
+            nn.BatchNorm1d(channels),
+        )
+
+    def forward(self, x: Tensor) -> Tensor:
+        return F.gelu(x + self.layers(x))
+
+
 class PatchTransformerClassifier(nn.Module):
     """Small ViT classifier with fixed image geometry for reproducible export."""
 
@@ -77,7 +113,9 @@ class PatchTransformerClassifier(nn.Module):
         layer = nn.TransformerEncoderLayer(
             dim, heads, dim * 4, batch_first=True, norm_first=True, activation="gelu"
         )
-        self.encoder = nn.TransformerEncoder(layer, depth, norm=nn.LayerNorm(dim))
+        self.encoder = nn.TransformerEncoder(
+            layer, depth, norm=nn.LayerNorm(dim), enable_nested_tensor=False
+        )
         self.head = nn.Linear(dim, num_classes)
         nn.init.trunc_normal_(self.pos, std=0.02)
         nn.init.trunc_normal_(self.cls, std=0.02)
@@ -113,8 +151,12 @@ class UNet(nn.Module):
     def __init__(self, in_channels: int = 3, num_classes: int = 2, width: int = 24):
         super().__init__()
         self.enc1 = nn.Sequential(ConvBNAct(in_channels, width), ConvBNAct(width, width))
-        self.enc2 = nn.Sequential(ConvBNAct(width, width * 2, 3, 2), ConvBNAct(width * 2, width * 2))
-        self.enc3 = nn.Sequential(ConvBNAct(width * 2, width * 4, 3, 2), ConvBNAct(width * 4, width * 4))
+        self.enc2 = nn.Sequential(
+            ConvBNAct(width, width * 2, 3, 2), ConvBNAct(width * 2, width * 2)
+        )
+        self.enc3 = nn.Sequential(
+            ConvBNAct(width * 2, width * 4, 3, 2), ConvBNAct(width * 4, width * 4)
+        )
         self.up2 = nn.Sequential(ConvBNAct(width * 6, width * 2), ConvBNAct(width * 2, width * 2))
         self.up1 = nn.Sequential(ConvBNAct(width * 3, width), ConvBNAct(width, width))
         self.out = nn.Conv2d(width, num_classes, 1)
@@ -138,9 +180,12 @@ class DenoisingConvAutoencoder(nn.Module):
             ConvBNAct(width * 2, width * 4, 3, 2),
         )
         self.decoder = nn.Sequential(
-            nn.ConvTranspose2d(width * 4, width * 2, 4, 2, 1), nn.SiLU(),
-            nn.ConvTranspose2d(width * 2, width, 4, 2, 1), nn.SiLU(),
-            nn.ConvTranspose2d(width, in_channels, 4, 2, 1), nn.Sigmoid(),
+            nn.ConvTranspose2d(width * 4, width * 2, 4, 2, 1),
+            nn.SiLU(),
+            nn.ConvTranspose2d(width * 2, width, 4, 2, 1),
+            nn.SiLU(),
+            nn.ConvTranspose2d(width, in_channels, 4, 2, 1),
+            nn.Sigmoid(),
         )
 
     def forward(self, x: Tensor) -> Tensor:
@@ -157,8 +202,10 @@ class AttentionAutoencoder(nn.Module):
         self.attn = nn.MultiheadAttention(width * 2, heads, batch_first=True)
         self.norm = nn.LayerNorm(width * 2)
         self.decoder = nn.Sequential(
-            nn.ConvTranspose2d(width * 2, width, 4, 2, 1), nn.SiLU(),
-            nn.ConvTranspose2d(width, in_channels, 4, 2, 1), nn.Sigmoid(),
+            nn.ConvTranspose2d(width * 2, width, 4, 2, 1),
+            nn.SiLU(),
+            nn.ConvTranspose2d(width, in_channels, 4, 2, 1),
+            nn.Sigmoid(),
         )
 
     def forward(self, x: Tensor) -> Tensor:
@@ -172,13 +219,24 @@ class AttentionAutoencoder(nn.Module):
 class TinyCausalLM(nn.Module):
     """Decoder-only transformer for byte-token language-model experiments."""
 
-    def __init__(self, vocab_size: int = 259, width: int = 128, heads: int = 4, layers: int = 4, max_length: int = 128):
+    def __init__(
+        self,
+        vocab_size: int = 259,
+        width: int = 128,
+        heads: int = 4,
+        layers: int = 4,
+        max_length: int = 128,
+    ):
         super().__init__()
         self.max_length = max_length
         self.token = nn.Embedding(vocab_size, width)
         self.position = nn.Embedding(max_length, width)
-        block = nn.TransformerEncoderLayer(width, heads, width * 4, batch_first=True, norm_first=True)
-        self.transformer = nn.TransformerEncoder(block, layers, norm=nn.LayerNorm(width), enable_nested_tensor=False)
+        block = nn.TransformerEncoderLayer(
+            width, heads, width * 4, batch_first=True, norm_first=True
+        )
+        self.transformer = nn.TransformerEncoder(
+            block, layers, norm=nn.LayerNorm(width), enable_nested_tensor=False
+        )
         self.lm_head = nn.Linear(width, vocab_size, bias=False)
         self.lm_head.weight = self.token.weight
 
@@ -188,12 +246,15 @@ class TinyCausalLM(nn.Module):
             raise ValueError(f"sequence length {seq} exceeds configured maximum {self.max_length}")
         pos = torch.arange(seq, device=input_ids.device)
         h = self.token(input_ids) + self.position(pos)[None]
-        mask = torch.triu(torch.ones(seq, seq, dtype=torch.bool, device=input_ids.device), diagonal=1)
+        mask = torch.triu(
+            torch.ones(seq, seq, dtype=torch.bool, device=input_ids.device), diagonal=1
+        )
         return self.lm_head(self.transformer(h, mask=mask))
 
 
 MODEL_REGISTRY = {
     "cnn": CNNClassifier,
+    "signal_cnn": SignalCNNClassifier,
     "vit": PatchTransformerClassifier,
     "yolo": YOLOStyleDetector,
     "unet": UNet,
@@ -214,11 +275,21 @@ def count_parameters(model: nn.Module, trainable_only: bool = False) -> int:
     return sum(p.numel() for p in model.parameters() if not trainable_only or p.requires_grad)
 
 
-def load_transfer_weights(model: nn.Module, checkpoint: str, strict: bool = False) -> tuple[list[str], list[str]]:
+def load_transfer_weights(
+    model: nn.Module, checkpoint: str, strict: bool = False
+) -> tuple[list[str], list[str]]:
     """Load a plain state dict or Lightning checkpoint without optimizer state."""
     state = torch.load(checkpoint, map_location="cpu", weights_only=False)
     if "state_dict" in state:
-        state = {k.removeprefix("model."): v for k, v in state["state_dict"].items()}
+        state = state["state_dict"]
+        if any(key.startswith("student.") for key in state):
+            state = {
+                key.removeprefix("student."): value
+                for key, value in state.items()
+                if key.startswith("student.")
+            }
+        else:
+            state = {key.removeprefix("model."): value for key, value in state.items()}
     missing, unexpected = model.load_state_dict(state, strict=strict)
     return list(missing), list(unexpected)
 
@@ -226,4 +297,3 @@ def load_transfer_weights(model: nn.Module, checkpoint: str, strict: bool = Fals
 def freeze_module(module: nn.Module, frozen: bool = True) -> None:
     for parameter in module.parameters():
         parameter.requires_grad = not frozen
-

@@ -1,0 +1,8 @@
+name: cnn
+task: classification
+kwargs:
+  num_classes: 3
+  in_channels: 3
+  width: 16
+class_names: [bar_red, bar_green, bar_blue]
+

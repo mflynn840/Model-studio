@@ -1,0 +1,8 @@
+model:
+  name: cnn
+data:
+  name: synthetic_classification
+training:
+  max_epochs: 1
+seed: 42
+

@@ -1,0 +1,8 @@
+name: signal_cnn
+task: classification
+kwargs:
+  num_classes: 4
+  in_channels: 2
+  width: 16
+class_names: [signal_a, signal_b, signal_c, signal_d]
+

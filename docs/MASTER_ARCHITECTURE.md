@@ -2,9 +2,18 @@
 
 ## 1. Purpose and current state
 
-Model Studio is planned as a local-first ML development and deployment qualification platform. It owns model and dataset lineage from dataset registration through release qualification. SiMa Runtime owns execution against installed SiMa runtime APIs and returns signed or otherwise integrity-checked evidence; it does not own training, datasets, or model selection.
+Model Studio is a local-first ML development and deployment qualification
+platform. It owns model and dataset lineage from dataset registration through
+portable export and compiler preparation. Sima-runtime owns runtime packaging,
+device execution, profiling, and device evidence; it does not own training,
+datasets, or model selection.
 
-The checked-out Model Studio tree currently has no tracked Python package files, test files, or configuration files. `docs/plan/MASTER_PLAN.md` and its checklist are proposals, not evidence of working behavior. The directories under `external/` are untracked local material and must be preserved. No architecture or SDK support is claimed by this document.
+The current native training foundation and its exact scope are documented in
+[MODEL_STUDIO_TRAINING_AND_DEPLOYMENT.md](implementation/MODEL_STUDIO_TRAINING_AND_DEPLOYMENT.md).
+The broader architecture catalog and platform plans are still proposals unless
+they cite implementation and verification evidence. Local directories under
+external/ are references and must be preserved. No SiMa hardware support is
+claimed without compiler and device evidence.
 
 ## 2. Architectural decisions
 

@@ -1,0 +1,6 @@
+name: denoising_autoencoder
+task: reconstruction
+kwargs:
+  in_channels: 3
+  width: 16
+

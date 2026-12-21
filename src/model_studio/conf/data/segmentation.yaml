@@ -1,0 +1,11 @@
+name: segmentation
+kind: segmentation
+train_images: data/segmentation/train/images
+train_masks: data/segmentation/train/masks
+val_images: data/segmentation/val/images
+val_masks: data/segmentation/val/masks
+image_size: 256
+batch_size: 8
+num_workers: 4
+pin_memory: false
+
